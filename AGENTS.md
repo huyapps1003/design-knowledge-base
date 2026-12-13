@@ -11,6 +11,7 @@ This repo is the design knowledge base of a product designer at a design studio.
 - `design-systems/` — patterns and components per industry, with when to use them
 - `critique/` — feedback history and what changed because of it
 - `ai-workflows/` — prompts and AI workflows that worked
+  - `ai-workflows/skills/` — reusable Claude skills (e.g. `competitor-research/`)
 - `TAGS.md` — the shared tag vocabulary
 
 Files named `_template.md` are blank templates, not real notes. Ignore them as content.
