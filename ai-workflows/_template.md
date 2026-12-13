@@ -3,7 +3,7 @@ type: ai-workflow
 title: 
 date: YYYY-MM-DD
 tool: claude | chatgpt | figma-ai | midjourney | cursor | other
-task: research-synthesis | ideation | copy | critique | handoff | prototyping | other
+task: research-synthesis | competitor-research | data-modeling | ideation | copy | critique | handoff | prototyping | other
 industry: []
 tags: []
 rating: 1-5
