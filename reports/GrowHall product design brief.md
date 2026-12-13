@@ -1,66 +1,106 @@
-# GrowHall needs workflow-first design to unseat IB's entrenched platforms
+# GrowHall Product Design Brief
 
-GrowHall is a school-licensed IBDP content platform covering **24 subjects, 28 digital textbooks, 1,300+ videos, 22,500+ exam-style questions, and 130+ mock exams**, built by 30+ IB examiners and teachers and acquired by Toddle, a school workflow platform backed by Sequoia Capital India and used by 1,500+ IBDP schools ([GrowHall](https://www.growhall.com/)). This design brief synthesizes research on three core personas (DP Coordinator, Subject Teacher, IB Student), the platform's information architecture, core user flows, UI pattern benchmarks, feature scope, and design principles to give a product designer everything needed to design GrowHall from scratch as a complete IBDP digital content and assessment platform. The central design challenge is not content — GrowHall already has competitive content depth — but **collapsing three to five disconnected school tools into one coherent experience** where a coordinator can oversee the programme, a teacher can assign and track without leaving the content, and a student can read, practice, and know what they don't know, all within a single product that integrates deeply with Toddle and, critically, must also work standalone for non-Toddle schools. The competitive context (detailed in the companion [GrowHall IBDP competitor landscape](/reports/GrowHall%20IBDP%20competitor%20landscape.md)) shows GrowHall competing against Kognity's institutional credibility, Faria's vertically integrated ManageBac+AssessPrep stack, and RevisionDojo's AI-rich student experience — meaning the design must serve school procurement (coordinator trust, analytics, integrations) and student engagement (practice quality, progress visibility, AI support) simultaneously.
+## Summary
+GrowHall: school-licensed IBDP content platform (24 subjects, 28 textbooks, 1,300+ videos, 22,500+ Qs, 130+ mocks) by 30+ IB examiners, acquired by Toddle (Sequoia-backed, 1,500+ IBDP schools) — [GrowHall](https://www.growhall.com/). Central design challenge: **collapse 3–5 disconnected school tools into one coherent experience** — coordinator oversees programme, teacher assigns and tracks without leaving content, student reads, practices, and identifies gaps. Must integrate deeply with Toddle AND work standalone. Competitive context: Kognity's institutional credibility, Faria's ManageBac+AssessPrep stack, RevisionDojo's AI-rich student experience (see [companion landscape](/reports/GrowHall%20IBDP%20competitor%20landscape.md)).
 
-## Three personas with sharply different mental models drive every layout decision
+---
 
-The IB Diploma Programme creates three distinct user personas whose workflows barely overlap, yet who must share a single platform. The design must give each a dedicated entry point with its own mental model while keeping the underlying data layer unified.
+## Three personas
 
-**The DP Coordinator** is the operational nerve centre of the school's IB programme: they manage IB administrative systems (IBIS), enforce assessment deadlines for IAs, EEs, TOK, and CAS, oversee exam registration, and serve as the bridge between the school and the IBO ([Diploma Programme Coordinator's Notes, North Carolina](https://content.govdelivery.com/attachments/NCSBE/2019/05/29/file_attachments/1219795/Diploma%20Programme%20Coordinator%27s%20notes.pdf)). Their biggest problem is fragmentation — **IBIS for IBO admin, ManageBac or spreadsheets for internal tracking, email for teacher communication, and no single view of programme-wide progress** ([ManageBac DP Datasheet](https://www.managebac.com/files/datasheet/DP_Datasheet.pdf)). The coordinator is typically both the platform champion and primary purchaser; they care about anything that reduces administrative rework, and at smaller schools they often also teach a subject, compounding the burden ([APIS Thailand 2024 DPC Job Description](https://apis.ac.th/wp-content/uploads/2024/11/2024-DPC-job-description.pdf)). Their core job-to-be-done: **"Help me prove DP learning is happening and prepare my cohort for exams without drowning in spreadsheets."** Key tasks: cross-subject cohort monitoring, IB deadline enforcement, exam registration oversight, platform adoption tracking, and renewal/procurement decisions. The coordinator's approval is the veto point in purchasing — a Kognity reviewer flagged rolling contracts as a lock-in risk, and GrowHall's **published pricing with a 5% annual cap** is a direct response to this coordinator anxiety ([EdTech Impact review of Kognity](https://edtechimpact.com/products/kognity/); [GrowHall Pricing](https://www.growhall.com/pricing/)).
+| Persona | Mental model | Core JTBD | Key context |
+|---|---|---|---|
+| **DP Coordinator** | Programme oversight, IB admin | "Prove DP learning is happening + prepare cohort without spreadsheets" | Purchase gatekeeper; manages IBIS, deadlines, exam registration; fragmented across ManageBac/spreadsheets/email — [ManageBac DP Datasheet](https://www.managebac.com/files/datasheet/DP_Datasheet.pdf) |
+| **Subject Teacher** | Class-first ("who am I teaching?") | "Assign practice + see struggles + give feedback without building from scratch" | 53% consider marking frequency burdensome ([DfE](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/687056/Workload_challenge_research_projects_-_overall_summary.pdf)); IA/EE season spikes workload severely |
+| **IB Student** | Subject-centric study + goal-centric practice | "Study efficiently + get feedback + walk into exams feeling prepared" | Deadline pressure across 6 subjects + Core; switches 5+ platforms/session; "know what I don't know" = most specific unmet need — [RevisionDojo ICP](https://llms.revisiondojo.com/ib-student-icp-solution-matrix) |
 
-**The Subject Teacher** spends significant time creating or adapting IB-specific content, assigning practice, giving criterion-based feedback on IAs and EEs, and tracking class progress — often across multiple platforms ([IBO Executive Summary, NK JTA](https://www.ibo.org/globalassets/new-structure/research/pdfs/executive-summary-nk-jta.pdf)). A UK DfE study found **53% of teachers consider the depth and frequency of marking burdensome** ([DfE / NCTL Workload Challenge Research Summary](https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/687056/Workload_challenge_research_projects_-_overall_summary.pdf)), and during IA/EE season (October–February for May exams), IB teacher workload spikes severely. Their core job-to-be-done: **"Help me assign practice, see who is struggling, and give feedback without preparing everything from scratch."** Key tasks: browsing content to plan lessons, assigning questions or readings to a class, reviewing assignment results, giving structured feedback, and monitoring which students need intervention. The teacher thinks class-first (who am I teaching today?), not content-first — this means the landing page must be **"My Classes"** not a subject library. Teachers are the driving force behind initial tool requests, but the coordinator or head of school makes the final purchase decision ([eSchool News, 2016](https://www.eschoolnews.com/district-management/2016/02/19/5-ways-to-give-teachers-and-principals-more-say-in-ed-tech-buying/)).
+**Purchasing:** Teachers surface needs → Coordinator evaluates/pilots → Head of school approves budget. Free trial generating visible coordinator reporting value within first session = high-impact conversion lever — [eSchool News](https://www.eschoolnews.com/district-management/2016/02/19/5-ways-to-give-teachers-and-principals-more-say-in-ed-tech-buying/)
 
-**The IB Student** faces deadline pressure across six subjects plus Core (TOK, EE, CAS) and experiences anxiety especially around IA submission and exam preparation. IB deadlines are front-loaded: coursework submissions, IAs, and TOK components pile up before final examinations begin, creating a prolonged period of high stress ([Sparkl IB deadline management blog](https://sparkl.me/blog/?p=16485)). Students commonly switch between **five or more platforms per study session**, raising cognitive load ([AIJR conference proceedings](https://proceedings.aijr.org/index.php/ap/article/view/92/100)), and information overload predicts digital fatigue that lowers perceived academic performance ([University of Strathclyde thesis, 2025](https://pureportal.strath.ac.uk/en/studentTheses/exploring-the-influence-of-information-overload-in-the-context-of/)). Their core job-to-be-done: **"Help me study efficiently, get feedback on my work, and walk into exams feeling prepared."** The student's most specific unmet need is **"know what I don't know and practice it in the format I'll be tested in"** — platforms that surface weak topics and provide past-paper-style practice with IB mark-scheme feedback directly meet this need ([RevisionDojo IB Student ICP Solution Matrix](https://llms.revisiondojo.com/ib-student-icp-solution-matrix)). Students who rely on peer resources like Reddit's r/IBO, IB Notes, and IB Documents are signaling that official tools often fail to answer the question "what does a 7 answer actually look like?" — a gap exemplar content can fill ([CollegeVine FAQ](https://collegevine.com/faq/51238/how-to-prepare-for-ib-exams)). Passive review (re-reading notes) can feel reassuring but doesn't test whether students can produce answers under exam conditions; active retrieval practice is significantly more effective but requires purpose-built tooling ([RevisionDojo blog on why some students fail](https://www.revisiondojo.com/blog/why-some-students-fail-ib-even-after-studying)). Many IB students are 16–19 year olds accustomed to consumer-app UX standards; clunky or slow UI causes abandonment even when content is good. Students on school-licensed platforms are a captive audience but have low intrinsic motivation to use school-assigned tools unless they deliver clear and immediate study value.
+---
 
-**Purchasing decisions** follow a multi-stakeholder model in IB schools. Teachers surface needs and champion tools; the DP Coordinator evaluates fit and sometimes pilots; the head of school or business manager approves budget. Criteria prioritized include IB alignment, teacher time-savings, ease of onboarding, and total cost of ownership ([eSchool News, 2016](https://www.eschoolnews.com/district-management/2016/02/19/5-ways-to-give-teachers-and-principals-more-say-in-ed-tech-buying/); [Ed Tech Navigator procurement guide](https://kaitlyn-barker.github.io/edtechnavigator/guide-admin-procurement.html)). Cross-functional sign-off is recommended: IT coordinators check implementation readiness; curriculum directors check IB alignment. Free trials and pilot cohorts are standard — a GrowHall demo experience that generates visible coordinator reporting value within the first session is a high-impact conversion lever. Inflexible annual contracts (a named Kognity pain point from EdTech Impact reviews) represent a competitive opportunity if GrowHall offers mid-year adjustments or cohort-based licensing. Faria Education Group (ManageBac parent) actively targets coordinators and heads of school as buyers with its own procurement checklist ([Faria procurement checklist](https://www.faria.org/insights/a-procurement-checklist-for-school-leaders-evaluating-new-software/)) — indicating that coordinator-facing sales content is a recognized commercial format GrowHall should match.
+## Information architecture
 
-## A five-level content hierarchy anchors the entire information architecture
+### Content hierarchy
+**Subject Group (6) → Subject (24) → SL/HL variant → Topic → Subtopic/Lesson → Practice Item**
+- IB DP: 6 subject groups + Core (TOK, EE, CAS) — [IBO Curriculum](https://ibo.org/programmes/diploma-programme/curriculum/)
+- 28 books for 24 subjects = ~4 subjects have separate SL/HL books; expose SL/HL at subject selection level
+- Each Topic/Subtopic node = assignable unit (teacher assignment atomic unit) — [Kognity scheduling](https://intercom.help/kognity/en/articles/4212703-how-do-i-schedule-an-assignment)
 
-The platform's information architecture must reflect both the IB's programme structure and each persona's mental model. The IB DP is organized into **six subject groups** (Studies in Language and Literature; Language Acquisition; Individuals and Societies; Sciences; Mathematics; The Arts), with students taking three subjects at Higher Level and three at Standard Level ([IBO Curriculum page](https://ibo.org/programmes/diploma-programme/curriculum/)). The DP Core — Theory of Knowledge (TOK), Extended Essay (EE), and Creativity, Activity, Service (CAS) — sits outside these groups with its own assessment criteria, timelines, and coordinator tracking needs ([IBO How the DP Works](https://ibo.org/programmes/diploma-programme/what-is-the-dp/how-the-diploma-programme-works/)). GrowHall's canonical content tree should be: **Subject Group (6) → Subject (24) → SL/HL variant → Topic (IB syllabus unit) → Subtopic/Lesson → Practice Item (question, activity, or mock paper section)**. The fact that GrowHall has 28 textbooks for 24 subjects confirms that approximately 4 subjects have separate SL/HL books; the IA must expose the **SL/HL distinction at the subject selection level**, not buried in content metadata ([GrowHall](https://www.growhall.com/)). Each content node at the Topic or Subtopic level should be "assignable" — usable as the atomic unit of a teacher assignment — consistent with Kognity's pattern where assignments can be created from any module or lesson ([Kognity how to schedule an assignment](https://intercom.help/kognity/en/articles/4212703-how-do-i-schedule-an-assignment)).
+### Top-level sitemap by persona
 
-The proposed top-level sitemap, organized by persona entry point:
+**Coordinator:** Overview (health metrics, adoption) → Subjects (cross-subject coverage) → Teachers (access, activity) → Students (cross-subject progress) → Classes (roster config) → DP Calendar / Deadlines (IB-mandated + school-internal, coordinator-editable only) — benchmarked against [Kognity Admin](https://intercom.help/kognity/en/articles/12801651-understanding-the-admin-dashboard) + [ManageBac eCoursework](https://help.managebac.com/hc/en-us/articles/58325028625049-IB-Diploma-eCoursework-Dashboard)
 
-**Coordinator view** should have six primary sections mirroring Kognity's admin panel but adding IB-specific timeline management: Overview (school health metrics, adoption rate, at-a-glance performance), Subjects (cross-subject coverage and performance), Teachers (staff access, activity, class assignments), Students (individual student progress across all subjects), Classes (class configuration and roster management), and DP Calendar / Deadlines (IB-mandated programme deadlines plus school-internal deadlines, editable only by the coordinator) ([Kognity Admin Dashboard](https://intercom.help/kognity/en/articles/12801651-understanding-the-admin-dashboard); [ManageBac eCoursework Dashboard](https://help.managebac.com/hc/en-us/articles/58325028625049-IB-Diploma-eCoursework-Dashboard)). ManageBac's eCoursework Dashboard — which shows pending submissions, submitted requirements, overdue coursework, and subject coverage — is the benchmark to match for the coordinator's IA/EE/CORE tracking needs ([ManageBac eCoursework Dashboard](https://help.managebac.com/hc/en-us/articles/58325028625049-IB-Diploma-eCoursework-Dashboard)).
+**Teacher:** "My Classes" landing (class-first) → per-class: Content browser + Assignments panel + Student progress + Feedback interface — [Kognity Student Guide](https://kognity.com/wp-content/uploads/2023/01/Student-Experience-Guide_2022.pdf); [Toddle setup](https://coda.io/@arti-gupta/toddle-2-0-help-center-content/understanding-the-course-based-setup-on-toddle-6)
 
-**Teacher view** should land on "My Classes" — a dashboard showing all assigned classes with per-class summary cards (completion rate, recent assignment results, flagged students). Entering a class reveals: a content browser (textbook topics and subtopics), an assignments panel (create, schedule, review), student progress (class-level and individual drilldowns), and a feedback interface. Kognity's teacher view follows this pattern — personal dashboard → class → Insights + Learning Material + Assignments ([Kognity Student Experience Guide 2022](https://kognity.com/wp-content/uploads/2023/01/Student-Experience-Guide_2022.pdf)) — and Toddle structures educator navigation around Class (day-to-day teaching) and Course (planning, grading, reporting) ([Toddle course-based setup help](https://coda.io/@arti-gupta/toddle-2-0-help-center-content/understanding-the-course-based-setup-on-toddle-6)).
+**Student:** My Subjects (mastery indicators) + Continue Where You Left Off + Upcoming Deadlines + Quick Practice Entry — dual entry: subject-centric (textbook) and goal-centric (practice/mock) — [Kognity Student Guide](https://kognity.com/wp-content/uploads/2023/01/Student-Experience-Guide_2022.pdf); [Revision Village Help](https://help.revisionvillage.com/en/welcome-to-revision-village)
 
-**Student view** should offer two simultaneous entry points: subject-centric (read my textbook, browse by topic) and goal-centric (practice a topic, take a mock, review flashcards). Kognity students see all subjects from a personal dashboard with strength bars per subtopic ([Kognity Student Experience Guide 2022](https://kognity.com/wp-content/uploads/2023/01/Student-Experience-Guide_2022.pdf)); Revision Village structures practice by subject → topic → sub-topic → question set with filter dimensions for question type, paper type, and difficulty ([Revision Village Help Center](https://help.revisionvillage.com/en/welcome-to-revision-village)). The ideal student landing page shows: **My Subjects (with per-subject mastery indicators) + Continue Where You Left Off + Upcoming Deadlines + Quick Practice Entry**.
+---
 
-## Six core user flows define the product's functional skeleton
+## Six core user flows
 
-**Flow 1: School Onboarding.** This follows a four-stage arc: account provisioning → subject/cohort configuration → teacher invitation → student rostering. The design must handle two distinct sub-personas within the coordinator role: a **technical admin** (IT director or business manager) handling rostering and SSO, and the **DP Coordinator** configuring subjects, cohort years, and DP calendar — these two tasks must be completable in either order and by different people ([Kognity how to add students and classes as admin](https://intercom.help/kognity/en/articles/3375599-how-to-add-students-and-classes-as-an-admin-teacher)). For Toddle-integrated schools, the entry point may be entirely within Toddle; for standalone GrowHall schools, the platform needs its own onboarding wizard. Kognity supports two rostering paths: manual CSV import and automated sync via Clever or Edlink ([Kognity Admin Dashboard](https://intercom.help/kognity/en/articles/12801651-understanding-the-admin-dashboard)). GrowHall should support Toddle sync, manual CSV, and — in Tier 2 — ManageBac and broader LMS roster sync. The most common failure point is student email/SSO mismatch; the design must surface clear error states and a manual override path ([Summit K12 help article](https://summitk12.zendesk.com/hc/en-us/articles/13804168958356)).
+### Flow 1: School onboarding
+Four stages: account provisioning → subject/cohort config → teacher invitation → student rostering. Two sub-personas within coordinator role: technical admin (IT/SSO) + DP Coordinator (subjects/calendar). Support: Toddle sync, manual CSV, and (Tier 2) ManageBac/LMS roster sync. Most common failure: student email/SSO mismatch — surface clear errors + manual override — [Summit K12](https://summitk12.zendesk.com/hc/en-us/articles/13804168958356)
 
-**Flow 2: Teacher Assignment Creation.** The most friction-free pattern starts content-first: the teacher is browsing a topic in the textbook, sees questions, and assigns them in one click without leaving the content view. Kognity offers two entry points — from the Assignments menu (task-first) or from the "Assign to students" option beside each module (content-first) — and GrowHall should replicate both ([Kognity how to create and send a question assignment](https://intercom.help/kognity/en/articles/3668774-how-do-i-create-and-send-a-question-assignment)). The creation flow should include: select content node(s) → choose assignment type (reading, question set, mock section) → configure due date and class → preview → publish or save as draft. Scheduled assignments (set a future due date) let teachers plan an entire unit's assignments in one session at the start of a term. Results should surface in two modes: per-assignment view (after a specific task) and always-on class dashboard (rolling performance without waiting for an assignment).
+### Flow 2: Teacher assignment creation
+Content-first (browsing topic → sees questions → assigns in one click) + task-first (Assignments menu). Select content node(s) → configure type/due date/class → preview → publish or save as draft. Scheduled assignments let teachers plan entire unit at term start. Results in two modes: per-assignment + rolling class dashboard — [Kognity assignments](https://intercom.help/kognity/en/articles/3668774-how-do-i-create-and-send-a-question-assignment)
 
-**Flow 3: Student Study Session.** The ideal student flow is: **My Subjects → Subject page (topics with mastery indicators) → Topic page (subtopics + lesson list) → Lesson reader (textbook + inline AI assistant) → End-of-lesson practice (3–5 questions) → Subtopic mastery bar updates** ([Kognity Student Experience Guide 2022](https://kognity.com/wp-content/uploads/2023/01/Student-Experience-Guide_2022.pdf)). This creates a closed read→practice→track loop per session. A "next lesson" affordance that returns students to exactly where they left off reduces drop-off, especially on mobile ([lazarev.agency LMS UX analysis](https://www.lazarev.agency/articles/lms-ux)). SL/HL choice should be persistent and set at enrollment; it filters all content the student sees.
+### Flow 3: Student study session
+My Subjects → Subject (topics + mastery) → Topic (subtopics + lessons) → Lesson reader (textbook + AI) → End-of-lesson practice (3–5 Qs) → Mastery bar updates. "Next lesson" affordance reduces drop-off — [lazarev.agency LMS UX](https://www.lazarev.agency/articles/lms-ux). SL/HL = persistent, set at enrollment.
 
-**Flow 4: Mock Exam.** Mock exam mode should be a **clearly distinct UI state** from practice mode: exam timer, paper-style layout, no AI assistant, copy-paste restrictions, and a results screen mapping performance to IB mark-scheme criteria. RevisionDojo's mobile guidance recommends completing mock questions in manageable sets rather than full papers on small screens ([RevisionDojo app guide](https://www.revisiondojo.com/blog/revisiondojo-app-ios-android-guide)). GrowHall should support both full-paper mocks and topic-specific timed question sets.
+### Flow 4: Mock exam
+Distinct UI state: exam timer, paper-style layout, no AI assistant, copy-paste restrictions, results mapped to IB mark-scheme criteria. Support both full-paper mocks and topic-specific timed sets — [RevisionDojo app guide](https://www.revisiondojo.com/blog/revisiondojo-app-ios-android-guide)
 
-**Flow 5: Coordinator Cohort Monitoring.** The coordinator needs a single cross-subject view showing: usage rate by subject and class (are students actually using the content?), performance by subject/topic (where are students weakest across the cohort?), and IA/EE/TOK/CAS submission progress. ManageBac's coordinator dashboard — which shows subject-by-subject IA submission status, TOK/EE/CAS completion per student, overdue items flagged, and submission coverage percentage — is the benchmark ([ManageBac eCoursework Dashboard](https://help.managebac.com/hc/en-us/articles/58325028625049-IB-Diploma-eCoursework-Dashboard)). The coordinator should be the sole user who can set or modify programme calendar dates, matching the IB's governance model.
+### Flow 5: Coordinator cohort monitoring
+Single cross-subject view: usage by subject/class + performance by subject/topic + IA/EE/TOK/CAS submission progress. Benchmark: ManageBac eCoursework Dashboard (pending, submitted, overdue, coverage) — [ManageBac eCoursework](https://help.managebac.com/hc/en-us/articles/58325028625049-IB-Diploma-eCoursework-Dashboard). Coordinator = sole user modifying programme dates.
 
-**Flow 6: Deadline and Notification System.** GrowHall needs three notification layers: **(1) Programme calendar** — coordinator-managed dates for TOK essays, EE viva, IA submission, IBIS deadlines, pre-populated with the typical May/November session structure and editable by the coordinator; **(2) Assignment deadlines** — teacher-set due dates with automated student notifications and a teacher view of overdue submissions; **(3) Exam countdowns** — displayed on student subject pages as days-to-exam for each subject. Mobile push notifications for approaching deadlines (3 days, 1 day) are table-stakes; web notifications cover desktop. The coordinator must manage DP1 and DP2 cohorts simultaneously, with different deadlines for each exam session ([RevisionDojo: coordinator fall assessment calendar blog](https://www.revisiondojo.com/blog/coordinators-set-up-realistic-fall-assessment-calendars)).
+### Flow 6: Deadline and notification system
+Three layers: **(1)** Programme calendar (coordinator-managed, pre-populated May/Nov, coordinator-editable only) **(2)** Assignment deadlines (teacher-set, auto notifications, overdue view) **(3)** Exam countdowns (days-to-exam on student subject pages). Mobile push (3 days, 1 day) = table stakes. Coordinator manages DP1 + DP2 simultaneously — [RevisionDojo fall calendar](https://www.revisiondojo.com/blog/coordinators-set-up-realistic-fall-assessment-calendars)
 
-## UI patterns should prioritize actionability over information density
+---
 
-**Textbook reading** should use a constrained content column (**max ~700px or 65–75 characters per line**) with generous side whitespace that doubles as an annotation gutter. Persistent toolbars for highlight color and note-taking are table stakes; the differentiation point is how well notes are surfaced later in a dedicated review mode — Coursera saves highlights in lecture transcripts to a sidebar accessible during the lecture, and edX collects annotations both inline and on a dedicated Notes page linking back to each source location ([Coursera blog: unified note-taking](https://blog.coursera.org/ready-for-retention-presenting-a-unified-note-taking-experience/); [Open edX learner guide – notes](https://docs.openedx.org/en/ulmo/learners/SFD_notes.html); [Pearson Realize Reader annotations](https://help.pearsoncmg.com/realize/student/en/Content/RR_OnlineHelp/Menu/rr_highlights.htm)). Digital reading increases skimming risk compared to print — a 2025 mixed-methods study of 26 students found that a printed textbook with a companion app was associated with lower cognitive load and higher engagement than a pure digital textbook, suggesting the digital-only reading experience needs compensating design interventions ([Frontiers in Education 2025](https://www.frontiersin.org/articles/10.3389/feduc.2025.1660133/full); [Vermont State CTLI resource](https://ctli.vermontstate.edu/9qk4)). Section-level progress anchors (a mini table of contents or sticky section header) can encourage more intentional pacing. For GrowHall's science and math subjects, **server-side KaTeX pre-rendering with MathML fallback** is recommended: KaTeX is faster at rendering common equations, while MathJax has broader LaTeX command coverage (~99% vs. ~85%); for accessibility-first production, server-side pre-rendering to MathML gives both performance and screen reader accessibility ([gauravtiwari.org KaTeX/MathJax comparison](https://gauravtiwari.org/course/latex-for-students/math-on-the-web/katex-mathjax); [disabilityworld.org math accessibility](https://www.disabilityworld.org/articles/math-accessibility-mathml-mathjax/)). Inline video and interactive elements should be embedded in the reading flow but should not auto-play. Kognity already includes reading assistance, text-to-speech, and translation tools alongside interactive content — these are baseline expectations for GrowHall ([Kognity IB DP platform](https://kognity.com/kognity-for-ib-diploma-programme-online-platform)).
+## UI pattern benchmarks
 
-**Assessment interfaces** should follow a single-question-at-a-time flow with a progress indicator, immediate per-attempt feedback, model answer reveals, and question-type variety beyond MCQ — Khan Academy's interim assessments include multiple choice, multiple select, drop-down, math expression entry, and a two-part "Explain Your Thinking" item, and cannot return to earlier questions ([Khan Academy support: interim assessments](https://support.khanacademy.org/hc/en-us/articles/48034028290573-What-do-interim-assessments-look-like)). The critical differentiator is **distractor-specific explanations** — each wrong answer should have its own explanation for why it is wrong, with a feedback panel showing a model answer plus distractor-specific reasoning ([JCU TEL Design MCQ guidance](https://www.jcu.edu.au/edqs/tel-design/assessment-and-feedback/multiple-choice-questions); [Raspberry Pi: better online MCQs](https://www.raspberrypi.org/blog/better-online-multiple-choice-questions-education-edtech/)). Items should be phrased as complete, standalone questions (not fill-in-the-blank stems), kept concise, with all options similar in length so the correct option does not stand out visually ([Brock University MCQ guidance](https://brocku.ca/pedagogical-innovation/developing-more-meaningful-multiple-choice-questions-mcq/); [NC State Delta MCQ guide](https://teaching-resources.delta.ncsu.edu/multiplechoice/)). For essay/long-answer items, the interface needs a text editor with basic formatting, word count, and an equation input (AssessPrep offers a Wiris math equation editor on its highest tier — [AssessPrep plans](https://www.assessprep.com/plans)), with AI-assisted draft review giving criteria-based hints before submission — not a grade. The IBO's digital exam rollout (pilots May 2026, full rollout 2030s) makes on-screen assessment interface design increasingly important ([IBO digital examinations page](https://ibo.org/programmes/diploma-programme/assessment-and-exams/digital-examinations-for-the-dp-and-cp/)).
+### Textbook reading
+- Constrained content column: max ~700px / 65–75 chars/line; side whitespace = annotation gutter
+- Persistent highlight/note toolbar; differentiation = how notes surface later (review mode/summary panel) — [Coursera](https://blog.coursera.org/ready-for-retention-presenting-a-unified-note-taking-experience/); [Open edX](https://docs.openedx.org/en/ulmo/learners/SFD_notes.html)
+- Digital reading increases skimming vs. print; section-level progress anchors counter this — [Frontiers in Education 2025](https://www.frontiersin.org/articles/10.3389/feduc.2025.1660133/full)
+- Math: server-side KaTeX pre-rendering + MathML fallback — [gauravtiwari.org](https://gauravtiwari.org/course/latex-for-students/math-on-the-web/katex-mathjax)
 
-**Progress visualization** should frame around mastery per topic rather than raw completion percentage, to align with IB's criterion-referenced grading. Topic mastery bars (by subject and sub-topic) are more credible to IB students and teachers because they mirror IB assessment and avoid the false signal of "50% read = 50% ready" ([Kognity Student Experience Guide 2022](https://kognity.com/wp-content/uploads/2023/01/Student-Experience-Guide_2022.pdf)). A combined skill progress bar with a mastery growth line (as in the MEITREX competency model) provides both completion and proficiency signals in one component ([University of Stuttgart thesis on progress visualization](https://elib.uni-stuttgart.de/server/api/core/bitstreams/5fbf6d68-0ab8-4ed5-a64a-5de68e832c64/content)). Completion rings (Apple Fitness-style) suit a "study sessions this week" widget, not chapter completion — older students (IB age 16–19) prefer visualizations emphasizing long-term cumulative progress over within-week progress ([UCLan study, Xu & Read](https://clok.uclan.ac.uk/53308/8/53308%20Xu%20%26%20Read%20VOR.pdf)). Streaks carry engagement benefit (Duolingo uses streaks as a core retention mechanism — [Blake Crosley Duolingo guide](https://blakecrosley.com/guides/design/duolingo)) but risk punishing students during exam periods; a "streak shield" or "grace day" mechanic is likely necessary ([DEV Community: Duolingo gamification](https://dev.to/pocket_linguist/why-duolingos-gamification-works-and-when-it-doesnt-1d4)). Note: a 2025 Utrecht University study found that gamified feedback with points and progress bars enhanced motivation but did not improve learning outcomes — meaning these mechanics must complement mastery-based tracking, not replace it ([Computers in Human Behavior 2025, Utrecht](https://research-portal.uu.nl/ws/portalfiles/portal/277804433/1-s2.0-S0747563225003097-main.pdf)). Student analytics should use qualitative language ("strong," "needs practice") rather than raw percentages, with a recommended mastery-level progression: **Familiar → Practiced → Mastered** per topic, linked to actual assessment performance.
+### Assessment interface
+- Single-question-at-a-time + progress indicator + immediate feedback + model answers
+- Differentiator: distractor-specific explanations (why each wrong answer is wrong) — [JCU TEL](https://www.jcu.edu.au/edqs/tel-design/assessment-and-feedback/multiple-choice-questions)
+- Complete standalone questions, concise, all options similar length — [Brock MCQ](https://brocku.ca/pedagogical-innovation/developing-more-meaningful-multiple-choice-questions-mcq/)
+- Essay: text editor + word count + equation input + AI-assisted draft review (hints, not grades)
 
-**Analytics operate at three distinct scopes** that require different design treatments. *Teacher analytics (class-level)*: class-level completion rates, assignment scores, and question-level error rates are table stakes (Kognity already provides these — [Kognity analytics page](https://kognity.com/products/ibdp/features/analytics-data/)). The differentiator is a **"Who needs help now?"** smart alert surface that flags the two or three students most at risk per topic this week, with a one-click action (send message, assign remedial questions). AssessPrep's criterion-based analytics tagged to IB assessment standards ([Software Advice AssessPrep](https://www.softwareadvice.com/product/528622-AssessPrep)) is the depth benchmark. Data to intentionally hide: individual score comparisons between students (privacy), raw time-on-task unless anomalous, and raw question counts without context. *Coordinator analytics (school-level)*: ManageBac's eCoursework Dashboard — which shows subject-by-subject IA submission status, TOK/EE/CAS completion per student, overdue items flagged, and submission coverage percentage — is the benchmark to match ([ManageBac eCoursework Dashboard](https://help.managebac.com/hc/en-us/articles/58325028625049-IB-Diploma-eCoursework-Dashboard)). GrowHall has an opportunity to unify teacher and coordinator views in a single product since it covers all 24 subjects with Toddle's rostering layer — no other single-product IB content platform does this. *Student self-monitoring*: Kognity's strength bars per subtopic give students visual mastery without requiring raw score interpretation ([Kognity Student Experience Guide 2022](https://kognity.com/wp-content/uploads/2023/01/Student-Experience-Guide_2022.pdf)). Schools typically run ManageBac + Kognity + a mock exam tool separately; no single tool currently provides a coherent analytics view across all three scopes — this is GrowHall's consolidation opportunity ([G2 discussion on consolidated IB tools](https://www.g2.com/discussions/what-curriculum-management-tools-consolidate-everything-in-one-place-with-ib-standards-integration-and-assessment-support)).
+### Progress visualization
+- Topic mastery bars > raw completion % (aligns with IB criterion-referenced grading)
+- Completion rings for "study sessions this week" widget only, not chapter completion
+- Mastery progression: **Familiar → Practiced → Mastered** per topic, linked to assessment performance
+- Streaks carry engagement benefit but need "grace day" mechanic during exam periods — [DEV Community](https://dev.to/pocket_linguist/why-duolingos-gamification-works-and-when-it-doesnt-1d4)
+- Gamified feedback enhanced motivation but not learning outcomes — [Utrecht 2025](https://research-portal.uu.nl/ws/portalfiles/portal/277804433/1-s2.0-S0747563225003097-main.pdf)
 
-**Teacher dashboards** face a known failure mode: the gap between data shown and actionable next steps. Research consistently finds that **teachers struggle to interpret dashboard data because information is not framed in an actionable way** — and adoption is chronically low, with most teachers accessing analytics tools for only a very short time ([Iowa State study, par.nsf.gov/10356601](https://par.nsf.gov/servlets/purl/10356601); [Canvas Discussion Analytics study, CEUR-WS](https://ceur-ws.org/Vol-4343/paper4_lena.pdf)). A further tension: what teachers ask for in dashboard design and what actually helps them interpret data can diverge; teacher input is valuable but not sufficient as the only design guide ([Springer Learning Analytics journal 2023](https://Educationaltechnologyjournal.springeropen.com/counter/pdf/10.1186/s41239-023-00394-6.pdf)). Dashboard layout pattern: summary overview card at top (class health in one line) → drill-down by topic or student → action triggers. Use the simplest chart forms possible — teacher visualization literacy is an under-examined design constraint — and use pre-attentive visual processing to enable fast reading of overview data while avoiding alert fatigue from non-prioritized alerts ([Learning Analytics journal, Springer](https://link.springer.com/article/10.1186/s41239-021-00313-7); [NN/g data visualizations guidance](https://www.nngroup.com/topic/data/)).
+### Teacher dashboard
+- Known failure mode: gap between data shown and actionable next steps — [Iowa State](https://par.nsf.gov/servlets/purl/10356601)
+- Differentiator: "Who needs help now?" — flag 2–3 at-risk students/topic/week + one-click action
+- Layout: summary overview card → drill-down by topic/student → action triggers
+- Simplest chart forms; avoid alert fatigue — [NN/g](https://www.nngroup.com/topic/data/)
 
-**The AI assistant** should use a persistent side panel (not a full-screen modal) grounded in teacher-provided course materials, with a **hint-then-reveal interaction flow**: the AI gives a Socratic hint first, only revealing the concept/answer after the student has articulated their understanding ([arxiv 2509.08862](https://arxiv.org/html/2509.08862v1); [arxiv 2604.11836](https://arxiv.org/html/2604.11836v1)). A split-screen prototype from academic research places the learning-material pane and chatbot pane side by side, keeping questions visually tied to content on screen ([arxiv 2603.07277](https://arxiv.org/pdf/2603.07277)). This aligns with IB's inquiry-based learning philosophy and the IBO's AI Design Principles, which emphasize that AI tools should support human decision-making rather than replace it ([IBO, "Co-creating our approach to AI"](https://ibo.org/news/news-about-the-ib/updated-ai-design-principles/)). Teacher control is a commercial necessity: teachers must be able to disable AI access per assignment or topic (exam simulation mode). The AI response panel should show which textbook passage it is drawing from, reducing hallucination trust concerns ([arxiv 2605.06963](https://arxiv.org/html/2605.06963v1)). Key interface principles from academic research: intuitive navigation without training, visible progress indicators, on-demand assistance across devices; the AI should listen more than it talks and keep explanations concise ([TU Delft repository thesis](https://repository.tudelft.nl/file/File_43aa54cf-17f9-47f9-9b1a-bcd6a0dee4c5)). Academic integrity is a core design tension, not a secondary concern — a Purdue guardrailed tutor treats avoiding direct answer-giving as the primary constraint ([arxiv 2606.09845](https://arxiv.org/html/2606.09845v1)). Kognity added an "AI Buddy" for student revision in 2024/2025 ([Kognity What's New](https://kognity.com/resources/whats-new-in-kognity-for-ib-dp/)), confirming AI assistants are fast-moving table stakes, not a differentiator in themselves — the differentiation is in depth and guardrails.
+### AI assistant
+- Persistent side panel (not overlay), grounded in course materials
+- **Hint-then-reveal:** Socratic hint first, answer only after student articulates understanding — [arxiv 2509.08862](https://arxiv.org/html/2509.08862v1)
+- Teacher must disable AI per assignment/topic (exam simulation mode)
+- AI response shows source textbook passage — [arxiv 2605.06963](https://arxiv.org/html/2605.06963v1)
 
-**Mobile and responsive design** should be mobile-informed, not mobile-first: tablets and laptops are the dominant learning devices for long-form content, while phones serve short-session, notification-driven interactions. People use tablets much more often while sitting, often in a stand or on a table, further from the user than a hand-held phone — text and graphics need to be larger on tablet layouts ([ADL mobile UX review](https://adlnet.gov/projects/mobile-ux)). Phone-first patterns worth investing in early: push notifications for deadlines, a "what's due" daily dashboard, quick reference search, and progress check — RevisionDojo's mobile guidance recommends completing mock questions in manageable sets rather than full papers on small screens ([RevisionDojo app guide](https://www.revisiondojo.com/blog/revisiondojo-app-ios-android-guide)). The OSC Study app hides header and footer navigation while scrolling revision-guide pages to maximize content space on small screens — a pattern worth adopting ([ManageBac/OSC Study App blog](https://www.managebac.com/blog/improved-usability-and-navigation-for-the-osc-study-app)). Responsive layout should reflow to a single column on mobile (≤480px), with the AI side panel collapsing to a floating action button that opens a bottom sheet. Design for interruptions and poor connectivity: state management must account for backgrounded apps and intermittent connectivity; students should always see how much of a module is complete and what comes next ([Programming Insider: mobile-first edtech UX](https://programminginsider.com/ux-ui-in-edtech-designing-mobile-first-curriculums-for-teen-learners/)). No horizontal scrolling or pinch-to-zoom; cross-device continuity with no re-login required ([D2L Brightspace mobile](https://www.d2l.com/the-best-mobile-learning-experience/)). Data consistency across devices is a trust requirement — inconsistent data between phone and desktop causes abandonment ([D2L Brightspace mobile](https://www.d2l.com/the-best-mobile-learning-experience/)). BYOD and school-issued Chromebooks or iPads are the most common device configurations in IB schools. iPad's portrait orientation and high resolution are cited advantages for reading; Chromebooks are valued for cost and manageability — device choice affects UX assumptions around keyboard vs. touch and screen size ([ASCD: Choosing the Right Device](https://ascd.org/el/articles/choosing-the-right-device)). In IB schools across Africa, Latin America, and Southeast Asia, slow connectivity is an operational reality; features requiring real-time sync may need offline fallbacks, and offline reading support (chapter caching) is a differentiator in these markets ([World Bank Jobs and Development blog](https://blogs.worldbank.org/en/jobs/how-provide-online-learning-and-skills-training-youth-low-bandwidth-areas); [ArXiv: Internet for Education in the Global South](https://ar5iv.arxiv.org/html/1808.09496)). School IT administrators — not students or teachers — often control device management; tools requiring non-standard browser extensions or native app installs face adoption friction in managed environments ([IBO: Technology in the DP](https://ibo.org/globalassets/new-structure/research/pdfs/technology-in-the-dp-summary-en.pdf)).
+### Mobile
+- Mobile-informed, not mobile-first: tablets/laptops for long-form; phones for notifications, "what's due", quick search
+- Responsive: single column ≤480px; AI side panel → FAB + bottom sheet on mobile
+- Offline chapter caching differentiator in SE Asia, Africa, Latin America — [World Bank](https://blogs.worldbank.org/en/jobs/how-provide-online-learning-and-skills-training-youth-low-bandwidth-areas)
+- No horizontal scroll; cross-device continuity; no re-login — [D2L Brightspace](https://www.d2l.com/the-best-mobile-learning-experience/)
 
-## Design specifications: typography, color, spacing, and component guidance
+---
 
-This section provides concrete specifications a designer can use directly in a design system or component library.
+## Design specifications
 
-**Typography.** Body text: 16–18px (1rem base), line height 1.5–1.6, max content width 680–720px (~65–75 characters per line). Display headings can use a contrasting typeface. Code and formula blocks: monospace at 90% of body size. A 2025 systematic review of 42 peer-reviewed studies in *Visible Language* concludes that serif vs. sans-serif is **not a significant legibility factor** — choose based on brand, not legibility assumptions ([Visible Language review, Ho Sang & Petrarca, 2025](https://journals.uc.edu/index.php/vl/article/download/8855/7099/13208)). Paragraphs should be short on screens; long paragraphs are harder to read on digital surfaces ([ALA: build better content readability](https://www.ala.org/accessibility/build-better-content-readability)). Use relative font units (rem, em) rather than fixed pixels; content must adapt to different screen sizes without horizontal scrolling, and users must be able to resize text and change line height and letter spacing ([W3C WCAG 2.1](https://www.w3.org/TR/wcag21/)). Recommended type scale (relative to 1rem = 16–18px base):
+### Typography
 
 | Element | Size | Weight | Line height |
 |---|---|---|---|
@@ -71,144 +111,132 @@ This section provides concrete specifications a designer can use directly in a d
 | H1 / page title | 2rem | Bold (700) | 1.2 |
 | Code / math | 0.9rem (monospace) | Regular (400) | 1.5 |
 
-**Color system.** Use a maximum of **5–6 semantic colors**: primary (brand action), secondary (supporting), success/mastery (green family), warning/review-needed (amber family), error/incorrect (red family), and neutral (gray scale). **Never use color alone** to indicate assessment correctness — always pair with an icon and text label per WCAG 1.4.1 ([Auburn University color contrast guide](https://auburn.edu/administration/oacp/digital-accessibility/colorcontrast.php)). WCAG AA minimums: **4.5:1 contrast for body text, 3:1 for large text** (18pt/24px or 14pt/~19px bold) ([W3C WCAG 2.1](https://www.w3.org/TR/wcag21/)). Most typography best practices go beyond WCAG minimums ([Stanford UIT typography accessibility](https://uit.stanford.edu/accessibility/concepts/typography)). Dark mode support is recommended: significant for students studying at night. System font fallback stack for performance on slow connections.
+- Serif vs. sans-serif not a significant legibility factor (42-study review) — [Visible Language 2025](https://journals.uc.edu/index.php/vl/article/download/8855/7099/13208)
+- Use relative units (rem, em); content adapts without horizontal scroll — [W3C WCAG 2.1](https://www.w3.org/TR/wcag21/)
+- Max content width: 680–720px (~65–75 chars/line)
 
-**Spacing and layout.** Content column max-width: 680–720px. Annotation gutter: remaining horizontal space on each side, min 40px on desktop. Responsive breakpoints: ≤480px (phone, single column), 481–1024px (tablet, constrained two-column), 1025px+ (desktop, full layout with sidebar). The AI side panel should occupy ~320–400px on desktop, collapsing to a floating action button + bottom sheet on mobile. Assessment question containers should use a constrained width matching the content column for visual consistency between reading and practice modes.
+### Color system
+- Max 5–6 semantic colors: primary, secondary, success/mastery, warning, error, neutral
+- Never color alone for correctness — pair with icon + text label (WCAG 1.4.1) — [Auburn](https://auburn.edu/administration/oacp/digital-accessibility/colorcontrast.php)
+- WCAG AA: 4.5:1 body text, 3:1 large text (18pt/24px or 14pt bold) — [W3C WCAG 2.1](https://www.w3.org/TR/wcag21/)
+- Dark mode recommended (students studying at night); system font fallback stack
 
-**Math rendering.** Server-side KaTeX pre-rendering with MathML fallback. KaTeX is faster at rendering (~85% LaTeX command coverage); MathJax has ~99% coverage but heavier client-side load. For IB science and math subjects with many equations per page, server-side pre-rendering to MathML gives both performance and accessibility ([gauravtiwari.org KaTeX/MathJax comparison](https://gauravtiwari.org/course/latex-for-students/math-on-the-web/katex-mathjax); [disabilityworld.org math accessibility](https://www.disabilityworld.org/articles/math-accessibility-mathml-mathjax/)).
+### Spacing and layout
+- Content column: 680–720px max. Annotation gutter: remaining space, min 40px desktop
+- Breakpoints: ≤480px (phone, single column), 481–1024px (tablet, constrained two-column), 1025px+ (desktop + sidebar)
+- AI side panel: ~320–400px desktop; FAB + bottom sheet on mobile
+- Assessment containers match content column width for visual consistency
 
-**Component patterns summary.** Mastery indicator: horizontal bar segmented into Familiar / Practiced / Mastered states, using success color scale (light→dark green). Progress ring: for weekly study habit tracking only, not content completion. Alert card: "Who needs help" surface with student name, topic, metric, and one-click action button. Assignment card: content node title + type badge + due date + class tag + status pill. Deadline row: date, title, type badge (IB / School / Assignment), days remaining counter with urgency color. AI chat bubble: source citation pill linking back to textbook section, visually distinct from content text (e.g., lighter background, indented).
+### Component patterns
+- **Mastery indicator:** horizontal bar segmented into Familiar / Practiced / Mastered (light→dark green)
+- **Progress ring:** weekly study habit tracking only
+- **Alert card:** "Who needs help" — student name, topic, metric, one-click action
+- **Assignment card:** content title + type badge + due date + class tag + status pill
+- **Deadline row:** date, title, type badge (IB/School/Assignment), days remaining + urgency color
+- **AI chat bubble:** source citation pill linking to textbook section, visually distinct from content
 
-## Competitive gap analysis ranked by persona
+---
 
-The following tables rank GrowHall's missing features by impact for each persona, drawing from the complete feature inventory in the research notes. Each gap maps to a confirmed competitor capability.
+## Competitive gap analysis by persona
 
-**Coordinator — ranked gaps:**
+### Coordinator gaps
 
-| Priority | Gap | Why it matters | Who has it |
-|---|---|---|---|
-| Critical | LMS integrations beyond Toddle | ManageBac is used by the majority of IB schools; without it, every ManageBac school faces adoption friction | Kognity (50+ LMS via Edlink) |
-| Critical | Cross-subject cohort analytics dashboard | No single view of programme-wide progress — the coordinator's #1 unmet need | ManageBac; Kognity |
-| High | IB deadline tracking + IA/EE/CORE submission management | ManageBac owns this workflow; GrowHall must build it or rely on Toddle | ManageBac |
-| Medium (rising) | Digital exam delivery readiness | IBO DP digital exams piloted May 2026; AssessPrep addresses this | AssessPrep |
-| Medium | Year-on-year cohort comparison | Kognity offers this for leadership reporting | Kognity |
+| Priority | Gap | Who has it |
+|---|---|---|
+| Critical | LMS integrations beyond Toddle | Kognity (50+ LMS via Edlink) |
+| Critical | Cross-subject cohort analytics | ManageBac; Kognity |
+| High | IB deadline tracking + IA/EE/CORE submission management | ManageBac |
+| Medium↑ | Digital exam delivery readiness | AssessPrep |
 
-**Teacher — ranked gaps:**
+### Teacher gaps
 
-| Priority | Gap | Why it matters | Who has it |
-|---|---|---|---|
-| Critical | Editable assessment creation | Most cited Kognity teacher complaint — assessments cannot be modified; potential whitespace for GrowHall | No one (whitespace) |
-| High | Criterion-based marking / rubric grader | IB assessment is criterion-referenced; teachers need rubric-mapped marking | AssessPrep; RevisionDojo |
-| High | Performance heatmaps by topic | Visual identification of class-wide weak areas | Kognity |
-| Medium | AI Tutor builder without Toddle dependency | Toddle's AI Tutor builder requires Toddle; standalone GrowHall teachers lack this | Toddle |
-| Medium | Student engagement tracking (time-on-task, attempt counts) | Per-student time on task, attempts, accuracy for identifying disengaged students | Kognity |
+| Priority | Gap | Who has it |
+|---|---|---|
+| Critical | Editable assessment creation | Whitespace (Kognity can't either) |
+| High | Criterion-based marking / rubric grader | AssessPrep; RevisionDojo |
+| High | Performance heatmaps by topic | Kognity |
 
-**Student — ranked gaps:**
+### Student gaps
 
-| Priority | Gap | Why it matters | Who has it |
-|---|---|---|---|
-| Critical | AI coursework grader (IA/EE/TOK) | Highest-anxiety assessment type; IA/EE deadlines are fixed milestones creating predictable demand | RevisionDojo (Jojo AI) |
-| High | Predicted papers (per exam session) | Direct exam preparation value; both top student competitors offer this | RevisionDojo; Revision Village |
-| High | Spaced repetition flashcards | Standard study science feature for long-term retention | RevisionDojo |
-| High | Study planner | Students need deadline management across 6 subjects + Core | RevisionDojo |
-| Medium | Timed exam builder (custom) | Build custom timed practice from question bank, not just pre-made mocks | RevisionDojo |
-| Medium | Gamification (streaks, badges, leaderboards) | Engagement/retention lever — RevisionDojo has 650,000+ users with these mechanics | RevisionDojo |
-| Medium | Mobile app (iOS/Android) | GrowHall appears web-only; RevisionDojo has native iOS | RevisionDojo |
+| Priority | Gap | Who has it |
+|---|---|---|
+| Critical | AI coursework grader (IA/EE/TOK) | RevisionDojo (Jojo AI) |
+| High | Predicted papers, spaced repetition flashcards, study planner | RevisionDojo |
+| Medium | Gamification, mobile app | RevisionDojo |
 
-## Complete feature inventory
+---
 
-The following table organizes all identified features by category, GrowHall status, and competitive benchmark. Status: ✅ Confirmed | 🔶 Inferred/likely | ❌ Gap | ★ Differentiating.
+## Feature inventory
+
+Status: ✅ Confirmed | 🔶 Inferred | ❌ Gap | ★ Differentiating
 
 ### Content & AI
 
 | Feature | GrowHall | Competitor benchmark |
 |---|---|---|
-| Digital textbooks (24 subjects, all IB groups) | ✅ Confirmed | Kognity (20+); Pamoja |
-| Curriculum-aligned videos (1,300+) | ✅ Confirmed | Kognity; RevisionDojo (Pro) |
-| Exam-style question bank (22,500+, auto-marked) | ✅ Confirmed | Kognity (10,000+); RevisionDojo (35,000+); AssessPrep (40,000+) |
-| Mock exams (130+, whole papers) | ✅ Confirmed | RevisionDojo; Revision Village |
-| In-textbook AI assistant (contextual) | ✅ Confirmed | Kognity (AI Buddy) |
-| Teacher-configurable AI Tutor builder | 🔶 Via Toddle only | Toddle ★ |
-| IB Individual Oral Coach | 🔶 Via Toddle only | Toddle ★ |
-| Predicted papers (per exam session) | ❌ Gap | RevisionDojo; Revision Village ★ |
-| AI coursework grader (IA/EE/TOK) | ❌ Gap | RevisionDojo (Jojo AI) ★ |
-| AI-generated flashcards | ❌ Gap | RevisionDojo |
-| Spaced repetition (adaptive) | ❌ Gap | RevisionDojo |
-| AI-assisted question generation for teachers | ❌ Gap | AssessPrep ★ |
-| PDF-to-notes conversion | ❌ Gap | RevisionDojo ★ |
+| Digital textbooks (24 subjects) | ✅ | Kognity (20+); Pamoja |
+| Videos (1,300+) | ✅ | Kognity; RevisionDojo (Pro) |
+| Question bank (22,500+, auto-marked) | ✅ | Kognity (10k+); RevisionDojo (35k+); AssessPrep (40k+) |
+| Mock exams (130+) | ✅ | RevisionDojo; Revision Village |
+| In-textbook AI assistant | ✅ | Kognity (AI Buddy) |
+| AI Tutor builder | 🔶 Via Toddle | Toddle ★ |
+| Predicted papers | ❌ | RevisionDojo; Revision Village ★ |
+| AI coursework grader | ❌ | RevisionDojo ★ |
+| Spaced repetition | ❌ | RevisionDojo |
 
-### Assessment & Practice
+### Assessment, Teacher & Coordinator
 
 | Feature | GrowHall | Competitor benchmark |
 |---|---|---|
-| Auto-graded questions with feedback | ✅ Confirmed | Kognity; RevisionDojo; AssessPrep |
-| Timed exam builder (custom) | 🔶 Mocks likely timed | RevisionDojo |
-| Secure on-screen exam delivery (lockdown) | ❌ Gap | AssessPrep ★ |
-| Criterion-based marking | ❌ Gap | AssessPrep; RevisionDojo ★ |
-| Editable/customizable assessments | ❌ Gap | Whitespace — Kognity can't do this either |
-| Audio feedback on submissions | ❌ Gap | AssessPrep |
+| Auto-graded questions | ✅ | All major platforms |
+| Secure exam delivery (lockdown) | ❌ | AssessPrep ★ |
+| Editable assessments | ❌ | Whitespace ★ |
+| Toddle SSO + rostering + grade passback | ✅ Unique | GrowHall only |
+| ManageBac integration | ❌ | Kognity; AssessPrep ★ |
+| Cross-subject cohort analytics | ❌ | ManageBac; Kognity ★ |
+| IB deadline tracking | ❌ | ManageBac ★ |
+| Published pricing + 5% cap | ✅ Unique ★ | GrowHall only |
 
-### Teacher & Coordinator Tools
+---
 
-| Feature | GrowHall | Competitor benchmark |
-|---|---|---|
-| Task/assignment creation | ✅ Via Toddle | Kognity; Toddle |
-| Grade passback to LMS | ✅ Toddle only | Kognity (50+ LMS) |
-| School setup and cohort rostering | ✅ Confirmed | ManageBac; Kognity |
-| Transparent published pricing + 5% cap | ✅ Unique ★ | GrowHall only |
-| Cross-subject cohort analytics dashboard | ❌ Gap | ManageBac; Kognity ★ |
-| IB deadline tracking | ❌ Gap | ManageBac ★ |
-| IA/EE/CORE submission management | ❌ Gap | ManageBac ★ |
-| Performance heatmaps by topic | ❌ Gap | Kognity ★ |
-| Assessment editor (modify/remix questions) | ❌ Gap | Whitespace ★ |
+## Feature tiers
 
-### Integrations
+### Tier 1 — Design at launch (existing asset, properly surfaced)
+Textbooks + AI assistant, videos, question bank + auto-marking, mock exams, Toddle integration (SSO/rostering/grade passback/assignments), school admin (cohort management, access control, pilot), student progress by topic, class-level teacher dashboard
 
-| Feature | GrowHall | Competitor benchmark |
-|---|---|---|
-| Toddle SSO + rostering + grade passback | ✅ Confirmed (unique depth) | GrowHall only |
-| ManageBac integration | ❌ Gap | Kognity; AssessPrep ★ |
-| Canvas / Google Classroom / Schoology | ❌ Gap | Kognity |
-| 50+ LMS via Edlink | ❌ Gap | Kognity ★ |
+### Tier 2 — Design within 6–12 months (closes blocking gaps)
+ManageBac integration, coordinator dashboard, AI coursework grader (IA/EE/TOK), spaced repetition flashcards, teacher assessment editor, Canvas + Google Classroom integration
 
-### Student Experience
+### Tier 3 — Design at 12–24 months (retention + future-proofing)
+Secure mock exam delivery (lockdown), gamification (streaks, badges), student study planner, mobile app (iOS/Android), criterion-based rubric marker, school-to-school benchmarking
 
-| Feature | GrowHall | Competitor benchmark |
-|---|---|---|
-| Subject progress tracking | 🔶 Inferred | Kognity; RevisionDojo |
-| Study planner | ❌ Gap | RevisionDojo |
-| Gamification (streaks, badges, leaderboards) | ❌ Gap | RevisionDojo |
-| Mobile app (iOS/Android) | ❌ Gap | RevisionDojo (iOS) |
-| Offline access | ❌ Gap | — |
+---
 
-## Feature tiers map what to design first versus what to defer
+## Seven design principles
 
-**Tier 1 — Design at launch (the existing content asset, properly surfaced).** These are confirmed GrowHall capabilities that the new design must preserve: digital textbooks (28 subjects) with inline AI assistant; video library (1,300+) with curriculum alignment; question bank (22,500+) with auto-marking and mark-scheme explanations; mock exams (130+, whole-paper practice); Toddle SSO, rostering, grade passback, and task assignment; school admin with cohort management, subject/tier access control, and 30-day pilot onboarding; student progress tracking by topic (inferred as essential from Kognity benchmark); and class-level teacher dashboard showing completion, attempt data, and performance by topic ([GrowHall](https://www.growhall.com/); [Kognity analytics](https://kognity.com/products/ibdp/features/analytics-data/)).
+1. **School-first, student-loved.** Coordinator + teacher must see clear value in first session; student experience must be good enough for voluntary use outside assignments
+2. **IB-native, not generic edtech.** Criterion-referenced grades, IB mark schemes, SL/HL distinction, TOK/EE/CAS as first-class entities, six subject groups as taxonomy
+3. **Workflow collapser, not feature accumulator.** Replace 3–5 tools, not add features to a content library. Every feature = one fewer tab the teacher has open
+4. **Actionable analytics over exhaustive data.** "3 students struggling with Thermodynamics — assign remedial?" not raw data charts — [Iowa State](https://par.nsf.gov/servlets/purl/10356601)
+5. **Mastery over completion.** Progress = demonstrated understanding (assessment performance), not pages read or time spent
+6. **Scaffolded AI, not answer machines.** Socratic hints before answers, source passages shown, teacher-controllable per assignment — [IBO AI Principles](https://ibo.org/news/news-about-the-ib/updated-ai-design-principles/)
+7. **Equitable by default.** WCAG AA (4.5:1 body, 3:1 large text), responsive for Chromebook/iPad fleets, offline chapter caching for low-bandwidth regions, relative font units — [W3C WCAG 2.1](https://www.w3.org/TR/wcag21/)
 
-**Tier 2 — Design within 6–12 months (closes commercially blocking gaps).** The highest-ROI features: **ManageBac integration** (rostering + SSO + grade passback for the dominant IB-specialist LMS, used by most IB schools — without it, every school on ManageBac faces friction to adopt) ([ManageBac IB Diploma page](https://managebac.com/ib-diploma)); **Coordinator dashboard** (cross-subject cohort progress, class-level overview for all teachers, IB-deadline-aware view); **AI coursework grader for IA/EE/TOK** (rubric-mapped AI feedback on student draft submissions — the highest-anxiety student assessment type and RevisionDojo's strongest Pro-tier feature) ([RevisionDojo Coursework Grader](https://www.revisiondojo.com/features/coursework-grader)); **Spaced repetition flashcards** (auto-generated from textbook content + student-created); **Teacher assessment editor** (allow teachers to modify/remix GrowHall questions into custom assessments — this addresses the most cited teacher complaint about Kognity, where assessments cannot be edited) ([EdTech Impact Kognity review](https://edtechimpact.com/review/Y3VzdG9tZXJTdXJ2ZXlSZXNwb25zZV9rb2duaXR5X2FpbGVlbl8yMDIxLTEwLTA3VDE3OjM4OjQ1Wg==)); and **Canvas and Google Classroom integration** for non-ManageBac international schools.
+---
 
-**Tier 3 — Design at 12–24 months (retention, breadth, future-proofing).** Secure on-screen mock exam delivery with lockdown browser (IBO digital exam preparation readiness, since the first digital IB DP exams were conducted in May 2026 with full rollout expected in the 2030s) ([IBO digital examinations page](https://ibo.org/programmes/diploma-programme/assessment-and-exams/digital-examinations-for-the-dp-and-cp/)); gamification (study streaks, topic completion badges, optional leaderboards); student study planner with IB deadline integration; native mobile app (iOS/Android); criterion-based rubric marker for teacher-graded work; and school-to-school benchmarking / anonymized cohort comparison.
+## Open design challenges
 
-## Seven design principles specific to this product context
+- **Toddle integration boundary:** Which features live natively in GrowHall vs. delivered through Toddle? Must define standalone experience where Toddle features aren't available
+- **SL/HL content architecture:** Enrollment-locked (simpler, prevents accidental HL exposure) vs. per-topic toggle (accommodates mid-year level changes)?
+- **Mock exam delivery model:** Build toward lockdown (competing with AssessPrep) or position mocks as practice-only? IBO digital exam timeline puts a clock on this
+- **AI coursework grader alignment:** IBO hasn't clarified whether AI-graded IA/EE/TOK feedback is acceptable within AI Design Principles; building a later-discouraged feature risks institutional credibility
+- **Coordinator analytics scope:** Replicate ManageBac's IA/EE/CORE submission management (deep, complex) or limit to content-usage analytics?
+- **Gamification calibration:** Streaks/badges risk feeling juvenile to 17-year-olds, but RevisionDojo's 650k+ users suggests these mechanics work at scale in this demographic
 
-**1. School-first, student-loved.** The coordinator and teacher must see clear value within the first session (a demo that generates visible reporting value is a high-impact conversion lever), but the student experience must be good enough that students choose to open it voluntarily outside of assignments. This dual mandate means the coordinator dashboard and student practice experience are equally high-priority design surfaces.
-
-**2. IB-native, not generic edtech adapted.** Every assessment, progress indicator, and feedback mechanism should speak the IB's language: criterion-referenced grades, IB mark schemes, SL/HL distinction, TOK/EE/CAS as first-class entities, and the IB's six subject groups as the organizing taxonomy — not generic "courses" or "modules."
-
-**3. Workflow collapser, not feature accumulator.** The goal is replacing 3–5 separate tools (content platform + LMS + assessment tool + spreadsheet tracker + communication), not adding features to a content library. Every new feature should be evaluated by whether it eliminates a tab the teacher currently has open.
-
-**4. Actionable analytics over exhaustive data.** Teacher dashboards should surface direct action prompts ("3 students struggling with Thermodynamics — assign remedial questions?") rather than raw data charts that require interpretation. The data-to-action gap is the primary failure mode in educational analytics adoption ([Iowa State study](https://par.nsf.gov/servlets/purl/10356601)).
-
-**5. Mastery over completion.** Progress should be measured by demonstrated understanding (assessment performance per topic), not by pages read or time spent. This aligns with the IB's criterion-referenced philosophy and prevents the false confidence of "I read the chapter" without retaining the material.
-
-**6. Scaffolded AI, not answer machines.** The AI assistant should give Socratic hints before revealing answers, show its source passages, and be teacher-controllable (disable per assignment). This positions GrowHall favorably under the IBO's emerging AI governance framework, which emphasizes that AI should support human decision-making ([IBO AI Design Principles](https://ibo.org/news/news-about-the-ib/updated-ai-design-principles/)).
-
-**7. Equitable by default.** WCAG AA compliance (**4.5:1 contrast for body text, 3:1 for large text**), responsive layouts for Chromebook and iPad fleets, offline-capable chapter caching for schools in low-bandwidth regions, and relative font units (rem, em) for text resizing ([W3C WCAG 2.1](https://www.w3.org/TR/wcag21/)). IB schools span 160+ countries; design for the school in Nairobi and Bangkok, not just London and Singapore.
-
-## Open design challenges and questions the designer must resolve
-
-Several critical decisions cannot be fully resolved from desk research and require prototyping, stakeholder input, or user testing. **The Toddle integration boundary** is the most consequential: which features live natively in GrowHall vs. which are delivered through Toddle? Teacher assignment creation, the coordinator dashboard, and student progress tracking all exist partially in Toddle — the designer must define the experience for standalone GrowHall schools where none of these Toddle features are available, ensuring the product is complete on its own. **The SL/HL content architecture** needs resolution: does the student select SL or HL once at enrollment (filtering all content), or can they toggle per topic? The enrollment-locked model is simpler and prevents accidental HL content exposure, but some students take subjects at different levels mid-year. **The mock exam delivery model** raises the question of whether GrowHall builds toward on-screen lockdown (competing with AssessPrep) or positions mocks as practice-only (no proctoring, no lockdown), deferring secure delivery to a partner — the IBO's digital exam timeline puts a clock on this decision. **The AI coursework grader** carries IBO alignment risk: the IBO has not yet clarified whether AI-graded IA/EE/TOK feedback is acceptable within its AI Design Principles framework, and building a feature the IBO later discourages could damage GrowHall's institutional credibility. **The coordinator analytics scope** must be defined: does GrowHall try to replicate ManageBac's IA/EE/CORE submission management (a deep administrative workflow), or limit itself to content-usage analytics and defer submission tracking to ManageBac/Toddle? The former is more valuable but dramatically more complex. Finally, **the gamification calibration** requires testing with actual IB students: streaks and badges risk feeling juvenile to 17-year-olds preparing for university entrance, but engagement data from RevisionDojo (650,000+ users) suggests these mechanics work at scale in this demographic ([RevisionDojo schools page](https://www.revisiondojo.com/schools)).
+---
 
 ## Conclusion
 
-GrowHall's design opportunity is not to build the best textbook reader or the best question bank — those are table stakes that the existing content asset already satisfies. The opportunity is to be **the first IBDP platform that collapses the coordinator's fragmented oversight, the teacher's scattered workflow, and the student's dispersed study tools into a single product** that also happens to integrate natively with the school's operational layer (Toddle, and eventually ManageBac). The designer's first wireframes should focus on the three surfaces that determine whether the product wins procurement and retains daily usage: the coordinator's cross-subject dashboard (the sales conversion surface), the teacher's content-to-assignment flow (the adoption surface), and the student's read-practice-track loop (the retention surface). Every other feature — gamification, mobile apps, lockdown exams, study planners — is a retention or expansion play that only matters if those three core surfaces work.
+GrowHall's design opportunity is not best textbook reader or best question bank — those are table stakes the existing content satisfies. The opportunity: **first IBDP platform collapsing coordinator's fragmented oversight, teacher's scattered workflow, and student's dispersed study tools into one product** that integrates natively with Toddle (and eventually ManageBac).
+
+**Three priority design surfaces:** coordinator's cross-subject dashboard (sales conversion), teacher's content-to-assignment flow (adoption), student's read-practice-track loop (retention). Every other feature is a retention/expansion play that only matters if those three work.
