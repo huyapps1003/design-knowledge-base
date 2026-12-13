@@ -6,7 +6,8 @@ This repo is the design knowledge base of a product designer at a design studio.
 
 - `decisions/` — past design decisions with rationale and trade-offs
 - `case-studies/` — client briefs matched to what was shipped and the outcome
-- `research/` — user research findings, tagged by industry
+- `research/` — user research findings and supporting notes, tagged by industry
+- `reports/` — synthesized deliverables (design briefs, competitor landscapes) built from research
 - `design-systems/` — patterns and components per industry, with when to use them
 - `critique/` — feedback history and what changed because of it
 - `ai-workflows/` — prompts and AI workflows that worked
