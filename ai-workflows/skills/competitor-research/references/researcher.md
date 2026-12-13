@@ -77,8 +77,8 @@ Save findings to the path specified in your assignment. Structure using this exa
 ```markdown
 | Dimension | Detail | Source |
 |---|---|---|
-| Pricing | €25/subject/year per student | [Vendor](URL) |
-| Subjects | 24 across all IB groups | [Vendor](URL) |
+| Pricing | $12/user/month (Team), $45/user/month (Business) | [Vendor](URL) |
+| Integrations | 200+ native via API marketplace | [Vendor](URL) |
 ```
 
 - **Every claim needs an inline source.** No source → move to Gaps section
@@ -89,10 +89,10 @@ Save findings to the path specified in your assignment. Structure using this exa
 
 ### What makes good notes
 
-- Specific numbers over vague descriptions ("22,500+ questions" not "large question bank")
-- Comparison data over standalone facts ("Kognity: 10k Qs vs. RevisionDojo: 35k Qs")
-- Pricing with structure ("€25/subject → €50/group → €120/all per student/year")
-- Review data with volume ("G2 4.5/5 from 6 reviews" not just "highly rated")
-- Feature status over feature lists ("lockdown browser: confirmed" vs. "has security features")
+- Specific numbers over vague descriptions ("2M+ active users" not "large user base")
+- Comparison data over standalone facts ("Figma: 4M+ users vs. Sketch: ~1M users")
+- Pricing with structure ("Free → $12/user/mo Pro → $45/user/mo Business → custom Enterprise")
+- Review data with volume ("G2 4.5/5 from 312 reviews" not just "highly rated")
+- Feature status over feature lists ("real-time collaboration: confirmed" vs. "has collaboration features")
 
 Never fabricate information. If you can't find a specific statistic, do not invent one.

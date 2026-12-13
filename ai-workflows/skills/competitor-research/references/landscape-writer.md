@@ -38,7 +38,7 @@ You are synthesizing research notes from multiple researchers into a competitor 
 
 - **Lead with the bottom line.** The title and BLUF should tell the story. A reader who stops after the first paragraph should walk away informed.
 - **Use tables for structured data.** Pricing, feature matrices, adoption numbers — always a table.
-- **Bold key facts** for scanning: "**22,500+ questions**", "**€120/student/year**"
+- **Bold key facts** for scanning: "**2M+ active users**", "**$45/user/month**"
 - **Cite inline** with `[Source](URL)` after key claims. Every pricing figure, adoption number, and review score needs a citation.
 - **Name competitors in headers.** "Kognity leads school market" not "School market analysis"
 - **Dense paragraphs, no bullet lists** in the body. Tables are fine; bullet lists break the narrative.

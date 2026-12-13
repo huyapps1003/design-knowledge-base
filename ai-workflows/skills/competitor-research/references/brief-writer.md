@@ -47,10 +47,10 @@ You are synthesizing research notes into a product design brief. The audience is
 
 ## Core flows
 
-### {Flow 1: e.g., "School onboarding"}
+### {Flow 1: e.g., "Team onboarding"}
 {Who's involved, what steps, what competitor benchmarks show, design recommendations}
 
-### {Flow 2: e.g., "Teacher assignment creation"}
+### {Flow 2: e.g., "Core creation workflow"}
 {Same pattern — cited competitor examples + design recommendations}
 
 {Repeat for 5-6 core flows}

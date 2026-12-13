@@ -34,7 +34,7 @@ reports/
   {Product name} product design brief.md
 ```
 
-Use the product's proper name with original casing (e.g., "GrowHall", not "growhall"). Create directories if they don't exist.
+Use the product's proper name with original casing (e.g., "Notion", not "notion"). Create directories if they don't exist.
 
 ---
 
@@ -56,9 +56,9 @@ Do this yourself before spawning agents:
 
 | Agents | Market shape | Example |
 |---|---|---|
-| 3 | Simple product, few competitors, single segment | A niche analytics tool |
-| 4 | Standard SaaS with B2B or B2C split | Edtech with school + student competitors |
-| 5 | Complex ecosystem, regulatory layer | Fintech with compliance dimension |
+| 3 | Simple product, few competitors, single segment | A niche analytics tool with 2-3 direct rivals |
+| 4 | Standard SaaS with B2B + B2C split | Project management tool with team + individual tiers |
+| 5 | Complex ecosystem with regulatory layer | Fintech with compliance dimension |
 | 6 | Multi-sided market, heavily fragmented | Marketplace with supply + demand + platform competitors |
 
 ### Core agents (always include)
@@ -66,13 +66,13 @@ Do this yourself before spawning agents:
 | Agent | Scope |
 |---|---|
 | Product architecture | Features, pricing, integrations, content/data, buyer model, company origin, stated differentiation |
-| Direct competitors | Head-to-head rivals: features, pricing, reviews (G2/Capterra/EdTech Impact/Trustpilot), moats, gaps |
+| Direct competitors | Head-to-head rivals: features, pricing, reviews (G2/Capterra/Trustpilot + industry-specific review sites), moats, gaps |
 | Market context | Market size, growth rate, regulation, tech trends (AI adoption, etc.), consolidation activity |
 
 ### Additional agents (add based on complexity)
 
-- **Indirect competitors** — adjacent products that solve overlapping jobs (e.g., B2C study tools vs. B2B content platforms)
-- **Regulatory/governance** — when compliance shapes the market (e.g., IBO governance, FDA, PCI)
+- **Indirect competitors** — adjacent products that solve overlapping jobs (e.g., free consumer tools vs. enterprise platforms)
+- **Regulatory/governance** — when compliance shapes the market (e.g., HIPAA, GDPR, PCI, industry accreditation bodies)
 - **Distribution/ecosystem** — when integrations and partnerships define competitive position
 
 ### Spawning research agents
@@ -154,8 +154,8 @@ After the user confirms, spawn **exactly 4 research subagents in parallel**:
 | Agent | Scope | Output file |
 |---|---|---|
 | Personas & JTBD | User personas (3-4), jobs-to-be-done per persona, purchasing decision model, device constraints, accessibility | `personas_and_jtbd.md` |
-| IA & core flows | Content hierarchy, top-level sections per persona, 5-6 core user flows, onboarding flow, notification layers | `ia_and_core_flows.md` |
-| UI patterns & benchmarks | Reading patterns, assessment UI, progress visualization, teacher/admin dashboards, AI assistant interaction, mobile, typography/color/spacing specs | `ui_patterns_and_benchmarks.md` |
+| IA & core flows | Information hierarchy, top-level sections per persona, 5-6 core user flows, onboarding flow, notification model | `ia_and_core_flows.md` |
+| UI patterns & benchmarks | Key interaction patterns from competitors and industry benchmarks, admin/dashboard UX, data display patterns, mobile, typography/color/spacing specs | `ui_patterns_and_benchmarks.md` |
 | Feature map & scope | Complete feature inventory (confirmed/inferred/gap), competitor gap analysis per feature, table-stakes vs. differentiating features, MVP scope tiers | `feature_map_and_scope.md` |
 
 Each saves to `research/{Product name} product design brief/{filename}`.
