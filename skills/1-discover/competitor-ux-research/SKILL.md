@@ -1,19 +1,20 @@
 ---
 name: competitor-ux-research
-description: Senior-designer competitor research from 3–5 competitor URLs: Nielsen heuristic teardown, feature matrix, positioning/pricing, recommendations, as a doc and a deck.
+description: Senior-designer UX teardown of 3–5 competitor URLs: Nielsen heuristic scoring, feature matrix, positioning/pricing, recommendations, as a doc and a deck. Usually runs after competitor-research, using its shortlist. If the user only has a product URL and needs to find competitors first, run competitor-research instead.
 ---
 
 # Competitor UX Research
 
 This skill produces client-ready competitor research at senior product designer level. It reviews only public pages and always delivers two things in English: a shareable **report doc** and a **slide deck**.
 
-It is part of **product-dev-workflow** (Discover phase), and also works on its own. When a client repo exists, it follows the conventions in `product-dev-workflow/references/client-repo.md`, or the repo's own `product-truth/CONVENTIONS.md`, which wins.
+It is part of **product-dev-workflow** (Discover phase) and is the second link in the Discover chain: `competitor-research` maps the market and shortlists competitors, then this skill tears down their UX. It also works on its own. When a client repo exists, it follows the conventions in `product-dev-workflow/references/client-repo.md`, or the repo's own `product-truth/CONVENTIONS.md`, which wins.
 
 ## 0. Read existing context
 
 If the orchestrator passed in context, or the user points to a client repo or Engagement Hub, read these first:
 - **`ENGAGEMENT.md` or the hub:** client, goal, client URL, competitor list. Don't ask again for anything it already holds.
 - **`product-truth/01-context/glossary.md`:** use the client's own terms when you compare features.
+- **Market landscape:** if a `research/*-market-landscape.md` file exists (from `competitor-research`), read it first. Take its **UX teardown shortlist** as your competitor URLs, reuse its market context and positioning lines, and cite its `RES-F` findings instead of re-researching them. Spend your effort on what it leaves out: live-page UX, features and pricing tiers.
 - **Existing `research/` files:** read the index in `research/README.md` first and open only the files about these competitors. Don't repeat findings that already exist; cite them instead. Note the highest `RES-F` number.
 - **Decision log and open questions:** respect Confirmed decisions. Note any open questions this research could inform.
 
@@ -21,7 +22,7 @@ If none of these exist, carry on standalone.
 
 ## 1. Intake
 
-- **Competitor URLs (required):** 3–5 of them. With fewer than 3, ask for more. With more than 5, ask which 5 to keep.
+- **Competitor URLs (required):** 3–5 of them, from the landscape shortlist if one exists. With no shortlist and fewer than 3 URLs, offer to run `competitor-research` first, or ask for more. With more than 5, ask which 5 to keep.
 - **Client URL (optional):** if there is one, read the client's site first so the recommendations are specific to the client.
 - **Client name and engagement name (optional):** used on the cover of the doc and deck.
 

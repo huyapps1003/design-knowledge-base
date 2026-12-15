@@ -19,7 +19,9 @@ Use this skill when the user starts a new engagement, resumes one, asks "what's 
 
 | Phase | Skill | Status | Reads | Writes to the client repo (at phase end) |
 |---|---|---|---|---|
-| 1 Discover | `competitor-ux-research` | built | competitor URLs, client URL, glossary | `research/YYYY-MM-DD-competitor-research.md` (RES-F findings) |
+| 1 Discover | `competitor-research` (landscape) | built | client URL, glossary | `research/YYYY-MM-DD-market-landscape.md` (RES-F findings + teardown shortlist) |
+| 1 Discover | `competitor-ux-research` | built | landscape shortlist or competitor URLs, client URL, glossary | `research/YYYY-MM-DD-competitor-research.md` (RES-F findings, feature matrix, vocabulary) |
+| 1 Discover | `competitor-research` (design brief, optional) | built | landscape report, teardown findings, glossary | brief notes in `research/`; personas and flows adopted as DL entries |
 | 1 Discover | research synthesis | planned | interview notes | `research/` findings |
 | 2 Define | problem framing / PRD | planned | research, brief | `01-context/product-brief.md` |
 | 2 Define | `conceptual-data-model` | built | brief, screens, notes, client URL, research, glossary, object registry | `03-domain/objects/`, `01-context/glossary.md`, DL and OQ entries |
@@ -57,7 +59,9 @@ Product facts never go in `ENGAGEMENT.md`. Those go in `product-truth/` and `res
    - **Repo exists:** attach it, read `ENGAGEMENT.md` and `product-truth/CONVENTIONS.md` if they exist, and follow that repo's conventions.
    - **No repo:** offer to have the user create one: a new private repo per client, copied from the toolkit's `templates/project-workspace/`. Until it exists, use hub mode.
 3. Recommend where to start, based on what exists:
-   - Competitors named but little else → `competitor-ux-research`.
+   - Only a client or product URL → `competitor-research` (landscape), then `competitor-ux-research` on its shortlist. This is the default Discover chain.
+   - 3–5 competitors already named → skip the landscape and start with `competitor-ux-research`.
+   - The design brief pass is optional: offer it after the teardown if no PRD or brief exists.
    - A PRD or screens exist → `conceptual-data-model` can run first, with competitor research alongside.
 4. Ask whether to run it.
 

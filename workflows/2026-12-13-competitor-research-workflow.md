@@ -9,7 +9,7 @@ tags: [competitor-research, deep-research, design-brief, product-strategy]
 rating: 4
 status: final
 related:
-  - skills/standalone/competitor-research/SKILL.md
+  - skills/1-discover/competitor-research/SKILL.md
   - projects/growhall/
   - projects/toddle/
 ---
@@ -18,7 +18,7 @@ related:
 
 Two-cycle `deep-research` workflow: landscape first, design brief second, manual enhancement third. This run used 4 parallel subagents → 1 report writer per cycle.
 
-> **Updated 2026-12-15:** the skill now runs 3 + 2 subagents on Sonnet with search budgets, to save plan usage. See `skills/standalone/competitor-research/SKILL.md`. This note records the original run.
+> **Updated 2026-12-15:** the skill now runs 3 + 2 subagents on Sonnet with search budgets, and is chained with `competitor-ux-research`: the landscape hands a shortlist to the UX teardown, and the design brief is an optional pass after it. See `skills/1-discover/competitor-research/SKILL.md`. This note records the original run.
 
 ## When to use
 

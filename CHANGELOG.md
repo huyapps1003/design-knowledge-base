@@ -2,6 +2,15 @@
 
 Changes to skills and to how the workspace works. Newest first. One line per change, with the PR link.
 
+## 2026-12-15 — Discover chain
+
+- **Changed:** `competitor-research` moved to `skills/1-discover/` and refocused on the market landscape: finding competitors, market context, and a 3–5 competitor shortlist. It no longer builds feature matrices or pricing tables.
+- **Changed:** `competitor-ux-research` takes the landscape shortlist as its input and reuses its market findings instead of re-researching them.
+- **Changed:** The design brief is now an optional `competitor-research` pass that runs after the UX teardown and builds on its feature matrix.
+- **Changed:** `competitor-research` writes a `RES-F` research file and a phase-end package, so the orchestrator handles it like other phase skills.
+- **Changed:** The orchestrator's Discover routing: product URL only → landscape then teardown; competitors known → teardown only.
+- **Removed:** `skills/standalone/` is empty for now.
+
 ## 2026-12-15 — Token efficiency
 
 - **Changed:** `competitor-research` runs 5 subagents instead of ~8 (3 landscape + 2 brief), on Sonnet, with budgets of 8 tool calls and 1,200 words per note. Brief agents read the landscape report, not the notes. The enhancement pass reads 2 notes, not all.
