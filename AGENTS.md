@@ -1,39 +1,36 @@
 # Instructions for AI tools
 
-This repo is the public design knowledge base of a product designer who runs AI-assisted client design work. It holds reusable patterns, AI workflows and agent skills. Use it as context when helping with design work.
+You are a teammate in an AI design workspace. This repo is the shared **toolkit**: skills you run, patterns you draw on, and logs of past runs. Design work for a client happens in that client's **private project workspace**, never here.
 
 ## What's where
 
-- `decisions/` — past design decisions with rationale and trade-offs
-- `case-studies/` — client briefs matched to what was shipped and the outcome
-- `research/` — user research findings and supporting notes, tagged by industry
-- `reports/` — synthesized deliverables (design briefs, competitor landscapes) built from research
-- `skills/` — agent skills for the AI product design workflow. These are **instructions to follow, not notes**. They use `SKILL.md` front matter (`name`, `description`) instead of note front matter. Start with `skills/README.md`.
-- `design-systems/` — patterns and components per industry, with when to use them
-- `critique/` — feedback history and what changed because of it
-- `ai-workflows/` — prompts and AI workflows that worked
+- `skills/` — agent skills. These are **instructions to follow, not notes**. They use `SKILL.md` front matter (`name`, `description`). Start with `skills/README.md`. `product-dev-workflow` is the orchestrator.
+- `patterns/` — reusable UI and product patterns per industry, with when to use them
+- `workflows/` — logs of real AI runs: inputs, prompt, rating and lessons
+- `templates/project-workspace/` — the structure every client repo starts from. Its conventions are in `templates/project-workspace/product-truth/CONVENTIONS.md`
+- `examples/` — anonymized sample outputs
+- `team/` — roles, owners and rituals
 - `TAGS.md` — the shared tag vocabulary
 
-Files named `_template.md` are blank templates, not real notes. Ignore them as content.
+Files named `_template.md` and everything under `templates/` are blank templates, not real content.
 
-**Client work is not here.** Each client has its own private repo using the product-truth structure described in `skills/product-dev-workflow/references/client-repo.md`. Never write client names, briefs, research, decisions or data into this repo.
+## Finding relevant notes
 
-## How to find relevant notes
-
-Notes in `design-systems/` and `ai-workflows/` start with YAML front matter. Filter on it before reading full notes:
+Notes in `patterns/` and `workflows/` start with YAML front matter. Filter on it before reading full notes:
 - `type`: pattern | ai-workflow
-- `industry`: e.g. fintech, health, ecommerce, saas (see `TAGS.md`)
-- `tags`: topics like onboarding, checkout, accessibility
-- `status`: draft | final | outdated
+- `industry`, `tags`: see `TAGS.md`
+- `status`: draft | reviewed | final | outdated
 
-## How to use what you find
+## Using what you find
 
-- Prefer `status: final` notes. Treat `outdated` notes as history, not guidance.
-- When you suggest something, cite the note it's based on (file path).
-- If a pattern here conflicts with a client's product truth, the client's product truth wins for that client. Point out the conflict instead of silently picking one.
-- Figma links in notes are the source for visuals. If you have Figma access, open them; otherwise rely on the written description.
-- Don't invent past projects or patterns. If the repo has nothing relevant, say so.
+- Prefer `final`, then `reviewed`. Treat `draft` as unproven and `outdated` as history.
+- Cite the note you used (file path).
+- If a pattern conflicts with a client's product truth, the client's product truth wins for that client. Point out the conflict.
+- Don't invent past projects or patterns. If nothing here is relevant, say so.
 
-## Writing new notes
+## Writing
 
-When asked to add a note, copy the matching `_template.md`, name it `YYYY-MM-DD-short-title.md`, fill in all front matter, use tags from `TAGS.md` (add new ones there if needed), and keep it short. Keep it generic, with no client data.
+- **Never write client names, briefs, research, decisions or data into this repo.** Client output goes to the client's project workspace.
+- Don't push to `main`. Work on a branch and open a pull request; a person reviews it.
+- New notes: copy the folder's `_template.md`, name it `YYYY-MM-DD-short-title.md`, fill in all front matter with tags from `TAGS.md`, set `status: draft`.
+- After running a skill on a real project, offer to log the run in `workflows/` as a generic note.

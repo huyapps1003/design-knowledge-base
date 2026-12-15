@@ -1,36 +1,37 @@
-# Design Knowledge Base
+# AI Design Workspace
 
-My reusable design knowledge and AI workflow, written down so that I and AI tools can use it. This repo is **public**: it holds only generic patterns, AI workflows and skills. Client work lives in a private repo per client (see [skills/](./skills/README.md)).
+A shared workspace where designers and AI agents do product design work together. This repo is the **toolkit**: the skills the AI runs, the patterns it draws on, the workflow logs that show what worked, and the template every project starts from.
+
+Client work never lives here. Each engagement gets its own **private project workspace**, created from [`templates/project-workspace/`](./templates/project-workspace/README.md).
+
+```
+Toolkit (this repo, public)            Project workspace (one private repo per client)
+├── skills/      what AI runs    ───▶  runs here, writes research, decisions, objects
+├── patterns/    what AI draws on ───▶ cited in design work
+├── workflows/   run logs + ratings ◀── lessons come back as generic notes
+└── templates/   project-workspace ──▶ copied to start each project
+```
 
 ## Folders
 
 | Folder | What goes in it |
 |---|---|
-| `skills/` | Agent skills for the AI product design workflow (orchestrator + one skill per step) |
-| `design-systems/` | Patterns and components that work per industry |
-| `ai-workflows/` | Prompts and AI workflows that actually worked |
+| `skills/` | Agent skills, one per step of the design workflow, plus an orchestrator. Instructions, not notes |
+| `patterns/` | Reusable UI and product patterns per industry, with when to use them |
+| `workflows/` | Logs of real AI runs: inputs, prompt, rating, what to watch out for |
+| `templates/project-workspace/` | The starting structure for a client's private repo |
+| `examples/` | Anonymized sample outputs, so people can see what a skill produces |
+| `team/` | Roles, ownership and team rituals |
 
-`design-systems/` and `ai-workflows/` each have a `_template.md`. Copy it, rename it, fill it in.
+## Start here
 
-## How to add a note
-
-1. Copy the folder's `_template.md`.
-2. Name it `YYYY-MM-DD-short-title.md` (e.g. `2026-11-22-checkout-one-page.md`).
-3. Fill in the front matter tags at the top (see `TAGS.md` for the shared list).
-4. Paste Figma links instead of images. Use "Copy link to selection" so the link points at the exact frame.
-5. Commit. Short and honest beats long and polished.
-
-## How to add a skill
-
-Put it in `skills/<phase>/<skill-name>/SKILL.md` and add a row to the table in [skills/README.md](./skills/README.md).
+- **Starting a project?** Follow [`templates/project-workspace/README.md`](./templates/project-workspace/README.md), then ask your AI tool to run `product-dev-workflow`.
+- **Adding or changing something?** Read [`CONTRIBUTING.md`](./CONTRIBUTING.md). Every change goes through a pull request.
+- **Using it with AI?** [`AGENTS.md`](./AGENTS.md) tells Claude, Cursor, Copilot and others how to read this repo.
 
 ## Rules of thumb
 
-- One note = one pattern or one workflow.
+- **No client data here.** No client names, briefs, research or decisions. Turn a lesson from client work into a generic pattern or workflow note.
 - Write the *why*, not just the *what*. That's what AI tools can't guess.
-- **No client data.** No client names, briefs, research or decisions. If a lesson from client work is worth keeping here, rewrite it as a generic pattern.
-- Link related notes with relative paths.
-
-## Using it with AI
-
-`AGENTS.md` tells AI tools (Claude, Cursor, Copilot, ChatGPT, etc.) how to read this repo. `CLAUDE.md` points to it for Claude Code.
+- One note = one pattern or one workflow. Short and honest beats long and polished.
+- Paste Figma links ("Copy link to selection") instead of images.

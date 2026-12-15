@@ -24,15 +24,15 @@ New phase skills go in the folder for their phase: `1-discover/`, `2-define/`, `
 
 ## Standalone skills
 
-Skills that work independently of the phase workflow live at the top level of `skills/`:
+Skills that work independently of the phase workflow live in `skills/standalone/`:
 
 | Skill | Purpose |
 |---|---|
-| [competitor-research](./competitor-research/SKILL.md) | Two-phase competitor research: give it a product URL → landscape report + product design brief |
+| [competitor-research](./standalone/competitor-research/SKILL.md) | Two-phase competitor research: give it a product URL → landscape report + product design brief |
 
 ## Where client knowledge goes
 
-Never in this repo. Each client has its own **private repo** using the product-truth structure:
+Never in this repo. Each client has its own **private project workspace**, created from [`templates/project-workspace/`](../templates/project-workspace/README.md), using the product-truth structure:
 - research as evidence
 - Known/Assumed/Open statuses
 - DL decisions, OQ open questions and OBJ object cards

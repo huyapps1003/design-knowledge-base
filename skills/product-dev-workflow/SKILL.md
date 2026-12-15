@@ -43,7 +43,7 @@ Product facts never go in `ENGAGEMENT.md`. Those go in `product-truth/` and `res
 
 **Hub mode (fallback).** If the client has no repo yet and the user doesn't want one now, keep an **Engagement Hub** doc (Docs artifact) with the same four sections plus Decisions and Open questions. Use DL and OQ IDs there too, so the hub can be moved into a repo later without renumbering.
 
-**The public design-knowledge-base repo never receives client data.** Generic, reusable lessons can go to its `ai-workflows/` or `design-systems/` folders, and only when the user asks.
+**The public design-knowledge-base repo never receives client data.** Generic, reusable lessons can go to its `workflows/` or `patterns/` folders, and only when the user asks.
 
 ## 3. Starting a new engagement
 
@@ -55,7 +55,7 @@ Product facts never go in `ENGAGEMENT.md`. Those go in `product-truth/` and `res
    - whether the client has a private repo yet
 2. Set up the repo:
    - **Repo exists:** attach it, read `ENGAGEMENT.md` and `product-truth/CONVENTIONS.md` if they exist, and follow that repo's conventions.
-   - **No repo:** offer to have the user create one (a new private repo per client). Until it exists, use hub mode.
+   - **No repo:** offer to have the user create one: a new private repo per client, copied from the toolkit's `templates/project-workspace/`. Until it exists, use hub mode.
 3. Recommend where to start, based on what exists:
    - Competitors named but little else → `competitor-ux-research`.
    - A PRD or screens exist → `conceptual-data-model` can run first, with competitor research alongside.

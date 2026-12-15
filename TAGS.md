@@ -12,5 +12,5 @@ web, ios, android, desktop, responsive
 onboarding, checkout, navigation, search, forms, dashboards, empty-states, notifications, settings, accessibility, pricing, trust, data-viz, mobile-first, competitor-research, deep-research, design-brief, product-strategy, data-model, information-architecture, competitive-analysis, heuristic-evaluation
 
 ## status
-draft, final, outdated
+draft, reviewed, final, outdated
 
