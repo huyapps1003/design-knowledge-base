@@ -1,6 +1,6 @@
 # Client repo: structure and conventions
 
-Every client engagement lives in its **own private repo**. The structure follows the `product-truth` model: state what is known, cite it, and turn every gap into an open question. Nothing client-specific ever goes into the public design-knowledge-base.
+Every client engagement lives in its **own private repo**, created from the toolkit's `templates/project-workspace/`. The structure follows the `product-truth` model: state what is known, cite it, and turn every gap into an open question. Nothing client-specific ever goes into the public design-knowledge-base.
 
 If the client repo already has its own `product-truth/CONVENTIONS.md`, **that file wins** over this one. Read it first and follow its IDs, headers and statuses exactly.
 
@@ -12,6 +12,7 @@ If the client repo already has its own `product-truth/CONVENTIONS.md`, **that fi
 ├── research/                     evidence only: findings, sources, confidence
 │   ├── README.md                 rules + index
 │   └── YYYY-MM-DD-<topic>.md     one file per study (competitor research goes here)
+├── deliverables/                 synthesized reports and briefs (may hold recommendations)
 ├── product-truth/
 │   ├── README.md                 rules + index
 │   ├── CONVENTIONS.md            statuses, IDs, file header

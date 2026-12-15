@@ -43,7 +43,7 @@ Product facts never go in `ENGAGEMENT.md`. Those go in `product-truth/` and `res
 
 **Hub mode (fallback).** If the client has no repo yet and the user doesn't want one now, keep an **Engagement Hub** doc (Docs artifact) with the same four sections plus Decisions and Open questions. Use DL and OQ IDs there too, so the hub can be moved into a repo later without renumbering.
 
-**The public design-knowledge-base repo never receives client data.** Generic, reusable lessons can go to its `ai-workflows/` or `design-systems/` folders, and only when the user asks.
+**The public design-knowledge-base repo never receives client data.** Generic, reusable lessons can go to its `workflows/` or `patterns/` folders, and only when the user asks. The exception is a demo or practice engagement built from public sources: it can run in the toolkit's `projects/<name>/` folder, using the same structure as a client repo.
 
 ## 3. Starting a new engagement
 
@@ -55,7 +55,7 @@ Product facts never go in `ENGAGEMENT.md`. Those go in `product-truth/` and `res
    - whether the client has a private repo yet
 2. Set up the repo:
    - **Repo exists:** attach it, read `ENGAGEMENT.md` and `product-truth/CONVENTIONS.md` if they exist, and follow that repo's conventions.
-   - **No repo:** offer to have the user create one (a new private repo per client). Until it exists, use hub mode.
+   - **No repo:** offer to have the user create one: a new private repo per client, copied from the toolkit's `templates/project-workspace/`. Until it exists, use hub mode.
 3. Recommend where to start, based on what exists:
    - Competitors named but little else → `competitor-ux-research`.
    - A PRD or screens exist → `conceptual-data-model` can run first, with competitor research alongside.
@@ -80,48 +80,18 @@ Product facts never go in `ENGAGEMENT.md`. Those go in `product-truth/` and `res
    - the paths of the glossary, object registry, decision log and open questions
    - links to upstream deliverables
 
-   That way the skill reads existing truth instead of re-asking the user.
+   Pass **paths, not contents**. The skill reads each folder's index (`README.md` or `INDEX.md`) first and opens only the files it needs. That way it reads existing truth instead of re-asking the user, without loading the whole repo.
 3. **Run it.** Follow that skill's instructions fully. The skill returns a **phase-end package**: the files and entries it wants written to the repo.
 4. **Record the run.** Add the deliverable links and a run-log line to `ENGAGEMENT.md` (or the hub). Keep the package in the working folder until the phase ends.
 5. **Recommend the next step.** One line on what came out of the run, then the next skill to run and why.
 
 ## 6. Ending a phase: save to the repo
 
-When every skill in a phase is done or skipped, and the user agrees the phase is finished:
-
-1. **Gather all phase-end packages from this phase.** Check them against the repo:
-   - continue ID numbering from the highest existing RES-F, DL, OQ and OBJ numbers
-   - don't duplicate an entry that already exists
-   - flag anything that contradicts a Confirmed DL entry instead of overwriting it
-2. **Ask the user which recommendations to adopt.** Each adopted one becomes a DL entry (Assumed, or Confirmed if the client agreed) that cites its evidence. Ones that aren't adopted stay in the deliverables only.
-3. **Write the changes on a new branch** `phase-<n>-<yyyy-mm-dd>`:
-   - research files
-   - DL and OQ entries
-   - OBJ cards
-   - glossary terms
-   - indexes and README tables the new files belong in
-   - `ENGAGEMENT.md` phase status
-4. **Open a pull request.** Its description lists the new IDs, the changed files, and any conflicts with existing Confirmed decisions. **Never push to the default branch.**
-5. Give the user the pull request link and the next phase's first step.
-
-**Phase gates:** before recommending the next phase, check these. Report gaps, but let the user override.
-- **Discover → Define:** research findings exist, and the engagement goal is confirmed.
-- **Define → Design:** core objects are in the registry, key tasks are named, and no Open question blocks Design.
-- **Design → Validate:** flows and the screen map exist for the key tasks.
+When every skill in a phase is done or skipped and the user agrees the phase is finished, read `references/phase-end.md` and follow its section 6, including the phase gates.
 
 ## 7. Ending the engagement: case study
 
-When the last phase is done, draft `case-study/YYYY-MM-DD-<project>.md` in the client repo, on a branch with a pull request. Sections:
-- brief
-- the real problem
-- approach
-- what we shipped
-- outcome
-- brief vs outcome
-- lessons
-- **Conceptual data model:** a summary of the core objects and key relationships, linking to the object registry
-
-Take facts from product truth and cite their IDs. Leave the outcome as `_TBD_` if it isn't known yet. Never invent metrics.
+When the last phase is done, read `references/phase-end.md` and follow its section 7.
 
 ## 8. Quick commands
 
