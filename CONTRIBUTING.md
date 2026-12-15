@@ -4,7 +4,7 @@ Everyone, people and AI agents alike, changes this repo through pull requests. N
 
 ## The flow
 
-1. Branch from `main`: `skill/<name>`, `pattern/<name>`, `workflow/<name>` or `chore/<what>`.
+1. Branch from `main`: `skill/<name>`, `pattern/<name>`, `workflow/<name>`, `project/<name>` or `chore/<what>`.
 2. Make the change. New notes start as `status: draft`.
 3. Open a pull request and fill in the template checklist.
 4. The owner in [`.github/CODEOWNERS`](./.github/CODEOWNERS) reviews it. Agents can open PRs but never approve them.
@@ -38,6 +38,10 @@ Skill changes alter what everyone's AI does, so:
 
 After running a skill on a project, log it in `workflows/` from the `_template.md`: inputs, rating 1–5, what worked, what to watch out for. Keep it generic. A rating of 3 or below should become a `skill-bug` issue against that skill.
 
+## Demo projects
+
+To start a demo or practice project, copy `templates/project-workspace/` (without its README) to `projects/<name>/`, mark it `(demo, not a client)` in `ENGAGEMENT.md`, and use public sources only. Branch as `project/<name>`.
+
 ## The one hard rule
 
-**No client data.** No client names, URLs, briefs, research, screenshots or decisions. Rewrite the lesson as a generic pattern, or put the work in the client's project workspace.
+**No confidential client data.** No real client names, URLs, briefs, research, screenshots or decisions. Rewrite the lesson as a generic pattern, or put the work in the client's private project workspace. Demo projects are fine because they use only public sources and are labelled as demos.

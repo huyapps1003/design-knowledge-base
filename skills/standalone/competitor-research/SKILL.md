@@ -17,7 +17,7 @@ A single product URL. You figure out everything else: product name, industry, ma
 
 ## Output structure
 
-All files go in the client's **private project workspace** (see the toolkit's `templates/project-workspace/`), never in the public toolkit. If no project workspace is open, ask the user where to save before Phase 1.
+All files go in the client's **private project workspace** (see the toolkit's `templates/project-workspace/`), never in the public toolkit. For a demo or practice project, save to `projects/<name>/` in the toolkit instead. If no project workspace is open, ask the user where to save before Phase 1.
 
 ```
 research/

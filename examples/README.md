@@ -1,6 +1,6 @@
 # Examples
 
-Anonymized sample outputs, so people can see what a skill produces before running it.
+Short anonymized excerpts from **real client work**, so people can see what a skill produces. For full worked examples, see the demo projects in [`projects/`](../projects/README.md).
 
 ## Rules
 
@@ -11,6 +11,6 @@ Anonymized sample outputs, so people can see what a skill produces before runnin
 
 ## Wanted
 
-- [ ] `competitor-research`: one landscape report excerpt and one design brief excerpt
+- `competitor-research`: see the full demos in `projects/growhall/` and `projects/toddle/`
 - [ ] `competitor-ux-research`: a RES-F findings excerpt
 - [ ] `conceptual-data-model`: two OBJ cards and the object matrix

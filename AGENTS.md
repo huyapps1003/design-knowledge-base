@@ -8,7 +8,8 @@ You are a teammate in an AI design workspace. This repo is the shared **toolkit*
 - `patterns/` — reusable UI and product patterns per industry, with when to use them
 - `workflows/` — logs of real AI runs: inputs, prompt, rating and lessons
 - `templates/project-workspace/` — the structure every client repo starts from. Its conventions are in `templates/project-workspace/product-truth/CONVENTIONS.md`
-- `examples/` — anonymized sample outputs
+- `projects/` — demo and practice projects built from public sources. Each is a full project workspace with its own `AGENTS.md`. They are not clients; use them as worked examples
+- `examples/` — short anonymized excerpts from real client work
 - `team/` — roles, owners and rituals
 - `TAGS.md` — the shared tag vocabulary
 
@@ -30,7 +31,8 @@ Notes in `patterns/` and `workflows/` start with YAML front matter. Filter on it
 
 ## Writing
 
-- **Never write client names, briefs, research, decisions or data into this repo.** Client output goes to the client's project workspace.
+- **Never write real client names, briefs, research, decisions or data into this repo.** Client output goes to the client's private project workspace. Demo or practice work goes in `projects/<name>/`, public sources only, marked as a demo in its `ENGAGEMENT.md`.
+- When working inside `projects/<name>/`, follow that project's `AGENTS.md` and `product-truth/CONVENTIONS.md`.
 - Don't push to `main`. Work on a branch and open a pull request; a person reviews it.
 - New notes: copy the folder's `_template.md`, name it `YYYY-MM-DD-short-title.md`, fill in all front matter with tags from `TAGS.md`, set `status: draft`.
 - After running a skill on a real project, offer to log the run in `workflows/` as a generic note.

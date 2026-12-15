@@ -10,6 +10,8 @@ rating: 4
 status: final
 related:
   - skills/standalone/competitor-research/SKILL.md
+  - projects/growhall/
+  - projects/toddle/
 ---
 
 # Competitor research → product design brief

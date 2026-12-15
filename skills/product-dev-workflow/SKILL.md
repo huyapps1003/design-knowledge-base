@@ -43,7 +43,7 @@ Product facts never go in `ENGAGEMENT.md`. Those go in `product-truth/` and `res
 
 **Hub mode (fallback).** If the client has no repo yet and the user doesn't want one now, keep an **Engagement Hub** doc (Docs artifact) with the same four sections plus Decisions and Open questions. Use DL and OQ IDs there too, so the hub can be moved into a repo later without renumbering.
 
-**The public design-knowledge-base repo never receives client data.** Generic, reusable lessons can go to its `workflows/` or `patterns/` folders, and only when the user asks.
+**The public design-knowledge-base repo never receives client data.** Generic, reusable lessons can go to its `workflows/` or `patterns/` folders, and only when the user asks. The exception is a demo or practice engagement built from public sources: it can run in the toolkit's `projects/<name>/` folder, using the same structure as a client repo.
 
 ## 3. Starting a new engagement
 

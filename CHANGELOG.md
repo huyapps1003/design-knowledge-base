@@ -5,8 +5,8 @@ Changes to skills and to how the workspace works. Newest first. One line per cha
 ## 2026-12-15 — AI Design Workspace
 
 - **Changed:** Repo restructured as an AI design workspace: `design-systems/` → `patterns/`, `ai-workflows/` → `workflows/`, standalone skills → `skills/standalone/`.
-- **Added:** `templates/project-workspace/` for client private repos, `team/`, `examples/`, `CONTRIBUTING.md`, CODEOWNERS, PR and issue templates.
-- **Removed:** Client research and reports (`research/`, `reports/`) moved out to private project workspaces.
+- **Added:** `templates/project-workspace/` for client private repos and demo projects, `projects/` for demos, `team/`, `examples/`, `CONTRIBUTING.md`, CODEOWNERS, PR and issue templates.
+- **Changed:** GrowHall and Toddle research and reports moved from `research/` and `reports/` into demo project workspaces under `projects/growhall/` and `projects/toddle/`.
 - **Changed:** `competitor-research` now writes to the project workspace instead of this repo.
 - **Changed:** Status lifecycle adds `reviewed` between `draft` and `final`.
 

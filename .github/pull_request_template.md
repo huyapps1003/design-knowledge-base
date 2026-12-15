@@ -5,6 +5,7 @@
 ## Type
 
 - [ ] Skill (new or changed)
+- [ ] Demo project
 - [ ] Pattern
 - [ ] Workflow log
 - [ ] Template / structure
@@ -12,7 +13,7 @@
 
 ## Checklist
 
-- [ ] **No client data**: no client names, URLs, briefs, research, screenshots or decisions
+- [ ] **No confidential client data**: no real client names, URLs, briefs, research, screenshots or decisions (demo projects in `projects/` use public sources only)
 - [ ] Front matter filled in, tags from `TAGS.md`
 - [ ] Skills: tested on at least one real run (link the workflow log)
 - [ ] Skills: `CHANGELOG.md` entry added
