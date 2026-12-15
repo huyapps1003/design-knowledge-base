@@ -4,10 +4,15 @@ This repo is the public design knowledge base of a product designer who runs AI-
 
 ## What's where
 
-- `skills/`: agent skills for the AI product design workflow. These are **instructions to follow, not notes**. They use `SKILL.md` front matter (`name`, `description`) instead of note front matter. Start with `skills/README.md`.
-- `design-systems/`: patterns and components per industry, with when to use them
-- `ai-workflows/`: prompts and AI workflows that worked
-- `TAGS.md`: the shared tag vocabulary
+- `decisions/` — past design decisions with rationale and trade-offs
+- `case-studies/` — client briefs matched to what was shipped and the outcome
+- `research/` — user research findings and supporting notes, tagged by industry
+- `reports/` — synthesized deliverables (design briefs, competitor landscapes) built from research
+- `skills/` — agent skills for the AI product design workflow. These are **instructions to follow, not notes**. They use `SKILL.md` front matter (`name`, `description`) instead of note front matter. Start with `skills/README.md`.
+- `design-systems/` — patterns and components per industry, with when to use them
+- `critique/` — feedback history and what changed because of it
+- `ai-workflows/` — prompts and AI workflows that worked
+- `TAGS.md` — the shared tag vocabulary
 
 Files named `_template.md` are blank templates, not real notes. Ignore them as content.
 

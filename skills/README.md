@@ -20,7 +20,15 @@ These files are **instructions to follow, not knowledge notes**. They contain no
 | 4 Validate & deliver | usability test plan | planned |
 | 4 Validate & deliver | design handoff spec | planned |
 
-New skills go in the folder for their phase: `1-discover/`, `2-define/`, `3-design/` or `4-validate/`.
+New phase skills go in the folder for their phase: `1-discover/`, `2-define/`, `3-design/` or `4-validate/`.
+
+## Standalone skills
+
+Skills that work independently of the phase workflow live at the top level of `skills/`:
+
+| Skill | Purpose |
+|---|---|
+| [competitor-research](./competitor-research/SKILL.md) | Two-phase competitor research: give it a product URL → landscape report + product design brief |
 
 ## Where client knowledge goes
 
