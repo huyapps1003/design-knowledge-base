@@ -16,7 +16,9 @@ related:
 
 # Competitor research → product design brief
 
-Two-cycle `deep-research` workflow: landscape first, design brief second, manual enhancement third. Each cycle runs 4 parallel subagents → 1 report writer.
+Two-cycle `deep-research` workflow: landscape first, design brief second, manual enhancement third. This run used 4 parallel subagents → 1 report writer per cycle.
+
+> **Updated 2026-12-15:** the skill now runs 3 + 2 subagents on Sonnet with search budgets, to save plan usage. See `skills/standalone/competitor-research/SKILL.md`. This note records the original run.
 
 ## When to use
 

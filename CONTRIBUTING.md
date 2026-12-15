@@ -27,6 +27,17 @@ Everyone, people and AI agents alike, changes this repo through pull requests. N
 4. Test it on one real run and log that run in `workflows/`.
 5. Add an entry to [`CHANGELOG.md`](./CHANGELOG.md).
 
+## Writing token-efficient skills
+
+The team runs on plan usage limits, and every skill's text is loaded into every run. When adding or changing a skill:
+
+- **Keep `SKILL.md` under about 6 KB.** It holds the core steps. Specs, templates and end-of-run steps go in `references/`, and the skill says when to read each one.
+- **Subagents use the cheapest model that works.** Research and drafting subagents use `model: "sonnet"`. The main session handles judgement and synthesis.
+- **Give every subagent a budget:** max tool calls and max output length.
+- **Pass paths, not contents.** Agents read indexes first and open only what they need.
+- **Support partial reruns.** A user fixing one section shouldn't have to rerun the whole skill.
+- **Write an `INDEX.md`** in any folder of notes the skill creates, one line per file.
+
 ## Changing a skill
 
 Skill changes alter what everyone's AI does, so:
@@ -36,7 +47,7 @@ Skill changes alter what everyone's AI does, so:
 
 ## The feedback loop
 
-After running a skill on a project, log it in `workflows/` from the `_template.md`: inputs, rating 1–5, what worked, what to watch out for. Keep it generic. A rating of 3 or below should become a `skill-bug` issue against that skill.
+After running a skill on a project, log it in `workflows/` from the `_template.md`: inputs, rating 1–5, token use, what worked, what to watch out for. In Claude Code, `/cost` gives the token figure; in the Claude app, note roughly how much of your usage the run took. Keep it generic. A rating of 3 or below should become a `skill-bug` issue against that skill.
 
 ## Demo projects
 

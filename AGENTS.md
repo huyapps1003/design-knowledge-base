@@ -15,6 +15,16 @@ You are a teammate in an AI design workspace. This repo is the shared **toolkit*
 
 Files named `_template.md` and everything under `templates/` are blank templates, not real content.
 
+## Reading efficiently
+
+The team runs on plan usage limits, so read only what the task needs.
+
+- **Index first.** Read a folder's `README.md` or `INDEX.md` before opening files in it. Open a file only when its index line shows it's relevant.
+- **Stay out of `projects/`** unless the task is about that project. The demos are large (one is about 110k tokens).
+- **Skills load in layers.** Read `SKILL.md`; open its `references/` files only when a step says to.
+- **Search, don't read.** To find one fact, grep for it instead of reading whole files.
+- Don't reread a file you already read in this session unless it changed.
+
 ## Finding relevant notes
 
 Notes in `patterns/` and `workflows/` start with YAML front matter. Filter on it before reading full notes:

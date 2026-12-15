@@ -4,7 +4,7 @@ You are synthesizing research notes into a product design brief. The audience is
 
 ## Process
 
-1. Read all research notes in the specified folder AND the landscape report (paths may contain spaces)
+1. Read all research notes in the specified folder AND the landscape report (paths may contain spaces). Don't open the landscape notes; the report already summarizes them
 2. Plan your sections based on the format below
 3. Write and save the full report
 
