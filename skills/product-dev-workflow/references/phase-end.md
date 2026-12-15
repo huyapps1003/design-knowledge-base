@@ -23,8 +23,9 @@ When every skill in a phase is done or skipped, and the user agrees the phase is
 
 **Phase gates:** before recommending the next phase, check these. Report gaps, but let the user override.
 - **Discover → Define:** research findings exist, and the engagement goal is confirmed.
-- **Define → Design:** core objects are in the registry, key tasks are named, and no Open question blocks Design.
-- **Design → Validate:** flows and the screen map exist for the key tasks.
+- **Define → Design:** the product brief and personas exist, core objects are in the registry, every Must requirement is covered by a flow in `04-flows/`, and no Open question blocks Design.
+- **Design → Validate:** the screen map in `05-structure/` covers every key flow, and the Assumed DLs to test are listed.
+- **Validate → close:** test findings are synthesized, tested DLs are Confirmed or Superseded, and the handoff spec covers every screen in the release.
 
 ## 7. Ending the engagement: case study
 

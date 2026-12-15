@@ -22,6 +22,9 @@ If the client repo already has its own `product-truth/CONVENTIONS.md`, **that fi
 │   ├── 02-users/
 │   ├── 03-domain/
 │   │   └── objects/              object registry (README.md) + one card per object (OBJ-nn-<slug>.md)
+│   ├── 04-flows/                 flow index (README.md) + one file per flow (FL-nn-<slug>.md)
+│   ├── 05-structure/
+│   │   └── screen-map.md         screens (SCR-nn), hierarchy, navigation model
 │   ├── 07-decisions/decision-log.md      DL-01…
 │   └── 08-open-questions/open-questions.md   OQ-01…
 └── case-study/
@@ -50,6 +53,9 @@ Every statement in `product-truth/` has one of these statuses:
 | `DL-01`… | Decisions: Assumed, Confirmed, Superseded, Withdrawn | `product-truth/07-decisions/decision-log.md` |
 | `OQ-01`… | Open questions: Open, Answered → DL-nn, Withdrawn | `product-truth/08-open-questions/open-questions.md` |
 | `OBJ-01`… | Design objects | `product-truth/03-domain/objects/` |
+| `FL-01`… | User flows | `product-truth/04-flows/` |
+| `SCR-01`… | Screens | `product-truth/05-structure/screen-map.md` |
+| `R-01`… | Requirements (local to a PRD) | the PRD deliverable |
 
 IDs are never reused or renumbered. When something is resolved, update its status and keep the row.
 
