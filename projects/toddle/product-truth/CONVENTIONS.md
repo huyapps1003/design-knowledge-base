@@ -20,6 +20,9 @@ Never fill a gap with an invented answer. If something isn't known, it becomes a
 | `DL-01`… | Decisions: Assumed, Confirmed, Superseded, Withdrawn | `07-decisions/decision-log.md` |
 | `OQ-01`… | Open questions: Open, Answered → DL-nn, Withdrawn | `08-open-questions/open-questions.md` |
 | `OBJ-01`… | Design objects | `03-domain/objects/` |
+| `FL-01`… | User flows | `04-flows/` |
+| `SCR-01`… | Screens | `05-structure/screen-map.md` |
+| `R-01`… | Requirements (local to a PRD) | the PRD deliverable |
 
 IDs are never reused or renumbered. When something is resolved, update its status and keep the row.
 

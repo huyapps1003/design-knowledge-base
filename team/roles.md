@@ -18,6 +18,8 @@ Keep this in sync with [`.github/CODEOWNERS`](../.github/CODEOWNERS).
 | `skills/product-dev-workflow` | @huyapps1003 |
 | `skills/1-discover/` | @huyapps1003 |
 | `skills/2-define/` | @huyapps1003 |
+| `skills/3-design/` | @huyapps1003 |
+| `skills/4-validate/` | @huyapps1003 |
 | `patterns/` | @huyapps1003 |
 | `workflows/` | @huyapps1003 |
 
