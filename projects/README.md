@@ -12,7 +12,7 @@ Practice projects the team uses to learn and test the AI design workflow. Each f
 ## Using a demo
 
 - **To learn the workflow:** read `ENGAGEMENT.md`, then `research/`, then `deliverables/`.
-- **To practise the next phase:** branch `project/<name>`, run the next skill (e.g. `conceptual-data-model`) and open a PR, just as you would on a client repo.
+- **To practise the next step:** branch `project/<name>`, run the next skill (both demos are ready for `competitor-ux-research` on their top competitors, then `conceptual-data-model`) and open a PR, just as you would on a client repo.
 - **To test a skill change:** rerun the skill on a demo and compare the output with what's already there.
 
 ## Starting a new demo

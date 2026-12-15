@@ -19,7 +19,7 @@ You are synthesizing research notes from multiple researchers into a competitor 
 {Summary table of content layers, pricing, integrations. Dense.}
 
 ## {Strongest competitor — name it in the header}
-{What makes them the benchmark. Specific features, adoption numbers, reviews, gaps.}
+{What makes them the benchmark: positioning, business model, adoption numbers, reviews, strategic gaps.}
 
 ## {Second competitive cluster — name the dynamic}
 {Other competitors grouped by shared characteristic (B2C, AI-first, exam delivery, etc.)}
@@ -37,7 +37,8 @@ You are synthesizing research notes from multiple researchers into a competitor 
 ## Writing rules
 
 - **Lead with the bottom line.** The title and BLUF should tell the story. A reader who stops after the first paragraph should walk away informed.
-- **Use tables for structured data.** Pricing, feature matrices, adoption numbers — always a table.
+- **Use tables for structured data.** Positioning, business models, adoption numbers — always a table.
+- **No competitor feature matrix or pricing tier table.** The `competitor-ux-research` teardown covers those from live pages. Describe each competitor's model and positioning instead.
 - **Bold key facts** for scanning: "**2M+ active users**", "**$45/user/month**"
 - **Cite inline** with `[Source](URL)` after key claims. Every pricing figure, adoption number, and review score needs a citation.
 - **Name competitors in headers.** "Acme leads the school market" not "School market analysis"

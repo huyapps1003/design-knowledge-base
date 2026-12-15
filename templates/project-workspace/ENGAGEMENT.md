@@ -18,14 +18,16 @@ The shared state of this project. The `product-dev-workflow` orchestrator keeps 
 
 | Phase | Skill | Status | Owner | Notes |
 |---|---|---|---|---|
+| 1 Discover | competitor-research (landscape) | not started | | |
 | 1 Discover | competitor-ux-research | not started | | |
-| 1 Discover | research synthesis | not started | | |
-| 2 Define | problem framing / PRD | not started | | |
+| 1 Discover | competitor-research (design brief, optional) | not started | | |
+| 1 Discover | research-synthesis | not started | | |
+| 2 Define | problem-framing | not started | | |
 | 2 Define | conceptual-data-model | not started | | |
-| 2 Define | user flows | not started | | |
-| 3 Design | IA and navigation | not started | | |
-| 4 Validate & deliver | usability test plan | not started | | |
-| 4 Validate & deliver | design handoff spec | not started | | |
+| 2 Define | user-flows | not started | | |
+| 3 Design | ia-navigation | not started | | |
+| 4 Validate & deliver | usability-test-plan | not started | | |
+| 4 Validate & deliver | design-handoff-spec | not started | | |
 
 Status: not started · in progress · done · skipped (give the reason)
 

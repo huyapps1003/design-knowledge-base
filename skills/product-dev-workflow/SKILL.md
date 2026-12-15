@@ -19,17 +19,21 @@ Use this skill when the user starts a new engagement, resumes one, asks "what's 
 
 | Phase | Skill | Status | Reads | Writes to the client repo (at phase end) |
 |---|---|---|---|---|
-| 1 Discover | `competitor-ux-research` | built | competitor URLs, client URL, glossary | `research/YYYY-MM-DD-competitor-research.md` (RES-F findings) |
-| 1 Discover | research synthesis | planned | interview notes | `research/` findings |
-| 2 Define | problem framing / PRD | planned | research, brief | `01-context/product-brief.md` |
+| 1 Discover | `competitor-research` (landscape) | built | client URL, glossary | `research/YYYY-MM-DD-market-landscape.md` (RES-F findings + teardown shortlist) |
+| 1 Discover | `competitor-ux-research` | built | landscape shortlist or competitor URLs, client URL, glossary | `research/YYYY-MM-DD-competitor-research.md` (RES-F findings, feature matrix, vocabulary) |
+| 1 Discover | `competitor-research` (design brief, optional) | built | landscape report, teardown findings, glossary | brief notes in `research/`; personas and flows adopted as DL entries |
+| 1 Discover | `research-synthesis` | built | interview notes, transcripts, surveys, test observations | `research/YYYY-MM-DD-<topic>-synthesis.md` (RES-F findings), answered OQs |
+| 2 Define | `problem-framing` | built | research, client brief, stakeholder notes | `01-context/product-brief.md`, `02-users/`, DL and OQ entries |
 | 2 Define | `conceptual-data-model` | built | brief, screens, notes, client URL, research, glossary, object registry | `03-domain/objects/`, `01-context/glossary.md`, DL and OQ entries |
-| 2 Define | user flows | planned | objects, key tasks | flows |
-| 3 Design | IA and navigation | planned | objects, flows | screen map |
-| 3 Design | `design-system-audit` | built | Figma file, codebase | audit report (deliverable only) |
-| 4 Validate & deliver | usability test plan | planned | flows, prototypes | test plan |
-| 4 Validate & deliver | design handoff spec | planned | designs, objects | handoff spec |
+| 2 Define | `user-flows` | built | PRD requirements, personas, objects | `04-flows/FL-nn-<slug>.md`, DL and OQ entries |
+| 3 Design | `ia-navigation` | built | objects, flows, personas, teardown vocabulary | `05-structure/screen-map.md` (SCR IDs), glossary, DL and OQ entries |
+| 3 Design | `design-system-audit` | external | Figma file, codebase | audit report (deliverable only). Not in this repo: available as an installed plugin skill |
+| 4 Validate & deliver | `usability-test-plan` | built | Assumed DLs, OQs, flows, screen map, prototype | test plan and observation sheet; results go to `research-synthesis` |
+| 4 Validate & deliver | `design-handoff-spec` | built | Figma designs, screen map, flows, objects, glossary | handoff spec; `SCR` status updates |
 
-When a skill is **planned** (not built yet), say so plainly. Offer two options: do that step by hand together in the chat, or create the skill first. Never pretend a planned skill exists.
+After a usability test, run `research-synthesis` on the observation sheet; its findings confirm or overturn Assumed DLs.
+
+When a skill is **planned** (not built yet), say so plainly. When it is **external**, check that it's installed before routing to it. Offer two options: do that step by hand together in the chat, or create the skill first. Never pretend a planned skill exists.
 
 ## 2. Where the engagement lives
 
@@ -57,7 +61,9 @@ Product facts never go in `ENGAGEMENT.md`. Those go in `product-truth/` and `res
    - **Repo exists:** attach it, read `ENGAGEMENT.md` and `product-truth/CONVENTIONS.md` if they exist, and follow that repo's conventions.
    - **No repo:** offer to have the user create one: a new private repo per client, copied from the toolkit's `templates/project-workspace/`. Until it exists, use hub mode.
 3. Recommend where to start, based on what exists:
-   - Competitors named but little else → `competitor-ux-research`.
+   - Only a client or product URL → `competitor-research` (landscape), then `competitor-ux-research` on its shortlist. This is the default Discover chain.
+   - 3–5 competitors already named → skip the landscape and start with `competitor-ux-research`.
+   - The design brief pass is optional: offer it after the teardown if no PRD or brief exists.
    - A PRD or screens exist → `conceptual-data-model` can run first, with competitor research alongside.
 4. Ask whether to run it.
 
