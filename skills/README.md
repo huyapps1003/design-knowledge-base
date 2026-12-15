@@ -16,6 +16,7 @@ These files are **instructions to follow, not knowledge notes**. They contain no
 | 2 Define | problem framing / PRD | planned |
 | 2 Define | [conceptual-data-model](./2-define/conceptual-data-model/SKILL.md) | built |
 | 2 Define | user flows | planned |
+| 3 Design | [design-system-audit](./3-design/design-system-audit/SKILL.md) | built |
 | 3 Design | IA and navigation | planned |
 | 4 Validate & deliver | usability test plan | planned |
 | 4 Validate & deliver | design handoff spec | planned |
@@ -43,4 +44,5 @@ See [client-repo.md](./product-dev-workflow/references/client-repo.md).
 
 - **Competitor research** produces RES-F findings and a vocabulary list. The data model reads both.
 - **The data model** produces OBJ cards and glossary terms. User flows and IA will read these.
+- **The design system audit** produces a scored report and open questions. It reads objects from the registry to check component coverage against the domain model.
 - **Every skill** returns a phase-end package. The orchestrator numbers its IDs and opens one pull request per phase.
