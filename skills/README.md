@@ -11,7 +11,8 @@ These files are **instructions to follow, not knowledge notes**. They contain no
 | Phase | Skill | Status |
 |---|---|---|
 | — | [product-dev-workflow](./product-dev-workflow/SKILL.md) | built |
-| 1 Discover | [competitor-ux-research](./1-discover/competitor-ux-research/SKILL.md) | built |
+| 1 Discover | [competitor-research](./1-discover/competitor-research/SKILL.md): market landscape + shortlist, optional design brief | built |
+| 1 Discover | [competitor-ux-research](./1-discover/competitor-ux-research/SKILL.md): UX teardown of the shortlist | built |
 | 1 Discover | research synthesis | planned |
 | 2 Define | problem framing / PRD | planned |
 | 2 Define | [conceptual-data-model](./2-define/conceptual-data-model/SKILL.md) | built |
@@ -24,11 +25,16 @@ New phase skills go in the folder for their phase: `1-discover/`, `2-define/`, `
 
 ## Standalone skills
 
-Skills that work independently of the phase workflow live in `skills/standalone/`:
+Skills that work independently of the phase workflow go in `skills/standalone/`. There are none yet.
 
-| Skill | Purpose |
-|---|---|
-| [competitor-research](./standalone/competitor-research/SKILL.md) | Two-phase competitor research: give it a product URL → landscape report + product design brief |
+## The Discover chain
+
+```
+competitor-research ──shortlist──▶ competitor-ux-research ──findings──▶ competitor-research (brief, optional)
+ market + who competes              UX teardown of 3-5 rivals             personas, IA, flows, specs
+```
+
+Start with `competitor-research` when you only have a product URL. Skip straight to `competitor-ux-research` when you already know the competitors.
 
 ## Where client knowledge goes
 
@@ -41,6 +47,7 @@ See [client-repo.md](./product-dev-workflow/references/client-repo.md).
 
 ## Handoffs
 
-- **Competitor research** produces RES-F findings and a vocabulary list. The data model reads both.
+- **competitor-research** produces RES-F market findings and a shortlist. `competitor-ux-research` reads the shortlist.
+- **competitor-ux-research** produces RES-F findings, a feature matrix and a vocabulary list. The data model and the optional design brief read them.
 - **The data model** produces OBJ cards and glossary terms. User flows and IA will read these.
 - **Every skill** returns a phase-end package. The orchestrator numbers its IDs and opens one pull request per phase.

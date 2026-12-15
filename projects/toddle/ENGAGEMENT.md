@@ -18,7 +18,9 @@ The shared state of this project. The `product-dev-workflow` orchestrator keeps 
 
 | Phase | Skill | Status | Owner | Notes |
 |---|---|---|---|---|
-| 1 Discover | competitor-research (standalone) | done | | Landscape + design brief, demo project |
+| 1 Discover | competitor-research (landscape) | done | | Demo project; run before the chain existed |
+| 1 Discover | competitor-ux-research | not started | | Next: teardown of the top 3–5 competitors |
+| 1 Discover | competitor-research (design brief) | done | | Run before the teardown, so features came from search |
 | 1 Discover | research synthesis | not started | | |
 | 2 Define | problem framing / PRD | not started | | |
 | 2 Define | conceptual-data-model | not started | | |
