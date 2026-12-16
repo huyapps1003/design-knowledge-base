@@ -25,6 +25,7 @@ The shared state of this project. The `product-dev-workflow` orchestrator keeps 
 | 2 Define | problem-framing | not started | | |
 | 2 Define | conceptual-data-model | not started | | |
 | 2 Define | user-flows | not started | | |
+| 3 Design | design-system-audit (if the client has a system) | not started | | |
 | 3 Design | ia-navigation | not started | | |
 | 4 Validate & deliver | usability-test-plan | not started | | |
 | 4 Validate & deliver | design-handoff-spec | not started | | |

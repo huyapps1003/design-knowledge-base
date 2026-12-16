@@ -2,6 +2,11 @@
 
 Changes to skills and to how the workspace works. Newest first. One line per change, with the PR link.
 
+## 2026-12-16 — Design system audit
+
+- **Added:** `design-system-audit` (Design), rebuilt from the earlier `add-design-system-audit` branch to match the workflow: index-first reading, a token budget, `RES-F` findings in a research file, a design system summary for `ia-navigation` and `design-handoff-spec`, and a new "fit to this product" check against objects, flows and screens. Category checks, deliverables and the scoring rubric live in `references/`.
+- **Changed:** No skill is external any more.
+
 ## 2026-12-15 — Full workflow
 
 - **Added:** `research-synthesis` (Discover, and after usability tests), `problem-framing` (Define), `user-flows` (Define), `ia-navigation` (Design), `usability-test-plan` (Validate) and `design-handoff-spec` (Validate). Every planned step is now built. All are draft until used on a project.
