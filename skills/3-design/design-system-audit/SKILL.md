@@ -18,11 +18,11 @@ Index first, then only what's needed:
 - Glossary: use the client's terms in findings.
 - Decision log: respect Confirmed decisions (e.g. a naming convention already chosen). Note Open questions this audit could answer.
 - Object registry (`03-domain/objects/`), flows (`04-flows/`) and screen map (`05-structure/`), if they exist: used for the product-fit check.
-- `research/README.md` index: earlier audit findings to build on. Note the highest `RES-F` number.
+- `research/README.md` index: note the highest `RES-F` number. If an earlier audit exists, read its research file: this run is a **re-audit** and reports what changed.
 
 ## 1. Intake
 
-At least one of: **Figma file** (library or design system file) or **codebase** (path or repo). Optional: the live product URL, and a scope (default: everything available). If neither source is given, ask.
+At least one of: **Figma file** (library or design system file) or **codebase** (path or repo). Optional: the **live product URL** (used for the shipped-drift check on 3–5 key pages) and a scope (default: everything available). If neither source is given, ask.
 
 ## 2. Discovery: map before judging
 
@@ -30,17 +30,19 @@ At least one of: **Figma file** (library or design system file) or **codebase** 
 - **Figma:** follow the Figma tools' own skill instructions. `create_session`, then `get_libraries`, `get_variable_defs` and `search_design_system`. Read metadata first; open full design context only for components you need to inspect.
 - **Relationship:** which side is the source of truth, and how values sync (token pipeline, plugin, manual, none).
 
-Write counts and paths to `notes/discovery.md`. Save any scripts (token tallies, contrast calculations) in `notes/` so the team can rerun them.
+Write counts and paths to `research/YYYY-MM-DD-design-system-audit/discovery.md`, and save scripts (token tallies, contrast calculations) in the same folder so the team can rerun them.
 
 **Token budget:** with both a large codebase and a large Figma library, spawn one subagent per source (`model: "sonnet"`, inventory only, max 1,200 words each). You do the scoring.
 
 ## 3. Audit
 
-Read `references/audit-checks.md` and work through each category in scope: tokens, color, typography, spacing and layout, components, code–design parity, accessibility, architecture and governance, and **fit to this product** (objects, screens and states the project needs).
+Read `references/audit-checks.md` and work through each category in scope: tokens, color, typography, spacing and layout, components, code–design parity (and shipped drift), accessibility, architecture and governance, and **fit to this product**.
 
-For every finding record: **what** (with numbers), **where** (file path or Figma node), **severity** (Critical / Warning / Info) and **status** (Known with source, Assumed, Open). Calculate contrast ratios; grep for every hardcoded value you flag.
+**Fit to this product** checks against what exists now: objects and flow states always; screens only if `ia-navigation` has already produced the screen map. Otherwise mark screen coverage *not yet checked*. `design-handoff-spec` checks it later.
 
-Grade each category with `references/scoring-rubric.md`.
+For every finding record: **what** (with numbers), **where** (file path, Figma node or page URL), **severity** (Critical / Warning / Info) and **confidence**: **high** (measured or counted), **medium** (sampled, e.g. a few pages), **low** (inferred, e.g. from docs only). Source label: internal primary. Calculate contrast ratios; grep for every hardcoded value you flag.
+
+Grade each category and the overall system with `references/scoring-rubric.md`. A category whose source wasn't available (e.g. parity with only one source) is **not graded**, never failed.
 
 ## 4. Resolve conflicts with the user
 
@@ -58,23 +60,18 @@ Settled → draft DL (Confirmed if the person has authority, else Assumed). Unkn
 
 ## 6. Deliverables
 
-Read `references/deliverables.md` and build the **report doc** and the **scorecard page**.
+Read `references/deliverables.md` and build the **report doc** and the **scorecard page** (sections 6.1–6.3).
 
 ## 7. Phase-end package
 
-Don't write to the client repo yourself. Hand the orchestrator (or the user):
-- **Research file** `research/YYYY-MM-DD-design-system-audit.md`: header, scope, sources audited, scorecard, findings as `RES-Fnn` (continuing numbering) with severity, evidence and status. **No recommendations.**
-- **Design system summary** for later steps: system name, component inventory, token naming convention, where the source of truth lives. `ia-navigation` and `design-handoff-spec` use it.
-- **Draft DL entries** (`DL-new-n`) for conventions settled in step 4.
-- **Draft OQs** (`OQ-new-n`): question, why it matters, evidence, who can answer.
-- **Recommendation list** for the adopt-or-not step.
-- **Deliverable links.**
+Read section 7 of `references/deliverables.md` and hand that package to the orchestrator (or the user). Don't write to the client repo yourself. The research file must end with the `## Design system summary` section: `ia-navigation` and `design-handoff-spec` read it.
 
 ## 8. Final check
 
 - Every finding cites a file, token, component or Figma node you actually reviewed.
 - Every hardcoded value flagged was found by search; contrast ratios were calculated.
-- Grades match the rubric.
+- Grades match the rubric; not-graded categories say why; the overall grade calculation is shown.
+- The `Design system summary` section exists and is complete.
 - No Confirmed DL is contradicted without being raised.
 - Report, scorecard and research file use the same numbers.
 - Findings contain no solutions.

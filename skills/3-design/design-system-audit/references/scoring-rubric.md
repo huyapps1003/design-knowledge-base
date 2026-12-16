@@ -9,11 +9,25 @@ Use this rubric to assign letter grades per audit category.
 | A | No critical findings. 0–1 warnings. Consistent, complete, well-documented. |
 | A- | No critical findings. 2–3 warnings. Minor gaps that don't impact daily use. |
 | B+ | No critical findings. 4–5 warnings. Some inconsistencies but generally solid. |
-| B | 0–1 critical findings. Multiple warnings. Works but has clear improvement areas. |
-| B- | 1–2 critical findings. Many warnings. Requires attention. |
-| C | Multiple critical findings. Significant gaps in coverage or consistency. |
+| B | 1 critical finding, or 6+ warnings. Works but has clear improvement areas. |
+| B- | 2 critical findings. Requires attention. |
+| C | 3+ critical findings. Significant gaps in coverage or consistency. |
 | D | Fundamental issues with structure, accessibility, or consistency. Major rework needed. |
 | F | No real system in place, or actively harmful (e.g. fails basic accessibility). |
+
+Count Critical findings first, then warnings. If the counts and the per-category criteria below disagree, use the lower grade and say why.
+
+## Not graded
+
+Mark a category **not graded** (never F) when its source wasn't available, e.g. code–design parity with only Figma or only code, or screen coverage before the screen map exists. Not-graded categories don't count toward the overall grade.
+
+## Overall grade
+
+The overall grade is the **lower** of:
+- the median of all graded categories, and
+- one step above the lowest grade among **Accessibility**, **Components** and **Fit to this product** (e.g. a D in Accessibility caps the overall at C).
+
+Show the calculation in the report's scorecard.
 
 ## Per-category criteria
 
@@ -54,7 +68,7 @@ Use this rubric to assign letter grades per audit category.
 - **D/F:** Under 60% alignment, separate systems with no sync.
 
 ### Accessibility
-- **A:** Focus styles, ARIA patterns, motion preferences, touch targets all addressed.
+- **A:** Text and non-text contrast pass AA, focus styles, ARIA patterns, motion preferences and target sizes all addressed.
 - **B:** Most bases covered, minor gaps.
 - **C:** Partial coverage, several WCAG failures.
 - **D/F:** No systematic accessibility approach.
@@ -64,3 +78,9 @@ Use this rubric to assign letter grades per audit category.
 - **B:** Published package, some process docs.
 - **C:** Shared code but no formal package or process.
 - **D/F:** Copy-paste distribution, no governance.
+
+### Fit to this product
+- **A:** Every core object and flow state (and, once it exists, every screen type) can be built from existing components; names don't clash with the glossary.
+- **B:** Most objects and states covered; a few new components or variants needed.
+- **C:** Several core objects or common states (empty, error, permission) need new components.
+- **D/F:** The system doesn't match the product's domain; most screens need new components.

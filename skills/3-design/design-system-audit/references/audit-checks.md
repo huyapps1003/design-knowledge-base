@@ -1,6 +1,6 @@
 # Audit checks
 
-Loaded by `SKILL.md` at step 3. Work through each category that the scope covers. Record every finding with what, where, severity and status.
+Loaded by `SKILL.md` at step 3. Work through each category that the scope covers. Record every finding with what, where, severity and confidence.
 
 ## Severity
 - **Critical** — breaks accessibility, causes visual bugs, or blocks adoption
@@ -23,7 +23,8 @@ Loaded by `SKILL.md` at step 3. Work through each category that the scope covers
 
 | Check | What to look for |
 |-------|-----------------|
-| Contrast ratios | Do text/background pairings meet WCAG AA (4.5:1 normal, 3:1 large)? Check primary pairings. |
+| Text contrast | Do text/background pairings meet WCAG AA (4.5:1 normal text, 3:1 large text)? Check primary pairings. |
+| Non-text contrast | Do UI component boundaries, icons, focus rings and states (e.g. input borders, toggles) meet 3:1 against adjacent colors (WCAG 1.4.11, AA)? |
 | Palette structure | Consistent step system (50–900 or similar)? Steps evenly distributed? |
 | Semantic colors | Functional colors defined? (success, warning, error, info) Accessible text pairings for each? |
 | Color count | Total unique colors in use vs. defined. A big gap means off-system usage. |
@@ -58,8 +59,9 @@ Loaded by `SKILL.md` at step 3. Work through each category that the scope covers
 
 ## F. Code–Design Parity
 
-This is often where the most impactful findings are. Run this section whenever
-both Figma and code are available.
+This is often where the most impactful findings are. Run the parity checks whenever
+both Figma and code are available. With only one source, mark this category **not graded**.
+Run the shipped-drift check whenever a live product URL is given.
 
 | Check | What to look for |
 |-------|-----------------|
@@ -68,15 +70,16 @@ both Figma and code are available.
 | Naming alignment | Does `Button/Primary/Large` in Figma map to `<Button variant="primary" size="lg" />`? |
 | Value drift | Any values out of sync? (`#1a73e8` in Figma, `#1a74e8` in code) |
 | One-sided gaps | Things that exist in code but not Figma, or vice versa. |
+| Shipped drift | On 3–5 key pages of the live product: colors, font sizes and spacing values that aren't in the token set, and UI that doesn't use library components. Sample with the browser's computed styles; don't crawl the site. |
 
 ## G. Accessibility
 
 | Check | What to look for |
 |-------|-----------------|
-| Focus indicators | Focus styles defined and visible? Meet 3:1 contrast? |
+| Focus indicators | Focus styles defined and visible on every interactive component? Meet 3:1 non-text contrast? |
 | ARIA patterns | Interactive components follow WAI-ARIA authoring practices? |
 | Motion | `prefers-reduced-motion` respected? Animation durations tokenized? |
-| Touch targets | Interactive elements at least 44×44px on touch? |
+| Target size | Interactive targets at least 24×24 CSS px, or with enough spacing (WCAG 2.2 2.5.8, AA). Flag below 44×44 on touch-first products as Info: that's the AAA and Apple/Material guideline, not an AA failure. |
 
 ## H. Architecture & Governance
 
@@ -89,7 +92,9 @@ both Figma and code are available.
 
 ## I. Fit to this product
 
-Run when the project workspace has an object registry, flows or a screen map.
+Check against what exists when the audit runs:
+- **Objects and flows** exist after Define, so always check them.
+- **The screen map** only exists after `ia-navigation`. If it doesn't exist yet, mark screen coverage **not yet checked** and say so in the phase-end package; `design-handoff-spec` checks it later.
 
 | Check | What to look for |
 |-------|-----------------|

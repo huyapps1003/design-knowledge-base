@@ -33,7 +33,7 @@ Use this skill when the user starts a new engagement, resumes one, asks "what's 
 
 After a usability test, run `research-synthesis` on the observation sheet; its findings confirm or overturn Assumed DLs.
 
-Run `design-system-audit` only when the client has an existing design system or component library, ideally before or alongside `ia-navigation`.
+Run `design-system-audit` only when the client has an existing design system or component library, ideally before or alongside `ia-navigation`. Run before IA, it checks fit against objects and flows; `design-handoff-spec` checks screen coverage later.
 
 When a skill is **planned** (not built yet), say so plainly. Offer two options: do that step by hand together in the chat, or create the skill first. Never pretend a planned skill exists.
 

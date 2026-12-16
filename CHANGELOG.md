@@ -5,6 +5,7 @@ Changes to skills and to how the workspace works. Newest first. One line per cha
 ## 2026-12-16 — Design system audit
 
 - **Added:** `design-system-audit` (Design), rebuilt from the earlier `add-design-system-audit` branch to match the workflow: index-first reading, a token budget, `RES-F` findings in a research file, a design system summary for `ia-navigation` and `design-handoff-spec`, and a new "fit to this product" check against objects, flows and screens. Category checks, deliverables and the scoring rubric live in `references/`.
+- **Changed:** After review: findings use confidence (high/medium/low) instead of status; the design system summary is a fixed section of the research file; screen coverage is checked by `design-handoff-spec` when the audit runs before IA; rubric adds Fit criteria, an overall-grade rule, a not-graded rule and non-overlapping grade bands; accessibility checks add non-text contrast and correct target size to WCAG 2.2 AA (24×24); live product URL drives a shipped-drift check; re-audits report change since the last audit; raw data saved next to the research file.
 - **Changed:** No skill is external any more.
 
 ## 2026-12-15 — Full workflow
