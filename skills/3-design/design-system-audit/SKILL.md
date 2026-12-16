@@ -1,11 +1,11 @@
 ---
 name: design-system-audit
-description: Audit a client's design system in code (tokens, CSS, components) and Figma (libraries, styles, variables) for consistency, completeness, accessibility and code–design drift, and check it covers what this product's objects, flows and screens need. Outputs RES-F findings, a scored report and a scorecard page. Use for "audit the design system", "review our component library", "token health check", code–design drift, or naming and accessibility gaps in a design system.
+description: Audit a client's design system in code (tokens, CSS, components) and Figma (libraries, styles, variables) for consistency, completeness, accessibility and code–design drift, and check it covers what this product's objects, flows and screens need. Outputs RES-F findings, a six-area maturity profile, a report doc and a profile page. Use for "audit the design system", "review our component library", "token health check", code–design drift, or naming and accessibility gaps in a design system.
 ---
 
 # Design System Audit
 
-Gives an evidence-based, scored picture of a design system: what's solid, what's inconsistent, what's missing, and whether it can carry **this** product. It is part of **product-dev-workflow** (Design phase), and also works on its own. Follow the workspace's `product-truth/CONVENTIONS.md`.
+Gives an evidence-based picture of a design system's maturity: what's solid, what's inconsistent, what's missing, and whether it can carry **this** product. It is part of **product-dev-workflow** (Design phase), and also works on its own. Follow the workspace's `product-truth/CONVENTIONS.md`.
 
 **When to run it:** whenever the client already has a design system or component library, ideally before IA and UI design, so screens are designed with what exists. Without an existing system, skip it.
 
@@ -32,7 +32,7 @@ At least one of: **Figma file** (library or design system file) or **codebase** 
 
 Write counts and paths to `research/YYYY-MM-DD-design-system-audit/discovery.md`, and save scripts (token tallies, contrast calculations) in the same folder so the team can rerun them.
 
-**Token budget:** with both a large codebase and a large Figma library, spawn one subagent per source (`model: "sonnet"`, inventory only, max 1,200 words each). You do the scoring.
+**Token budget:** with both a large codebase and a large Figma library, spawn one subagent per source (`model: "sonnet"`, inventory only, max 1,200 words each). You do the rating.
 
 ## 3. Audit
 
@@ -40,19 +40,22 @@ Read `references/audit-checks.md` and work through each category in scope: token
 
 **Fit to this product** checks against what exists now: objects and flow states always; screens only if `ia-navigation` has already produced the screen map. Otherwise mark screen coverage *not yet checked*. `design-handoff-spec` checks it later.
 
-For every finding record: **what** (with numbers), **where** (file path, Figma node or page URL), **severity** (Critical / Warning / Info) and **confidence**: **high** (measured or counted), **medium** (sampled, e.g. a few pages), **low** (inferred, e.g. from docs only). Source label: internal primary. Calculate contrast ratios; grep for every hardcoded value you flag.
+For every finding record: **what** (with numbers), **where** (file path, Figma node or page URL), **severity** and **confidence**: **high** (measured or counted), **medium** (sampled, e.g. a few pages), **low** (inferred, e.g. from docs only). Source label: internal primary. Calculate contrast ratios; grep for every hardcoded value you flag.
 
-Grade each category and the overall system with `references/scoring-rubric.md`. A category whose source wasn't available (e.g. parity with only one source) is **not graded**, never failed.
+Rate with `references/rating-guide.md` (both scales adapted from Nielsen Norman Group):
+- **Findings:** Blocker, Major, Minor or Cosmetic. Mark Blockers and Majors **to confirm** for a second designer.
+- **Six areas** (Foundations, Components, Accessibility, Consistency, Governance, Product fit): Absent, Emerging, Functional, Strong or Exceptional, each with a line of evidence. No source → **not assessed**, never Absent.
+- **No overall grade:** write the one-line headline the guide describes.
 
 ## 4. Resolve conflicts with the user
 
-Stop and ask before scoring (AskUserQuestion, up to 4 per round, with evidence) when:
+Stop and ask before rating (AskUserQuestion, up to 4 per round, with evidence) when:
 - two naming conventions have near-equal use
 - something looks inconsistent but may be deliberate
 - the system contradicts a Confirmed DL
 - it's unclear whether something is design system or app code
 
-Settled → draft DL (Confirmed if the person has authority, else Assumed). Unknown → draft OQ; score that area conservatively and mark it Open.
+Settled → draft DL (Confirmed if the person has authority, else Assumed). Unknown → draft OQ; rate that area conservatively and mark the finding Open.
 
 ## 5. Recommendations
 
@@ -60,7 +63,7 @@ Settled → draft DL (Confirmed if the person has authority, else Assumed). Unkn
 
 ## 6. Deliverables
 
-Read `references/deliverables.md` and build the **report doc** and the **scorecard page** (sections 6.1–6.3).
+Read `references/deliverables.md` and build the **report doc** and the **maturity profile page** (sections 6.1–6.3).
 
 ## 7. Phase-end package
 
@@ -70,10 +73,11 @@ Read section 7 of `references/deliverables.md` and hand that package to the orch
 
 - Every finding cites a file, token, component or Figma node you actually reviewed.
 - Every hardcoded value flagged was found by search; contrast ratios were calculated.
-- Grades match the rubric; not-graded categories say why; the overall grade calculation is shown.
+- Levels and severities follow the rating guide; each level has a line of evidence; not-assessed areas say why.
+- Blockers and Majors are marked **to confirm** for a second designer.
 - The `Design system summary` section exists and is complete.
 - No Confirmed DL is contradicted without being raised.
-- Report, scorecard and research file use the same numbers.
+- Report, profile page and research file use the same levels and counts.
 - Findings contain no solutions.
 
-Deliver with one line on overall health (e.g. "B+ overall: strong tokens, real code–design drift in components"), the two deliverables, and the most important quick win or open question.
+Deliver with the headline (e.g. "Functional overall: Foundations are Strong; Consistency is Emerging, so start there"), the two deliverables, and the most important quick win or open question.

@@ -3,9 +3,8 @@
 Loaded by `SKILL.md` at step 3. Work through each category that the scope covers. Record every finding with what, where, severity and confidence.
 
 ## Severity
-- **Critical** — breaks accessibility, causes visual bugs, or blocks adoption
-- **Warning** — inconsistency or gap that causes confusion or extra work
-- **Info** — improvement opportunity, nice-to-have cleanup
+
+Rate each finding **Blocker**, **Major**, **Minor** or **Cosmetic** (or **Not a problem**), as defined in section 5 of `rating-guide.md`. The categories below roll up into six areas for the maturity profile (section 2 of the guide).
 
 ## A. Design Tokens
 
@@ -60,7 +59,7 @@ Loaded by `SKILL.md` at step 3. Work through each category that the scope covers
 ## F. Code–Design Parity
 
 This is often where the most impactful findings are. Run the parity checks whenever
-both Figma and code are available. With only one source, mark this category **not graded**.
+both Figma and code are available. With only one source, mark parity **not assessed**.
 Run the shipped-drift check whenever a live product URL is given.
 
 | Check | What to look for |
@@ -79,7 +78,7 @@ Run the shipped-drift check whenever a live product URL is given.
 | Focus indicators | Focus styles defined and visible on every interactive component? Meet 3:1 non-text contrast? |
 | ARIA patterns | Interactive components follow WAI-ARIA authoring practices? |
 | Motion | `prefers-reduced-motion` respected? Animation durations tokenized? |
-| Target size | Interactive targets at least 24×24 CSS px, or with enough spacing (WCAG 2.2 2.5.8, AA). Flag below 44×44 on touch-first products as Info: that's the AAA and Apple/Material guideline, not an AA failure. |
+| Target size | Interactive targets at least 24×24 CSS px, or with enough spacing (WCAG 2.2 2.5.8, AA). Flag below 44×44 on touch-first products as Minor: that's the AAA and Apple/Material guideline, not an AA failure. |
 
 ## H. Architecture & Governance
 
@@ -103,6 +102,6 @@ Check against what exists when the audit runs:
 | State coverage | Empty, error, loading and permission states that the flows (`FL`) need have components or patterns |
 | Vocabulary | Component and token names don't clash with glossary terms (e.g. a `Card` component vs a "card" domain object) |
 
-## Grading
+## Rating
 
-Grade each category with `references/scoring-rubric.md`.
+Rate each finding's severity, then each area's maturity level, with `rating-guide.md`.
