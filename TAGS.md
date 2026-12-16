@@ -9,7 +9,7 @@ fintech, health, ecommerce, saas, education, travel, media, public-sector, inter
 web, ios, android, desktop, responsive
 
 ## topic (use in `tags`)
-onboarding, checkout, navigation, search, forms, dashboards, empty-states, notifications, settings, accessibility, pricing, trust, data-viz, mobile-first, competitor-research, deep-research, design-brief, product-strategy, data-model, information-architecture, competitive-analysis, heuristic-evaluation
+onboarding, checkout, navigation, search, forms, dashboards, empty-states, notifications, settings, accessibility, pricing, trust, data-viz, mobile-first, competitor-research, deep-research, design-brief, product-strategy, data-model, information-architecture, competitive-analysis, heuristic-evaluation, design-system-audit, design-tokens, component-library
 
 ## status
 draft, reviewed, final, outdated

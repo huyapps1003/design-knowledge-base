@@ -16,7 +16,7 @@ Index first, then only what's needed:
 - Flows (`04-flows/`) and object registry (`03-domain/objects/`).
 - Glossary: every label and message uses these terms.
 - Decision log (especially decisions confirmed by testing) and open questions.
-- The design system in use: a Design System artifact, a Figma library, or `patterns/` notes in the toolkit.
+- The design system in use: the `## Design system summary` section of `research/*-design-system-audit.md` if the audit ran, otherwise a Design System artifact, a Figma library, or `patterns/` notes in the toolkit. Flag components the audit marked as drifted or missing. If the audit marked screen coverage *not yet checked*, check now that every screen in scope can be built from existing components, and list the new components needed.
 
 ## 1. Scope
 

@@ -27,13 +27,15 @@ Use this skill when the user starts a new engagement, resumes one, asks "what's 
 | 2 Define | `conceptual-data-model` | built | brief, screens, notes, client URL, research, glossary, object registry | `03-domain/objects/`, `01-context/glossary.md`, DL and OQ entries |
 | 2 Define | `user-flows` | built | PRD requirements, personas, objects | `04-flows/FL-nn-<slug>.md`, DL and OQ entries |
 | 3 Design | `ia-navigation` | built | objects, flows, personas, teardown vocabulary | `05-structure/screen-map.md` (SCR IDs), glossary, DL and OQ entries |
-| 3 Design | `design-system-audit` | external | Figma file, codebase | audit report (deliverable only). Not in this repo: available as an installed plugin skill |
+| 3 Design | `design-system-audit` | built | Figma file and/or codebase, objects, flows, screen map, glossary | `research/YYYY-MM-DD-design-system-audit.md` (RES-F findings), design system summary, DL and OQ entries |
 | 4 Validate & deliver | `usability-test-plan` | built | Assumed DLs, OQs, flows, screen map, prototype | test plan and observation sheet; results go to `research-synthesis` |
 | 4 Validate & deliver | `design-handoff-spec` | built | Figma designs, screen map, flows, objects, glossary | handoff spec; `SCR` status updates |
 
 After a usability test, run `research-synthesis` on the observation sheet; its findings confirm or overturn Assumed DLs.
 
-When a skill is **planned** (not built yet), say so plainly. When it is **external**, check that it's installed before routing to it. Offer two options: do that step by hand together in the chat, or create the skill first. Never pretend a planned skill exists.
+Run `design-system-audit` only when the client has an existing design system or component library, ideally before or alongside `ia-navigation`. Run before IA, it checks fit against objects and flows; `design-handoff-spec` checks screen coverage later.
+
+When a skill is **planned** (not built yet), say so plainly. Offer two options: do that step by hand together in the chat, or create the skill first. Never pretend a planned skill exists.
 
 ## 2. Where the engagement lives
 

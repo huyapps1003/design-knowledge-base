@@ -18,7 +18,7 @@ These files are **instructions to follow, not knowledge notes**. They contain no
 | 2 Define | [conceptual-data-model](./2-define/conceptual-data-model/SKILL.md) | built |
 | 2 Define | [user-flows](./2-define/user-flows/SKILL.md): key flows per persona, validated against objects | built |
 | 3 Design | [ia-navigation](./3-design/ia-navigation/SKILL.md): screen inventory, sitemap, navigation | built |
-| 3 Design | design-system-audit | external (installed plugin skill) |
+| 3 Design | [design-system-audit](./3-design/design-system-audit/SKILL.md): maturity profile of an existing design system, and its fit to this product | built |
 | 4 Validate & deliver | [usability-test-plan](./4-validate/usability-test-plan/SKILL.md): tests Assumed decisions | built |
 | 4 Validate & deliver | [design-handoff-spec](./4-validate/design-handoff-spec/SKILL.md): per-screen spec for engineering | built |
 
@@ -55,5 +55,6 @@ See [client-repo.md](./product-dev-workflow/references/client-repo.md).
 - **The data model** produces OBJ cards and glossary terms. User flows and IA read these.
 - **user-flows** produces `FL` flows. IA, the test plan and the handoff spec read them.
 - **ia-navigation** produces the `SCR` screen map. The test plan and handoff spec read it.
+- **design-system-audit** produces RES-F findings and a design system summary. IA and the handoff spec read the summary; the audit reads objects, flows and the screen map to check the system fits the product.
 - **usability-test-plan** produces an observation sheet that `research-synthesis` reads.
 - **Every skill** returns a phase-end package. The orchestrator numbers its IDs and opens one pull request per phase.

@@ -17,6 +17,7 @@ Index first, then only what's needed:
 - Personas (`02-users/`), glossary, decision log, open questions.
 - `05-structure/`: an existing screen map to extend. Note the highest `SCR` number.
 - Teardown findings for competitor navigation patterns and the vocabulary list.
+- The `## Design system summary` section of `research/*-design-system-audit.md`, if the audit ran: existing navigation components and patterns to build on.
 
 Without flows, say the IA can't be validated and ask whether to continue.
 
