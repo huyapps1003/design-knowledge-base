@@ -14,6 +14,7 @@ Read each folder's `README.md` or `INDEX.md` first and open only the files the t
 
 ## Rules
 
+- **Anonymise people first.** Before saving anything, replace real names, emails, usernames and handles of participants, stakeholders and team members with roles or labels ("Participant A", "the client's PM", "the lead designer"). Quotes keep their words but lose the name.
 - **Research is evidence, not truth.** Findings go in `research/` with sources and confidence. Only a DL entry changes product truth.
 - **Never fill a gap with an invented answer.** Unknowns become OQ entries.
 - **Recommendations live in `deliverables/`**, not in `research/` or `product-truth/`. One enters product truth only when the lead designer adopts it as a DL entry.
