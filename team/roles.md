@@ -10,17 +10,17 @@
 
 ## Current owners
 
-Keep this in sync with [`.github/CODEOWNERS`](../.github/CODEOWNERS).
+Owners are listed by role, not by name. Keep this in sync with [`.github/CODEOWNERS`](../.github/CODEOWNERS).
 
 | Area | Owner |
 |---|---|
-| Workspace lead | @huyapps1003 |
-| `skills/product-dev-workflow` | @huyapps1003 |
-| `skills/1-discover/` | @huyapps1003 |
-| `skills/2-define/` | @huyapps1003 |
-| `skills/3-design/` | @huyapps1003 |
-| `skills/4-validate/` | @huyapps1003 |
-| `patterns/` | @huyapps1003 |
-| `workflows/` | @huyapps1003 |
+| Workspace lead | the workspace lead |
+| `skills/product-dev-workflow` | the workspace lead |
+| `skills/1-discover/` | the workspace lead |
+| `skills/2-define/` | the workspace lead |
+| `skills/3-design/` | the workspace lead |
+| `skills/4-validate/` | the workspace lead |
+| `patterns/` | the workspace lead |
+| `workflows/` | the workspace lead |
 
 Replace with teammates as they take ownership.

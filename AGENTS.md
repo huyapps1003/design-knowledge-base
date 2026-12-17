@@ -2,6 +2,17 @@
 
 You are a teammate in an AI design workspace. This repo is the shared **toolkit**: skills you run, patterns you draw on, and logs of past runs. Design work for a client happens in that client's **private project workspace**, never here.
 
+## Anonymise first
+
+Before you save, commit or open a PR with any content, anonymise it. This comes before every other writing rule.
+
+- **People:** replace real names, emails, usernames and handles (including GitHub logins and `@mentions`) with neutral roles or labels: "the designer", "the lead designer", "Participant A", "Stakeholder B". This includes the people who own or work in this repo.
+- **Clients and companies:** replace client names, product names and other identifiers with a code name ("Client X", `client: fintech-a`). Public products cited as competitors in demo projects may keep their names.
+- **Other personal details:** drop phone numbers, addresses, photos, account IDs and anything else that could identify a person.
+- Quotes stay, but attribute them to a role, not a name.
+- Pick one placeholder per person or client and use it consistently within a note.
+- If you can't anonymise something without losing its meaning, leave it out and say so.
+
 ## What's where
 
 - `skills/` — agent skills. These are **instructions to follow, not notes**. They use `SKILL.md` front matter (`name`, `description`). Start with `skills/README.md`. `product-dev-workflow` is the orchestrator.
@@ -41,6 +52,7 @@ Notes in `patterns/` and `workflows/` start with YAML front matter. Filter on it
 
 ## Writing
 
+- Anonymise first (see above).
 - **Never write real client names, briefs, research, decisions or data into this repo.** Client output goes to the client's private project workspace. Demo or practice work goes in `projects/<name>/`, public sources only, marked as a demo in its `ENGAGEMENT.md`.
 - When working inside `projects/<name>/`, follow that project's `AGENTS.md` and `product-truth/CONVENTIONS.md`.
 - Don't push to `main`. Work on a branch and open a pull request; a person reviews it.

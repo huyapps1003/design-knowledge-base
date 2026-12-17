@@ -56,3 +56,5 @@ To start a demo or practice project, copy `templates/project-workspace/` (withou
 ## The one hard rule
 
 **No confidential client data.** No real client names, URLs, briefs, research, screenshots or decisions. Rewrite the lesson as a generic pattern, or put the work in the client's private project workspace. Demo projects are fine because they use only public sources and are labelled as demos.
+
+**Anonymise people too.** No real names, emails, usernames or handles of anyone, team members included. Use roles ("the workspace lead", "Participant A").

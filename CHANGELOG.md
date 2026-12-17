@@ -2,6 +2,11 @@
 
 Changes to skills and to how the workspace works. Newest first. One line per change, with the PR link.
 
+## 2026-12-17 — Anonymise first
+
+- **Added:** "Anonymise first" rule in `AGENTS.md`, `CLAUDE.md`, the project template and demo project `AGENTS.md`, `CONTRIBUTING.md` and the PR checklist: replace real names, emails, usernames and client identifiers with neutral placeholders before saving.
+- **Changed:** Personal handles removed from `team/roles.md` and `.github/CODEOWNERS`; owners are listed by role.
+
 ## 2026-12-16 — Design system audit
 
 - **Added:** `design-system-audit` (Design), rebuilt from the earlier `add-design-system-audit` branch to match the workflow: index-first reading, a token budget, `RES-F` findings in a research file, a design system summary for `ia-navigation` and `design-handoff-spec`, and a new "fit to this product" check against objects, flows and screens. Category checks, deliverables and the scoring rubric live in `references/`.
