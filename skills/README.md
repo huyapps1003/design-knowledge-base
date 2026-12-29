@@ -13,6 +13,7 @@ These files are **instructions to follow, not knowledge notes**. They contain no
 | — | [product-dev-workflow](./product-dev-workflow/SKILL.md) | built |
 | 1 Discover | [competitor-research](./1-discover/competitor-research/SKILL.md): market landscape + shortlist, optional design brief | built |
 | 1 Discover | [competitor-ux-research](./1-discover/competitor-ux-research/SKILL.md): UX teardown of the shortlist | built |
+| 1 Discover | [interview-prep](./1-discover/interview-prep/SKILL.md): interview guide, screener and note sheet for users or stakeholders | built |
 | 1 Discover | [research-synthesis](./1-discover/research-synthesis/SKILL.md): interviews and test notes → RES-F findings | built |
 | 2 Define | [problem-framing](./2-define/problem-framing/SKILL.md): problem, personas, scope, PRD | built |
 | 2 Define | [concept-ideation](./2-define/concept-ideation/SKILL.md): many ideas → 1–3 testable concepts | built |
@@ -51,6 +52,7 @@ See [client-repo.md](./product-dev-workflow/references/client-repo.md).
 
 - **competitor-research** produces RES-F market findings and a shortlist. `competitor-ux-research` reads the shortlist.
 - **competitor-ux-research** produces RES-F findings, a feature matrix and a vocabulary list. The data model and the optional design brief read them.
+- **interview-prep** produces an interview guide and a note sheet. `research-synthesis` reads the filled note sheet; `problem-framing` also reads stakeholder notes.
 - **research-synthesis** produces RES-F findings that `problem-framing` reads, and after a test it confirms or overturns Assumed DLs.
 - **problem-framing** produces the product brief, personas and `R` requirements. The data model and user flows read them.
 - **concept-ideation** produces a chosen concept (a draft DL) and riskiest assumptions. The data model and user flows read the concept; the test plan reads the assumptions.
