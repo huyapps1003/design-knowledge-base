@@ -33,6 +33,8 @@ Work **one source at a time** and append to `notes/observations.md`, so you neve
 - Tag with the research question or topic it relates to.
 - Separate what people **did** from what they **said**. Behaviour is stronger evidence.
 
+**Note sheet from `interview-prep`?** Its Observations tab already has these columns: use the rows as they are, IDs included. Rows typed "Note-taker's read" are interpretation, so use them for context but never as the only evidence for a finding. Rows tagged `belief-about-users` are a stakeholder's hypothesis, not user evidence.
+
 **Token rule:** with more than 6 long transcripts, spawn one subagent per batch of 3 (`model: "sonnet"`), each writing its own observations file in the format above. Then merge.
 
 ## 3. Cluster into themes

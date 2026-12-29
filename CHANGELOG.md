@@ -2,6 +2,12 @@
 
 Changes to skills and to how the workspace works. Newest first. One line per change, with the PR link.
 
+## 2026-12-29 — Interview prep
+
+- **Added:** `interview-prep` (Discover, before `research-synthesis`): turns open questions and Assumed decisions into learning goals, a screener, an interview guide with neutral questions, and a note sheet. Has a separate path for stakeholder interviews. Parts are adapted from the Samsung Design Thinking Playbook v2.0. Draft until used on a project.
+- **Changed:** `research-synthesis` reads the `interview-prep` note sheet directly, and doesn't treat the note-taker's interpretation or stakeholder beliefs about users as evidence on their own.
+- **Changed:** The orchestrator suggests `interview-prep` when users or stakeholders can be interviewed.
+
 ## 2026-12-29 — Concept ideation
 
 - **Added:** `concept-ideation` (Define, after `problem-framing`): sets a cited direction, generates 20–30 ideas with contrasting methods, screens them with the designer and shapes 1–3 concept cards, each with its riskiest assumption and cheapest test. Methods are adapted from the Samsung Design Thinking Playbook v2.0. Draft until used on a project.

@@ -21,6 +21,7 @@ The shared state of this project. The `product-dev-workflow` orchestrator keeps 
 | 1 Discover | competitor-research (landscape) | not started | | |
 | 1 Discover | competitor-ux-research | not started | | |
 | 1 Discover | competitor-research (design brief, optional) | not started | | |
+| 1 Discover | interview-prep (if people can be interviewed) | not started | | |
 | 1 Discover | research-synthesis | not started | | |
 | 2 Define | problem-framing | not started | | |
 | 2 Define | concept-ideation (if the solution is open) | not started | | |
