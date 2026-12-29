@@ -29,7 +29,7 @@ If a client repo or Engagement Hub exists, read these before extracting anything
 ## 1. Gather inputs
 
 Accept any mix of the following, and use whatever the user provides or the repo links to:
-- **PRD or brief:** read it in full.
+- **PRD or brief:** read it in full, including the concept direction if `concept-ideation` ran.
 - **Existing screens:** Figma links (use the Figma tools if connected) or screenshots. Nouns in headers, tabs, list titles, cards and buttons are strong object signals.
 - **Interview notes:** listen for the nouns people repeat and the verbs that connect them.
 - **Client website URL:** read the public pages for the client's own vocabulary.

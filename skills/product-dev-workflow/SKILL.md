@@ -24,6 +24,7 @@ Use this skill when the user starts a new engagement, resumes one, asks "what's 
 | 1 Discover | `competitor-research` (design brief, optional) | built | landscape report, teardown findings, glossary | brief notes in `research/`; personas and flows adopted as DL entries |
 | 1 Discover | `research-synthesis` | built | interview notes, transcripts, surveys, test observations | `research/YYYY-MM-DD-<topic>-synthesis.md` (RES-F findings), answered OQs |
 | 2 Define | `problem-framing` | built | research, client brief, stakeholder notes | `01-context/product-brief.md`, `02-users/`, DL and OQ entries |
+| 2 Define | `concept-ideation` | built | product brief, personas, research findings, feature matrix, DLs | concept direction in `01-context/product-brief.md`, DL and OQ entries |
 | 2 Define | `conceptual-data-model` | built | brief, screens, notes, client URL, research, glossary, object registry | `03-domain/objects/`, `01-context/glossary.md`, DL and OQ entries |
 | 2 Define | `user-flows` | built | PRD requirements, personas, objects | `04-flows/FL-nn-<slug>.md`, DL and OQ entries |
 | 3 Design | `ia-navigation` | built | objects, flows, personas, teardown vocabulary | `05-structure/screen-map.md` (SCR IDs), glossary, DL and OQ entries |
@@ -34,6 +35,8 @@ Use this skill when the user starts a new engagement, resumes one, asks "what's 
 After a usability test, run `research-synthesis` on the observation sheet; its findings confirm or overturn Assumed DLs.
 
 Run `design-system-audit` only when the client has an existing design system or component library, ideally before or alongside `ia-navigation`. Run before IA, it checks fit against objects and flows; `design-handoff-spec` checks screen coverage later.
+
+Run `concept-ideation` after `problem-framing` when the solution is still open. Skip it when the client has already fixed the solution, and give that as the reason.
 
 When a skill is **planned** (not built yet), say so plainly. Offer two options: do that step by hand together in the chat, or create the skill first. Never pretend a planned skill exists.
 
