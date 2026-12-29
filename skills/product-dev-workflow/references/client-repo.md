@@ -56,6 +56,7 @@ Every statement in `product-truth/` has one of these statuses:
 | `FL-01`… | User flows | `product-truth/04-flows/` |
 | `SCR-01`… | Screens | `product-truth/05-structure/screen-map.md` |
 | `R-01`… | Requirements (local to a PRD) | the PRD deliverable |
+| `I-01`…, `C-01`… | Ideas and concepts (local to one ideation) | the concept ideation deliverable |
 
 IDs are never reused or renumbered. When something is resolved, update its status and keep the row.
 

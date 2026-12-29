@@ -2,6 +2,12 @@
 
 Changes to skills and to how the workspace works. Newest first. One line per change, with the PR link.
 
+## 2026-12-29 — Concept ideation
+
+- **Added:** `concept-ideation` (Define, after `problem-framing`): sets a cited direction, generates 20–30 ideas with contrasting methods, screens them with the designer and shapes 1–3 concept cards, each with its riskiest assumption and cheapest test. Methods are adapted from the Samsung Design Thinking Playbook v2.0. Draft until used on a project.
+- **Changed:** The orchestrator runs `concept-ideation` when the solution is still open, and the Define → Design gate checks that a concept direction is chosen or the step was skipped with a reason.
+- **Added:** `Concept direction` section in the product brief template; `I` and `C` IDs in the conventions.
+
 ## 2026-12-17 — Anonymise first
 
 - **Added:** "Anonymise first" rule in `AGENTS.md`, `CLAUDE.md`, the project template and demo project `AGENTS.md`, `CONTRIBUTING.md` and the PR checklist: replace real names, emails, usernames and client identifiers with neutral placeholders before saving.

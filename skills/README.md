@@ -15,6 +15,7 @@ These files are **instructions to follow, not knowledge notes**. They contain no
 | 1 Discover | [competitor-ux-research](./1-discover/competitor-ux-research/SKILL.md): UX teardown of the shortlist | built |
 | 1 Discover | [research-synthesis](./1-discover/research-synthesis/SKILL.md): interviews and test notes → RES-F findings | built |
 | 2 Define | [problem-framing](./2-define/problem-framing/SKILL.md): problem, personas, scope, PRD | built |
+| 2 Define | [concept-ideation](./2-define/concept-ideation/SKILL.md): many ideas → 1–3 testable concepts | built |
 | 2 Define | [conceptual-data-model](./2-define/conceptual-data-model/SKILL.md) | built |
 | 2 Define | [user-flows](./2-define/user-flows/SKILL.md): key flows per persona, validated against objects | built |
 | 3 Design | [ia-navigation](./3-design/ia-navigation/SKILL.md): screen inventory, sitemap, navigation | built |
@@ -52,6 +53,7 @@ See [client-repo.md](./product-dev-workflow/references/client-repo.md).
 - **competitor-ux-research** produces RES-F findings, a feature matrix and a vocabulary list. The data model and the optional design brief read them.
 - **research-synthesis** produces RES-F findings that `problem-framing` reads, and after a test it confirms or overturns Assumed DLs.
 - **problem-framing** produces the product brief, personas and `R` requirements. The data model and user flows read them.
+- **concept-ideation** produces a chosen concept (a draft DL) and riskiest assumptions. The data model and user flows read the concept; the test plan reads the assumptions.
 - **The data model** produces OBJ cards and glossary terms. User flows and IA read these.
 - **user-flows** produces `FL` flows. IA, the test plan and the handoff spec read them.
 - **ia-navigation** produces the `SCR` screen map. The test plan and handoff spec read it.

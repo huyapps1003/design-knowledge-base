@@ -11,6 +11,8 @@
 
 ## Goals and success measures
 
+## Concept direction
+
 ## Constraints
 
 ## Out of scope

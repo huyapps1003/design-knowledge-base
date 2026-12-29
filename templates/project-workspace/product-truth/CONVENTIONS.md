@@ -23,6 +23,7 @@ Never fill a gap with an invented answer. If something isn't known, it becomes a
 | `FL-01`… | User flows | `04-flows/` |
 | `SCR-01`… | Screens | `05-structure/screen-map.md` |
 | `R-01`… | Requirements (local to a PRD) | the PRD deliverable |
+| `I-01`…, `C-01`… | Ideas and concepts (local to one ideation) | the concept ideation deliverable |
 
 IDs are never reused or renumbered. When something is resolved, update its status and keep the row.
 
