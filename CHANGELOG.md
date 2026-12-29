@@ -2,6 +2,11 @@
 
 Changes to skills and to how the workspace works. Newest first. One line per change, with the PR link.
 
+## 2026-12-29 — First trial of the new skills
+
+- **Changed:** `concept-ideation` warns up front when there's no UX teardown to judge newness against, points out when the designer's picks all come from one family before shaping concepts, and drops the newness axis from the whiteboard when every idea is unchecked. All three came from the first trial on the GrowHall demo.
+- **Added:** GrowHall trial results (DL-01, OQ-01 to OQ-09) and two workflow logs.
+
 ## 2026-12-29 — Interview prep
 
 - **Added:** `interview-prep` (Discover, before `research-synthesis`): turns open questions and Assumed decisions into learning goals, a screener, an interview guide with neutral questions, and a note sheet. Has a separate path for stakeholder interviews. Parts are adapted from the Samsung Design Thinking Playbook v2.0. Draft until used on a project.

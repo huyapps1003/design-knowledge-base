@@ -6,7 +6,7 @@ Practice projects the team uses to learn and test the AI design workflow. Each f
 
 | Project | Domain | Phase reached | Skills run |
 |---|---|---|---|
-| [GrowHall](./growhall/ENGAGEMENT.md) | IB Diploma content platform | 1 Discover | competitor-research |
+| [GrowHall](./growhall/ENGAGEMENT.md) | IB Diploma content platform | 1 Discover (early Define trial) | competitor-research, interview-prep, concept-ideation |
 | [Toddle](./toddle/ENGAGEMENT.md) | IB / K-12 teaching and learning platform | 1 Discover | competitor-research |
 
 ## Using a demo

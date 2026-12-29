@@ -17,6 +17,8 @@ Index first, then only what's needed:
 - `research/README.md`: open the findings behind the problem, the "How might we" insights and the teardown's feature matrix (what's already common in the market).
 - Decision log and open questions. Confirmed DLs are limits; Assumed DLs can be challenged.
 
+No UX teardown (`competitor-ux-research`)? Say now that newness can't be judged, and offer to run it first or go on without.
+
 No agreed problem? Recommend `problem-framing` first. If the user wants to continue, write a one-line problem with them and mark it Assumed.
 
 ## 1. Set the direction
@@ -53,6 +55,7 @@ Work in the main session; don't spawn subagents.
    - **Newness:** exists in this market / new here / new to the market. Cite the feature matrix. If it doesn't cover the idea, or doesn't exist, write "unchecked"; never guess.
 3. Drop ideas that break a Confirmed DL or a stated constraint. List them as **parked**, with the reason.
 4. Show the groups and your suggested 3–5 strongest ideas. **The user picks.** Include at least one bold idea and one safe one.
+5. **Check the picks before shaping.** If they're all from one family, all safe or all bold, say so now and suggest one contrasting idea. Then do what the user decides.
 
 ## 4. Shape concepts
 

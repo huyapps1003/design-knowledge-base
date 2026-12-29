@@ -21,8 +21,10 @@ The shared state of this project. The `product-dev-workflow` orchestrator keeps 
 | 1 Discover | competitor-research (landscape) | done | | Demo project; run before the chain existed |
 | 1 Discover | competitor-ux-research | not started | | Next: teardown of the top 3–5 competitors |
 | 1 Discover | competitor-research (design brief) | done | | Run before the teardown, so features came from search |
-| 1 Discover | research-synthesis | not started | | |
+| 1 Discover | interview-prep | done | | Trial run; guide ready, no interviews held |
+| 1 Discover | research-synthesis | not started | | Needs filled interview notes |
 | 2 Define | problem-framing | not started | | |
+| 2 Define | concept-ideation | done | | Trial run ahead of problem-framing and the UX teardown; revisit after both |
 | 2 Define | conceptual-data-model | not started | | |
 | 2 Define | user-flows | not started | | |
 | 3 Design | ia-navigation | not started | | |
@@ -37,12 +39,20 @@ Status: not started · in progress · done · skipped (give the reason)
 |---|---|---|
 | 2026-12-12 | Competitor landscape | `deliverables/` |
 | 2026-12-12 | Product design brief | `deliverables/` |
+| 2026-12-29 | Interview guide, subject teachers | [Doc](https://claude.ai/artifact/NquxYjssoZJcRvJLeFqpuV) (private to the designer) |
+| 2026-12-29 | Interview note sheet (empty) | [Sheet](https://claude.ai/artifact/55FwBo9zPfJDkoy25De4eV) (private to the designer) |
+| 2026-12-29 | Concept ideation doc | [Doc](https://claude.ai/artifact/2D4f7vntVDdTH7HJXJ8C7s) (private to the designer) |
+| 2026-12-29 | Concept ideation whiteboard | [Whiteboard](https://claude.ai/artifact/Xurmvu4ou5f1JwTKxA3e3j) (private to the designer) |
 
 ## 4. Run log
 
 | Date | Skill | Run by | PR |
 |---|---|---|---|
+| 2026-12-29 | interview-prep | The designer, with AI | |
+| 2026-12-29 | concept-ideation | The designer, with AI | |
 
 ## Next up
 
-- 
+- Run `competitor-ux-research`, so the concept's newness can be checked.
+- Settle OQ-06 to OQ-09, then interview teachers and run `research-synthesis`.
+- After the interviews, test the evening briefing (DL-01) with a mock-up.

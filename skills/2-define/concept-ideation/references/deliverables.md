@@ -11,7 +11,7 @@ Name them `<Client> — Concept Ideation — <YYYY-MM-DD>`. Use the same IDs and
 Whiteboard type; fallback FigJam (via the Figma tools), or a rendered HTML page. Left to right:
 1. The direction statement.
 2. All ideas as stickies with `I` IDs, grouped by approach. One colour for the designer's ideas, another for the AI's.
-3. A grid of need fit × newness with the surviving ideas placed on it. Put "unchecked" ideas in their own column.
+3. A grid of need fit × newness with the surviving ideas placed on it. Put "unchecked" ideas in their own column. If every idea is unchecked, drop the newness axis: use columns for the groups and rows for need fit.
 4. Concept cards, with lines back to the ideas they came from.
 5. Parked ideas, greyed, with reasons.
 
