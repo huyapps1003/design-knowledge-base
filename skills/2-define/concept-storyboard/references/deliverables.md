@@ -34,7 +34,7 @@ Docs type; fallback .docx. One or two pages, for the team only:
 
 **Notes:** use the note sheet format from `interview-prep`, with the frame number in the `Question` column, so `research-synthesis` can read it. Refer to people as `P1`, `P2`… Reactions to an idea are things people **say**, so findings about the concept are medium confidence at most. What they tell you about their last week is stronger.
 
-**For stakeholders,** replace item 4 with the decision needed, what's Assumed and what we'd do next.
+**For stakeholders,** replace item 4 with the decision needed, what's Assumed and what we'd do next. If you need a formal decision, use `stakeholder-pitch`; it can reuse these frames.
 
 ## Phase-end package
 

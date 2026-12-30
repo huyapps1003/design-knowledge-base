@@ -2,6 +2,11 @@
 
 Changes to skills and to how the workspace works. Newest first. One line per change, with the PR link.
 
+## 2026-12-30 — Stakeholder pitch
+
+- **Added:** `stakeholder-pitch` (Define, usable in any phase): prepares a short deck or one-pager that asks for one decision, matches the size of the ask to the evidence, shows a fair alternative and the main risk, and prepares answers to hard questions. Records the decision afterwards. Parts are adapted from the Samsung Design Thinking Playbook v2.0. Draft until used on a project.
+- **Changed:** `concept-storyboard` points to `stakeholder-pitch` when a formal decision is needed.
+
 ## 2026-12-30 — Concept storyboard
 
 - **Added:** `concept-storyboard` (Define, after `concept-ideation`): turns one concept into a six-frame story, checks it for holes, and plans a 10–15 minute session to get reactions before any screens are designed. The version for users stays neutral, with no happy ending. Parts are adapted from the Samsung Design Thinking Playbook v2.0. Draft until used on a project.
