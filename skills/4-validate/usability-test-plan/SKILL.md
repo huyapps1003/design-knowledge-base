@@ -30,7 +30,7 @@ Recommend, with one line of reasoning each:
 - **Number of participants:** 5 per persona segment for finding issues; more for comparing options or measuring
 - **Session length:** 30–60 minutes
 
-If a question needs a different method (tree test for navigation labels, A/B or survey for preference), say so and keep it out of this plan.
+If a question needs a different method (tree test for navigation labels, A/B or survey for preference), say so and keep it out of this plan. If the question is whether the idea itself makes sense, use `concept-storyboard`.
 
 ## 3. Participants
 

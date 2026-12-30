@@ -2,6 +2,13 @@
 
 Changes to skills and to how the workspace works. Newest first. One line per change, with the PR link.
 
+## 2026-12-30 — Concept storyboard
+
+- **Added:** `concept-storyboard` (Define, after `concept-ideation`): turns one concept into a six-frame story, checks it for holes, and plans a 10–15 minute session to get reactions before any screens are designed. The version for users stays neutral, with no happy ending. Parts are adapted from the Samsung Design Thinking Playbook v2.0. Draft until used on a project.
+- **Changed:** After the first trial, on the GrowHall demo: storyboards for users get a neutral title, are shown in parts, and are scored on the answer to "What happens now?" at frame 6.
+- **Added:** GrowHall storyboard results (DL-03, DL-04, OQ-15 to OQ-17) and a workflow log.
+- **Changed:** `research-synthesis` also reads notes from storyboard sessions, and `usability-test-plan` points questions about the idea itself to `concept-storyboard`.
+
 ## 2026-12-30 — Journey map
 
 - **Added:** `journey-map` (Discover, after `research-synthesis`): maps how one persona gets something done today, with evidence for every step, and picks 2–3 moments worth designing for. Without user research it makes an assumption map with no mood line, which feeds `interview-prep`. Parts are adapted from the Samsung Design Thinking Playbook v2.0. Draft until used on a project.
