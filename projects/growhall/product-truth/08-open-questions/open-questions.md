@@ -23,3 +23,6 @@ Status: Open · Answered → DL-nn · Withdrawn
 | OQ-12 | 2026-12-30 | What first tells a teacher the class didn't get it? | Start of the journey is a guess (J-01) | Teachers | Open |
 | OQ-13 | 2026-12-30 | How do teachers decide between the whole class, a group or one student? | Shapes who the briefing should name (J-08) | Teachers | Open |
 | OQ-14 | 2026-12-30 | How do teachers find out whether reteaching worked? | End of the journey is a guess (J-09) | Teachers | Open |
+| OQ-15 | 2026-12-30 | Do teachers want a work message in the evening? | The briefing arrives at home, in their own time (DL-01) | Teachers | Open |
+| OQ-16 | 2026-12-30 | Can student names appear in a message, or only inside GrowHall? | Privacy; decides what the message can say (DL-03) | GrowHall product team; schools | Open |
+| OQ-17 | 2026-12-30 | Who makes the five-minute activity? | The briefing promises one, and no source for it is agreed (DL-01) | GrowHall product team | Open |

@@ -2,13 +2,13 @@
 
 Loaded by `SKILL.md` section 6.
 
-Name both `<Client> — Concept Storyboard: <concept> — <YYYY-MM-DD>`, adding `(session guide)` to the doc.
+Name the session guide `<Client> — Concept Storyboard: <concept> (session guide) — <YYYY-MM-DD>`. Name the storyboard the same way without `(session guide)`, **except for users**: they see the title on a shared screen, so call it something neutral from the story ("A Tuesday evening").
 
 ## Storyboard whiteboard
 
 Whiteboard type, with one drawn image per frame; fallback FigJam (via the Figma tools), or a rendered HTML page. Make one storyline, not alternatives.
 
-**Keep it clean enough to share on screen:** a neutral title ("A Tuesday evening"), the six numbered frames, and captions. No question, assumption, status or ID on the board: they give away what you're testing. For stakeholders, do show what's Assumed.
+**Keep it clean enough to share on screen:** a neutral title, the six numbered frames, and captions. No question, assumption, status or ID on the board: they give away what you're testing. For stakeholders, do show what's Assumed.
 
 If the user can see the board, ask them to check it. Say plainly if you haven't seen it rendered.
 
@@ -18,12 +18,13 @@ Docs type; fallback .docx. One or two pages, for the team only:
 
 1. **The question** it must answer, and the riskiest assumption behind it
 2. **Who to show it to:** people who fit the persona, 5 to start. Not colleagues
-3. **What counts:** agree with the user, before any session, what would support the assumption, challenge it, or leave it unclear. Describe behaviour and reasons, not "they liked it"
+3. **What counts:** agree with the user, before any session, what would support the assumption, challenge it, or leave it unclear. Tie it to the answer to "What happens now?" at frame 6: what they'd do, unprompted, and why. "They liked it" doesn't count
 4. **Session (10–15 min):**
    - Intro: "This is a rough idea, and nothing is built. Hearing what's wrong with it helps us most." Ask for consent before recording
+   - Show the story in parts: zoom in on the frames you're discussing, so nobody sees the ending early
    - Show frames 1–3, then stop: "How does this compare with your last week?"
-   - Show frames 4–6: "Tell me what's happening here, in your own words"
-   - "What would you do at this point?"
+   - Show frames 4–5: "Tell me what's happening here, in your own words"
+   - Show frame 6: "What happens now?" Then wait. **This is the answer you score**
    - "What would you want to check first?"
    - "What would have to be different for this to fit how you work?"
    - Close: "What did I miss?"
