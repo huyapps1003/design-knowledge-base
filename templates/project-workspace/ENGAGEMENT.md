@@ -27,6 +27,7 @@ The shared state of this project. The `product-dev-workflow` orchestrator keeps 
 | 2 Define | problem-framing | not started | | |
 | 2 Define | concept-ideation (if the solution is open) | not started | | |
 | 2 Define | concept-storyboard (to test the idea before designing it) | not started | | |
+| 2 Define | stakeholder-pitch (when a decision needs agreement; any phase) | not started | | |
 | 2 Define | conceptual-data-model | not started | | |
 | 2 Define | user-flows | not started | | |
 | 3 Design | design-system-audit (if the client has a system) | not started | | |

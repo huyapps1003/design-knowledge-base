@@ -26,3 +26,5 @@ Status: Open · Answered → DL-nn · Withdrawn
 | OQ-15 | 2026-12-30 | Do teachers want a work message in the evening? | The briefing arrives at home, in their own time (DL-01) | Teachers | Open |
 | OQ-16 | 2026-12-30 | Can student names appear in a message, or only inside GrowHall? | Privacy; decides what the message can say (DL-03) | GrowHall product team; schools | Open |
 | OQ-17 | 2026-12-30 | Who makes the five-minute activity? | The briefing promises one, and no source for it is agreed (DL-01) | GrowHall product team | Open |
+| OQ-18 | 2026-12-30 | Do the Iowa State and Canvas studies say what our notes say, and were they about school teachers? | DL-01 and slide 3 of the pitch lean on them, and we couldn't open either paper | The lead designer | Open |
+| OQ-19 | 2026-12-30 | Do competitors already suggest what to reteach? | A likely question in the pitch; we can't claim the idea is new | The lead designer | Open |

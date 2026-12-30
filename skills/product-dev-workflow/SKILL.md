@@ -28,6 +28,7 @@ Use this skill when the user starts a new engagement, resumes one, asks "what's 
 | 2 Define | `problem-framing` | built | research, client brief, stakeholder notes | `01-context/product-brief.md`, `02-users/`, DL and OQ entries |
 | 2 Define | `concept-ideation` | built | product brief, personas, research findings, feature matrix, DLs | concept direction in `01-context/product-brief.md`, DL and OQ entries |
 | 2 Define | `concept-storyboard` | built | concept direction, concept card, persona and journey, DLs, OQs | storyboard and session guide links, OQ entries; filled notes go to `research-synthesis` |
+| 2 Define (or any phase) | `stakeholder-pitch` | built | the DL to agree, concept direction, findings, storyboard, stakeholder notes | pitch and prep notes links, OQ entries; after the meeting, DL status changes |
 | 2 Define | `conceptual-data-model` | built | brief, screens, notes, client URL, research, glossary, object registry | `03-domain/objects/`, `01-context/glossary.md`, DL and OQ entries |
 | 2 Define | `user-flows` | built | PRD requirements, personas, objects | `04-flows/FL-nn-<slug>.md`, DL and OQ entries |
 | 3 Design | `ia-navigation` | built | objects, flows, personas, teardown vocabulary | `05-structure/screen-map.md` (SCR IDs), glossary, DL and OQ entries |
@@ -44,6 +45,8 @@ Run `journey-map` after `research-synthesis` when the experience has several ste
 Run `concept-ideation` after `problem-framing` when the solution is still open. Skip it when the client has already fixed the solution, and give that as the reason.
 
 Run `concept-storyboard` after `concept-ideation` to get reactions to the idea before designing it. Show it to users only after the discovery interviews, or it steers their answers.
+
+Run `stakeholder-pitch` whenever an Assumed DL needs agreement from someone with authority. The pitch itself never confirms a DL; the decision made in the meeting can.
 
 When a skill is **planned** (not built yet), say so plainly. Offer two options: do that step by hand together in the chat, or create the skill first. Never pretend a planned skill exists.
 
