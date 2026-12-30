@@ -1,6 +1,6 @@
 ---
 name: problem-framing
-description: Frame the product problem and write a lean PRD from research, the client brief and stakeholder notes: problem statement, personas and jobs-to-be-done, goals and success measures, scope, assumptions and prioritized requirements, all cited. Use for "write the PRD", "frame the problem", "product brief", or after Discover.
+description: Frame the product problem and write a lean PRD from research, the client brief and stakeholder notes - problem statement, personas and jobs-to-be-done, goals and success measures, scope, assumptions and prioritized requirements, all cited. Use for "write the PRD", "frame the problem", "product brief", or after Discover.
 ---
 
 # Problem Framing / PRD
@@ -20,18 +20,25 @@ Index first, then only what's needed:
 
 ## 1. Inputs
 
-Client brief, stakeholder interview or kickoff notes, research findings. If there's no client brief and no stakeholder input, say the PRD will be mostly Assumed and ask whether to continue or gather input first.
+Client brief, stakeholder interview or kickoff notes, research findings. In a stakeholder note sheet, rows tagged `belief-about-users` are hypotheses, not evidence about users. If there's no client brief and no stakeholder input, say the PRD will be mostly Assumed and ask whether to continue or gather input first.
 
 ## 2. Frame the problem
 
 Draft, each with a status (Known / Assumed / Open) and citations:
-1. **Problem statement:** one or two sentences: who struggles with what, and why it matters now.
+1. **Problem statement:** one or two sentences: who struggles with what, and why it matters now. Check it as described below.
 2. **Who:** 2–4 personas. Reuse `02-users/` files where they exist. Each: role, context, top 2–3 jobs-to-be-done ("When…, I want to…, so I can…"), current workaround, evidence.
 3. **Goals:** business goals and user goals, separately.
 4. **Success measures:** how we'll know it worked. Client-stated only; otherwise `OQ`.
 5. **Scope:** in, out, and later.
 6. **Constraints:** technical, legal, timeline, budget. Client-stated only.
 7. **Assumptions and risks:** what must be true for this to work, and what happens if it isn't.
+
+**Check the problem statement** before building on it:
+- **Theirs, not ours.** Would these people say it themselves? "Too few teachers use the dashboard" is our problem; "I can't tell what to go back over" is theirs. Rewrite ours by asking why it matters to them. Business problems belong under goals.
+- **No solution hidden inside.** "Teachers need an alert" is an idea; move it to `concept-ideation`.
+- **The right size.** Write one version wider ("why does this matter?") and one narrower ("what's stopping them?"). Recommend the one this project can really change, and have the user choose.
+
+**Compare what people expect.** If stakeholders want different results, list each one by role, side by side. Don't blend them into one vague goal; settle it in section 3.
 
 ## 3. Resolve conflicts with the user
 
@@ -75,10 +82,16 @@ Every line shows its status. Open items are visible, not hidden in an appendix.
 - **Draft DL entries** (`DL-new-n`) for scope and persona decisions; **draft OQs** (`OQ-new-n`), especially for success measures and constraints.
 - **Requirements list** for the PRD deliverable and for `user-flows`.
 
+**Partial reruns:** when `concept-review` finds the problem challenged, rerun sections 2–3 with the new findings. Keep what still holds, and draft a DL that supersedes the old problem statement. Check whether requirements built on it still make sense.
+
 ## 7. Final check
 
+- The problem is one these people would recognise, with no solution in it, and the user chose its size.
 - Every goal, metric and constraint is client-stated, or marked Open.
 - Every requirement cites evidence and names its persona.
 - Personas match the `02-users/` files exactly.
 - Glossary terms are used consistently.
 - Nothing contradicts a Confirmed DL without being raised.
+
+---
+Parts of this skill are adapted in our own words from the *Samsung Design Thinking Playbook* v2.0 (2021): Project Brief and Finding Polaris.

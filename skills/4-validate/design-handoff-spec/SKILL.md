@@ -1,6 +1,6 @@
 ---
 name: design-handoff-spec
-description: Write an engineering handoff spec from final designs: per screen, its purpose, linked flows and objects, components, every state, interactions, content, responsive behaviour, accessibility and data needs, plus edge cases and open questions for engineering. Reads Figma when connected. Use for "handoff spec", "dev handoff", "spec this for engineering".
+description: Write an engineering handoff spec from final designs - per screen, its purpose, linked flows and objects, components, every state, interactions, content, responsive behaviour, accessibility and data needs, plus edge cases and open questions for engineering. Reads Figma when connected. Use for "handoff spec", "dev handoff", "spec this for engineering".
 ---
 
 # Design Handoff Spec

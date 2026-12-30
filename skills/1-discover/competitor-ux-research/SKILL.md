@@ -1,6 +1,6 @@
 ---
 name: competitor-ux-research
-description: Senior-designer UX teardown of 3–5 competitor URLs: Nielsen heuristic scoring, feature matrix, positioning/pricing, recommendations, as a doc and a deck. Usually runs after competitor-research, using its shortlist. If the user only has a product URL and needs to find competitors first, run competitor-research instead.
+description: Senior-designer UX teardown of 3–5 competitor URLs - Nielsen heuristic scoring, feature matrix, positioning/pricing, recommendations, as a doc and a deck. Usually runs after competitor-research, using its shortlist. If the user only has a product URL and needs to find competitors first, run competitor-research instead.
 ---
 
 # Competitor UX Research

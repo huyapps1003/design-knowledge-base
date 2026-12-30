@@ -1,6 +1,6 @@
 ---
 name: product-dev-workflow
-description: Orchestrate a client product design engagement: track phase in the client's private repo, check handoffs, route to the right design skill, and save each phase to the repo as a PR.
+description: Orchestrate a client product design engagement - track phase in the client's private repo, check handoffs, route to the right design skill, and save each phase to the repo as a PR.
 ---
 
 # Product Development Workflow (Orchestrator)

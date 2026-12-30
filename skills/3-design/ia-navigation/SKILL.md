@@ -1,6 +1,6 @@
 ---
 name: ia-navigation
-description: Design the information architecture and navigation from the object model and user flows: screen inventory, object-based grouping, sitemap per persona, navigation model and labels, validated by walking every flow. Outputs a sitemap whiteboard, an IA doc and a screen inventory sheet. Use for "IA", "sitemap", "navigation", "screen map", or after user flows.
+description: Design the information architecture and navigation from the object model and user flows - screen inventory, object-based grouping, sitemap per persona, navigation model and labels, validated by walking every flow. Outputs a sitemap whiteboard, an IA doc and a screen inventory sheet. Use for "IA", "sitemap", "navigation", "screen map", or after user flows.
 ---
 
 # IA and Navigation

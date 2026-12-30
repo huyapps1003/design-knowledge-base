@@ -57,7 +57,7 @@ See [client-repo.md](./product-dev-workflow/references/client-repo.md).
 - **competitor-research** produces RES-F market findings and a shortlist. `competitor-ux-research` reads the shortlist.
 - **competitor-ux-research** produces RES-F findings, a feature matrix and a vocabulary list. The data model and the optional design brief read them.
 - **interview-prep** produces an interview guide and a note sheet. `research-synthesis` reads the filled note sheet; `problem-framing` also reads stakeholder notes.
-- **research-synthesis** produces RES-F findings that `problem-framing` reads, and after a test it confirms or overturns Assumed DLs.
+- **research-synthesis** produces RES-F findings that `problem-framing` reads, and after a test it confirms or overturns Assumed DLs. When people reacted to a concept, `concept-review` reads the result.
 - **journey-map** produces a journey file per persona. `problem-framing` and `concept-ideation` read its focus moments; when it's an assumption map, `interview-prep` reads its riskiest guesses.
 - **problem-framing** produces the product brief, personas and `R` requirements. The data model and user flows read them.
 - **concept-ideation** produces a chosen concept (a draft DL) and riskiest assumptions. The data model and user flows read the concept; the test plan reads the assumptions.
