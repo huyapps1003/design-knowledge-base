@@ -34,6 +34,6 @@ Don't write to the client repo yourself. Hand the orchestrator (or the user) a p
 - **Draft DL entries** (`DL-new-n`): the chosen concept, and any concept rejected for a reason worth remembering. Assumed, unless someone with authority agreed.
 - **Draft OQs** (`OQ-new-n`): riskiest assumptions, feasibility and cost unknowns, uncited "surprises".
 - **Requirement changes:** requirements the concept adds, changes or makes unnecessary, as proposals for the PRD. Don't edit the PRD silently.
-- **For the next skills:** likely new objects for `conceptual-data-model`, the before → after for `user-flows`, and the riskiest assumptions for `usability-test-plan`.
+- **For the next skills:** the chosen concept's card for `concept-storyboard`, likely new objects for `conceptual-data-model`, the before → after for `user-flows`, and the riskiest assumptions for `usability-test-plan`.
 
 `I` and `C` IDs are local to these deliverables. In product truth, cite the DL instead.

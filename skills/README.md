@@ -18,6 +18,7 @@ These files are **instructions to follow, not knowledge notes**. They contain no
 | 1 Discover | [journey-map](./1-discover/journey-map/SKILL.md): how a persona does it today, and the moments worth designing for | built |
 | 2 Define | [problem-framing](./2-define/problem-framing/SKILL.md): problem, personas, scope, PRD | built |
 | 2 Define | [concept-ideation](./2-define/concept-ideation/SKILL.md): many ideas → 1–3 testable concepts | built |
+| 2 Define | [concept-storyboard](./2-define/concept-storyboard/SKILL.md): a concept as a six-frame story, and a short session to get reactions | built |
 | 2 Define | [conceptual-data-model](./2-define/conceptual-data-model/SKILL.md) | built |
 | 2 Define | [user-flows](./2-define/user-flows/SKILL.md): key flows per persona, validated against objects | built |
 | 3 Design | [ia-navigation](./3-design/ia-navigation/SKILL.md): screen inventory, sitemap, navigation | built |
@@ -58,6 +59,7 @@ See [client-repo.md](./product-dev-workflow/references/client-repo.md).
 - **journey-map** produces a journey file per persona. `problem-framing` and `concept-ideation` read its focus moments; when it's an assumption map, `interview-prep` reads its riskiest guesses.
 - **problem-framing** produces the product brief, personas and `R` requirements. The data model and user flows read them.
 - **concept-ideation** produces a chosen concept (a draft DL) and riskiest assumptions. The data model and user flows read the concept; the test plan reads the assumptions.
+- **concept-storyboard** produces a storyboard and a session guide. `research-synthesis` reads the session notes; the data model and user flows read the holes it finds.
 - **The data model** produces OBJ cards and glossary terms. User flows and IA read these.
 - **user-flows** produces `FL` flows. IA, the test plan and the handoff spec read them.
 - **ia-navigation** produces the `SCR` screen map. The test plan and handoff spec read it.
