@@ -2,6 +2,10 @@
 
 Changes to skills and to how the workspace works. Newest first. One line per change, with the PR link.
 
+## 2026-12-30 — Concept review
+
+- **Added:** `concept-review` (Define): decides whether to continue, change, pause or stop a concept. Checks the problem and the idea separately against the evidence and the agreed pass mark, then argues the other side before recommending. Kept small on purpose: it doesn't repeat the storyboard's hole-finding or the pitch's hard questions. Parts are adapted from the Samsung Design Thinking Playbook v2.0. Draft until used on a project.
+
 ## 2026-12-30 — Stakeholder pitch
 
 - **Added:** `stakeholder-pitch` (Define, usable in any phase): prepares a short deck or one-pager that asks for one decision, matches the size of the ask to the evidence, shows a fair alternative and the main risk, and prepares answers to hard questions. Records the decision afterwards. Parts are adapted from the Samsung Design Thinking Playbook v2.0. Draft until used on a project.

@@ -19,6 +19,7 @@ These files are **instructions to follow, not knowledge notes**. They contain no
 | 2 Define | [problem-framing](./2-define/problem-framing/SKILL.md): problem, personas, scope, PRD | built |
 | 2 Define | [concept-ideation](./2-define/concept-ideation/SKILL.md): many ideas → 1–3 testable concepts | built |
 | 2 Define | [concept-storyboard](./2-define/concept-storyboard/SKILL.md): a concept as a six-frame story, and a short session to get reactions | built |
+| 2 Define | [concept-review](./2-define/concept-review/SKILL.md): continue, change, pause or stop a concept, based on the evidence | built |
 | 2 Define, or any phase | [stakeholder-pitch](./2-define/stakeholder-pitch/SKILL.md): a short pitch for one decision, with prep notes and a decision record | built |
 | 2 Define | [conceptual-data-model](./2-define/conceptual-data-model/SKILL.md) | built |
 | 2 Define | [user-flows](./2-define/user-flows/SKILL.md): key flows per persona, validated against objects | built |
@@ -61,6 +62,7 @@ See [client-repo.md](./product-dev-workflow/references/client-repo.md).
 - **problem-framing** produces the product brief, personas and `R` requirements. The data model and user flows read them.
 - **concept-ideation** produces a chosen concept (a draft DL) and riskiest assumptions. The data model and user flows read the concept; the test plan reads the assumptions.
 - **concept-storyboard** produces a storyboard and a session guide. `research-synthesis` reads the session notes; the data model and user flows read the holes it finds.
+- **concept-review** produces a one-page review and a draft DL on what to do with a concept.
 - **stakeholder-pitch** produces a deck or one-pager, private prep notes, and a decision record that can confirm, change or withdraw a DL.
 - **The data model** produces OBJ cards and glossary terms. User flows and IA read these.
 - **user-flows** produces `FL` flows. IA, the test plan and the handoff spec read them.
