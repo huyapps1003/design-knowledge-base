@@ -15,7 +15,7 @@ Index first, then only what's needed:
 - `ENGAGEMENT.md`: goal and timeline.
 - Open questions, and **Assumed** decisions about users.
 - `research/README.md`: what's already known, so interviews don't re-ask it.
-- `02-users/`, the product brief and the glossary.
+- `02-users/`, the product brief and the glossary. An assumption map from `journey-map` gives you touchpoints and the riskiest guesses to ask about.
 
 With no workspace, ask for the product, who it's for, and what the team needs to decide.
 

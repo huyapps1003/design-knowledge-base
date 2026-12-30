@@ -1,13 +1,13 @@
 ---
 name: user-flows
-description: Map the key user flows for each persona from the PRD requirements and the conceptual data model: trigger, steps, decisions, alternate and error paths, and the objects each step touches. Outputs flow diagrams on a whiteboard and a flow spec doc. Use for "map the user flows", "task flows", "journey for X", or after the data model.
+description: Map the key user flows for each persona from the PRD requirements and the conceptual data model: trigger, steps, decisions, alternate and error paths, and the objects each step touches. Outputs flow diagrams on a whiteboard and a flow spec doc. Use for "map the user flows", "task flows", or after the data model.
 ---
 
 # User Flows
 
 Maps how each persona gets their key jobs done, step by step, through the product's objects. It is the last Define step in **product-dev-workflow** and feeds IA and navigation. It also works on its own. Follow the workspace's `product-truth/CONVENTIONS.md`.
 
-Flows are **task-level**, not screen designs. A step says what happens, not what it looks like.
+Flows are **task-level**, not screen designs. For what people go through today, use `journey-map`. A step says what happens, not what it looks like.
 
 ## 0. Read existing truth
 

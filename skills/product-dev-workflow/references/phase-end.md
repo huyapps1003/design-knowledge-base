@@ -15,6 +15,7 @@ When every skill in a phase is done or skipped, and the user agrees the phase is
    - research files
    - DL and OQ entries
    - OBJ cards
+   - persona and journey files
    - glossary terms
    - indexes and README tables the new files belong in
    - `ENGAGEMENT.md` phase status

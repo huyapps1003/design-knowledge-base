@@ -19,7 +19,7 @@ If the client repo already has its own `product-truth/CONVENTIONS.md`, **that fi
 │   ├── 01-context/
 │   │   ├── product-brief.md
 │   │   └── glossary.md           the terms screens must use
-│   ├── 02-users/
+│   ├── 02-users/                 one file per persona, plus <persona>-journey.md
 │   ├── 03-domain/
 │   │   └── objects/              object registry (README.md) + one card per object (OBJ-nn-<slug>.md)
 │   ├── 04-flows/                 flow index (README.md) + one file per flow (FL-nn-<slug>.md)
@@ -56,6 +56,7 @@ Every statement in `product-truth/` has one of these statuses:
 | `FL-01`… | User flows | `product-truth/04-flows/` |
 | `SCR-01`… | Screens | `product-truth/05-structure/screen-map.md` |
 | `R-01`… | Requirements (local to a PRD) | the PRD deliverable |
+| `J-01`… | Journey steps (local to one journey) | `product-truth/02-users/<persona>-journey.md` |
 | `I-01`…, `C-01`… | Ideas and concepts (local to one ideation) | the concept ideation deliverable |
 
 IDs are never reused or renumbered. When something is resolved, update its status and keep the row.

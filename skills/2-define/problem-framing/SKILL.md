@@ -14,7 +14,7 @@ Turns Discover outputs into an agreed definition of **what problem we solve, for
 Index first, then only what's needed:
 - `product-truth/01-context/product-brief.md` and glossary: extend, don't rewrite.
 - `research/README.md`: findings from `competitor-research`, `competitor-ux-research`, `research-synthesis`. Open the research files, not the notes folders behind them.
-- `product-truth/02-users/`: existing personas.
+- `product-truth/02-users/`: existing personas and journeys. Focus moments in an evidence map show where the problem is; an assumption map is only a guess.
 - Decision log and open questions.
 - If a `competitor-research` design brief exists in `deliverables/`, treat its personas and flows as **proposals**, not truth.
 

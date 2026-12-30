@@ -2,6 +2,12 @@
 
 Changes to skills and to how the workspace works. Newest first. One line per change, with the PR link.
 
+## 2026-12-30 — Journey map
+
+- **Added:** `journey-map` (Discover, after `research-synthesis`): maps how one persona gets something done today, with evidence for every step, and picks 2–3 moments worth designing for. Without user research it makes an assumption map with no mood line, which feeds `interview-prep`. Parts are adapted from the Samsung Design Thinking Playbook v2.0. Draft until used on a project.
+- **Changed:** `problem-framing`, `concept-ideation` and `interview-prep` read the journey file. `user-flows` no longer answers to "journey for X".
+- **Added:** `J` IDs in the conventions, and `<persona>-journey.md` in `02-users/`.
+
 ## 2026-12-29 — First trial of the new skills
 
 - **Changed:** `concept-ideation` warns up front when there's no UX teardown to judge newness against, points out when the designer's picks all come from one family before shaping concepts, and drops the newness axis from the whiteboard when every idea is unchecked. All three came from the first trial on the GrowHall demo.
