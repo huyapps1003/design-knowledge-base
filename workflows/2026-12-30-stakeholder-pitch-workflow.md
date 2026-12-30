@@ -3,7 +3,7 @@ type: ai-workflow
 title: Stakeholder pitch deck and prep notes
 date: 2026-12-30
 tool: claude
-task: documentation
+task: other
 industry: [education]
 tags: [stakeholder-pitch]
 rating: 4
