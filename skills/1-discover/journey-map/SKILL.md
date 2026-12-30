@@ -75,7 +75,7 @@ Consider the handoffs and waits **between** steps too; they often have no owner.
 
 Write each focus moment as a need ("know who's stuck before the lesson"), **not a solution**. **The user picks.**
 
-In an assumption map, pick the **3–5 riskiest guesses** instead: the ones that would change the most if wrong.
+In an assumption map, pick the **3–5 riskiest guesses** instead: the ones that would change the most if wrong. Number them `Guess 1`, `Guess 2`…, so they don't clash with other IDs. If an interview guide exists, check that each picked guess has a question that isn't first to be dropped, and suggest changes. Don't ask about a guess directly; that leads the participant.
 
 ## 5. Deliverables and phase-end package
 

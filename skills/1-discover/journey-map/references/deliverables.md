@@ -32,7 +32,7 @@ Don't write to the client repo yourself. Hand the orchestrator (or the user) a p
 - **Draft OQs** (`OQ-new-n`): each Open step, empty before / during / after, and risky guess.
 - **For the next skills:**
   - evidence map: focus moments for `problem-framing`, and later `concept-ideation`
-  - assumption map: riskiest guesses and touchpoints for `interview-prep`
+  - assumption map: riskiest guesses and touchpoints for `interview-prep`, plus any changes to an existing guide
 
 `J` IDs are local to one journey file. Elsewhere, cite the file with the ID (`<persona>-journey J-04`).
 

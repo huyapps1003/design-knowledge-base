@@ -6,3 +6,4 @@ One file per persona or user group: `<slug>.md`, with the standard header. Each 
 
 | Persona | File | Status |
 |---|---|---|
+| Subject teacher (current journey) | [`subject-teacher-journey.md`](./subject-teacher-journey.md) | Assumed |
