@@ -13,7 +13,7 @@ Goes wide on **how** to solve an agreed problem, then narrows to a few concepts.
 
 Index first, then only what's needed:
 - Product brief: problem, scope, constraints. PRD requirements (Must and Should) if they exist.
-- Personas and jobs in `02-users/`.
+- Personas, jobs and journey focus moments in `02-users/`.
 - `research/README.md`: open the findings behind the problem, the "How might we" insights and the teardown's feature matrix (what's already common in the market).
 - Decision log and open questions. Confirmed DLs are limits; Assumed DLs can be challenged.
 
