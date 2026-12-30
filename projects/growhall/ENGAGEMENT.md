@@ -27,6 +27,7 @@ The shared state of this project. The `product-dev-workflow` orchestrator keeps 
 | 2 Define | problem-framing | not started | | |
 | 2 Define | concept-ideation | done | | Trial run ahead of problem-framing and the UX teardown; revisit after both |
 | 2 Define | concept-storyboard | done | | Trial run; storyboard and guide ready, no sessions held |
+| 2 Define | stakeholder-pitch | done | | Trial run; asks for introductions to 6 teachers. Not presented, so no decision |
 | 2 Define | conceptual-data-model | not started | | |
 | 2 Define | user-flows | not started | | |
 | 3 Design | ia-navigation | not started | | |
@@ -41,6 +42,8 @@ Status: not started · in progress · done · skipped (give the reason)
 |---|---|---|
 | 2026-12-12 | Competitor landscape | `deliverables/` |
 | 2026-12-12 | Product design brief | `deliverables/` |
+| 2026-12-30 | Pitch: access to teachers | [Deck](https://claude.ai/artifact/TVpgxG7CuEu9p7BKqx9x7v) (private to the designer) |
+| 2026-12-30 | Pitch prep notes (private, never share with the audience) | [Doc](https://claude.ai/artifact/6Ko41cfCPVRFRy6FhjMxJV) (private to the designer) |
 | 2026-12-30 | Storyboard for teachers, "A Tuesday evening" | [Whiteboard](https://claude.ai/artifact/2b5ja5DkV7pWMmqE6U8WhL) (private to the designer) |
 | 2026-12-30 | Storyboard session guide (team only) | [Doc](https://claude.ai/artifact/9GKkhZnTGDk3Bax5u8nxZW) (private to the designer) |
 | 2026-12-30 | Assumption map, subject teacher | [Whiteboard](https://claude.ai/artifact/1TFH187Z9897L5H6Jop4uU) (private to the designer) |
@@ -53,6 +56,7 @@ Status: not started · in progress · done · skipped (give the reason)
 
 | Date | Skill | Run by | PR |
 |---|---|---|---|
+| 2026-12-30 | stakeholder-pitch | The designer, with AI | |
 | 2026-12-30 | concept-storyboard | The designer, with AI | |
 | 2026-12-30 | journey-map | The designer, with AI | |
 | 2026-12-29 | interview-prep | The designer, with AI | |
@@ -62,4 +66,5 @@ Status: not started · in progress · done · skipped (give the reason)
 
 - Run `competitor-ux-research`, so the concept's newness can be checked.
 - Settle OQ-06 to OQ-09, then interview teachers (check OQ-02, OQ-10 and OQ-11 first), run `research-synthesis` and redo the journey map.
+- Before presenting the pitch, read the two studies behind slide 3 (OQ-18) and settle who sees recordings (OQ-06).
 - After each teacher's interview questions, show them the evening briefing storyboard (DL-01) and score it against DL-04.

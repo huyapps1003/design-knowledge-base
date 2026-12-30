@@ -9,7 +9,7 @@ Loaded by `SKILL.md` sections 5 and 6.
 
 No internal IDs on the page: write "from 6 teacher interviews", not `RES-F04`. If you reuse a storyboard, use the stakeholder version.
 
-If you haven't seen it rendered, say so and ask the user to look through it.
+Look at every rendered slide for small text, empty space and awkward line breaks, and fix them. If you haven't seen it rendered, say so and ask the user to look through it.
 
 ## Prep notes (private)
 

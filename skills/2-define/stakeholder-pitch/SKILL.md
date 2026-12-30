@@ -14,7 +14,7 @@ Gets **one decision** from people who can make it. It usually runs in Define, af
 Index first, then only what's needed:
 - `ENGAGEMENT.md`: goal, timeline, earlier deliverables.
 - The decision to pitch: its DL, the concept direction in the product brief, and the alternatives that were turned down.
-- Evidence behind it: `RES-F` findings, session results. Note what is **Known**, **Assumed** and **Open**.
+- Evidence behind it: `RES-F` findings, session results. Note what is **Known**, **Assumed** and **Open**. **Open each source the pitch will rely on, before writing headlines:** check who took part and that it says what our notes say. Can't open it? Treat the claim as Assumed and tell the user now.
 - Stakeholder interview notes, if any: goals, limits, worries.
 
 No decision in mind? Ask what should be different after the meeting. An update with nothing to decide doesn't need a pitch; suggest a short written summary.
@@ -55,8 +55,9 @@ Read `references/story.md`. Choose the outline for the format, and draft it in c
 - Show **at least one real alternative**, including doing nothing, with a fair case for it.
 - Say what's **not known yet** and how we'll find out.
 - Cut anything that doesn't help the decision. It goes in the backup.
+- If the pitch says what happens after a test ("4–5 of 5: design it; 0–2: stop"), show that wording too. An agreed pass mark isn't yet a promise to act.
 
-**Get the user's changes to the headlines before building.**
+**Get the user's changes to the headlines, and any such promises, before building.** If a headline changes later, say so.
 
 ## 4. Prepare for hard questions
 
@@ -80,7 +81,7 @@ When the user reports back, record what was decided, by which role, and any cond
 
 - One ask, on the first and last page, that fits the evidence or states the gap.
 - Someone could decide after hearing only the first minute.
-- Every fact has a source; every assumption is called one, out loud and on the page.
+- Every fact has a source someone has opened, or is called Assumed; every assumption is called one, out loud and on the page.
 - A fair alternative and the main risk are shown.
 - No invented costs, dates, benefits or quotes, and no names.
 - The prep notes are separate from what the audience sees.

@@ -34,6 +34,7 @@ Use the audience's own words for goals. If cost or schedule isn't known, say so;
 ## Writing
 
 - One idea a slide, few words. If a slide can't be read in five seconds, split it or cut it.
+- Keep text readable from the back of the room: on a 1920 × 1080 slide, about 40 px for body text, 60 px for headlines, and never under 24 px, even for sources.
 - Say what we saw, how many people, and where: "4 of 6 teachers", not "users want".
 - Small numbers stay small: don't turn 4 of 6 into 67%.
 - Put "Assumed" beside anything assumed, in plain words: "We think… we haven't checked yet."
