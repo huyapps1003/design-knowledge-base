@@ -20,7 +20,10 @@ Index first, then only what's needed:
 
 ## 1. Inputs
 
-Client brief, stakeholder interview or kickoff notes, research findings. In a stakeholder note sheet, rows tagged `belief-about-users` are hypotheses, not evidence about users. If there's no client brief and no stakeholder input, say the PRD will be mostly Assumed and ask whether to continue or gather input first.
+Client brief, stakeholder interview or kickoff notes, research findings. In a stakeholder note sheet, rows tagged `belief-about-users` are hypotheses, not evidence about users. If there's no client brief and no stakeholder input, say the PRD will be mostly Assumed and ask how far to go:
+- **Frame only** (recommend this with no user or client input): sections 2, 3 and 5–7 without requirements. Name the doc `<Client> — Problem Frame — <YYYY-MM-DD>`.
+- **Full PRD,** with requirements marked Assumed.
+- **Gather input first.**
 
 ## 2. Frame the problem
 
@@ -36,7 +39,8 @@ Draft, each with a status (Known / Assumed / Open) and citations:
 **Check the problem statement** before building on it:
 - **Theirs, not ours.** Would these people say it themselves? "Too few teachers use the dashboard" is our problem; "I can't tell what to go back over" is theirs. Rewrite ours by asking why it matters to them. Business problems belong under goals.
 - **No solution hidden inside.** "Teachers need an alert" is an idea; move it to `concept-ideation`.
-- **The right size.** Write one version wider ("why does this matter?") and one narrower ("what's stopping them?"). Recommend the one this project can really change, and have the user choose.
+- **The right size.** Write one version wider ("why does this matter?") and one narrower ("what's stopping them?"). Beside each, show **how strong its evidence is** and **what it affects**: concepts, Assumed DLs, interview guides or pitches that would no longer fit. Recommend the one this project can really change, and have the user choose.
+- **Trace the main claim.** Follow it to its source before showing the options. Summaries often turn our own inference, a vendor's claim, or a finding about someone else into a fact about these people.
 
 **Compare what people expect.** If stakeholders want different results, list each one by role, side by side. Don't blend them into one vague goal; settle it in section 3.
 
@@ -87,6 +91,7 @@ Every line shows its status. Open items are visible, not hidden in an appendix.
 ## 7. Final check
 
 - The problem is one these people would recognise, with no solution in it, and the user chose its size.
+- The main claim is traced to its source, and work that no longer fits is listed for the user.
 - Every goal, metric and constraint is client-stated, or marked Open.
 - Every requirement cites evidence and names its persona.
 - Personas match the `02-users/` files exactly.

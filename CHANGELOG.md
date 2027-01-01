@@ -2,6 +2,11 @@
 
 Changes to skills and to how the workspace works. Newest first. One line per change, with the PR link.
 
+## 2027-01-01 — Problem framing, after its first trial
+
+- **Changed:** `problem-framing` traces its main claim to the source, shows the evidence and the knock-on effects beside each version of the problem, and can stop at a frame without requirements.
+- **Added:** GrowHall problem frame and persona (DL-05, DL-06, OQ-20 to OQ-23) and a workflow log. The evening briefing is on hold.
+
 ## 2026-12-30 — Upgrades to three skills
 
 - **Changed:** `problem-framing` checks that the problem is one users would recognise, has no solution hidden inside and is the right size. It also shows where stakeholders expect different results, and can rerun when `concept-review` challenges the problem.

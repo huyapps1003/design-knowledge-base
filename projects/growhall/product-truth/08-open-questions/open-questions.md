@@ -28,3 +28,7 @@ Status: Open · Answered → DL-nn · Withdrawn
 | OQ-17 | 2026-12-30 | Who makes the five-minute activity? | The briefing promises one, and no source for it is agreed (DL-01) | GrowHall product team | Open |
 | OQ-18 | 2026-12-30 | Do the Iowa State and Canvas studies say what our notes say, and were they about school teachers? | DL-01 and slide 3 of the pitch lean on them, and we couldn't open either paper | The lead designer | Open |
 | OQ-19 | 2026-12-30 | Do competitors already suggest what to reteach? | A likely question in the pitch; we can't claim the idea is new | The lead designer | Open |
+| OQ-20 | 2027-01-01 | Which tools do teachers use in a normal week, and for what? | The problem rests on it, and we only have a vendor's claim (DL-05) | Teachers | Open |
+| OQ-21 | 2027-01-01 | What does moving between tools cost teachers: time, mistakes, or sight of the class? Or don't they mind? | If they don't mind, DL-05 is the wrong problem | Teachers | Open |
+| OQ-22 | 2027-01-01 | What does GrowHall want from this as a business? | No goal has been stated | GrowHall product team | Open |
+| OQ-23 | 2027-01-01 | How would we know it worked? | No success measure has been stated | GrowHall product team | Open |

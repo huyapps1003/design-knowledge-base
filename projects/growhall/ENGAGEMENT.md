@@ -24,10 +24,10 @@ The shared state of this project. The `product-dev-workflow` orchestrator keeps 
 | 1 Discover | interview-prep | done | | Trial run; guide ready, no interviews held |
 | 1 Discover | research-synthesis | not started | | Needs filled interview notes |
 | 1 Discover | journey-map | done | | Assumption map, trial run; redo as an evidence map after the interviews |
-| 2 Define | problem-framing | not started | | |
-| 2 Define | concept-ideation | done | | Trial run ahead of problem-framing and the UX teardown; revisit after both |
-| 2 Define | concept-storyboard | done | | Trial run; storyboard and guide ready, no sessions held |
-| 2 Define | stakeholder-pitch | done | | Trial run; asks for introductions to 6 teachers. Not presented, so no decision |
+| 2 Define | problem-framing | done | | Trial run; frame only, no requirements. Redo after the interviews |
+| 2 Define | concept-ideation | done | | Trial run ahead of problem-framing and the UX teardown; revisit after both. Chosen concept on hold (DL-06) |
+| 2 Define | concept-storyboard | done | | Trial run; storyboard and guide ready, no sessions held. On hold (DL-06) |
+| 2 Define | stakeholder-pitch | done | | Trial run; asks for introductions to 6 teachers. Not presented, so no decision. Needs rework (DL-06) |
 | 2 Define | conceptual-data-model | not started | | |
 | 2 Define | user-flows | not started | | |
 | 3 Design | ia-navigation | not started | | |
@@ -42,12 +42,13 @@ Status: not started · in progress · done · skipped (give the reason)
 |---|---|---|
 | 2026-12-12 | Competitor landscape | `deliverables/` |
 | 2026-12-12 | Product design brief | `deliverables/` |
+| 2027-01-01 | Problem frame | [Doc](https://claude.ai/artifact/WY2UVKxyRpeZysVNRGj53J) (private to the designer) |
 | 2026-12-30 | Pitch: access to teachers | [Deck](https://claude.ai/artifact/TVpgxG7CuEu9p7BKqx9x7v) (private to the designer) |
 | 2026-12-30 | Pitch prep notes (private, never share with the audience) | [Doc](https://claude.ai/artifact/6Ko41cfCPVRFRy6FhjMxJV) (private to the designer) |
 | 2026-12-30 | Storyboard for teachers, "A Tuesday evening" | [Whiteboard](https://claude.ai/artifact/2b5ja5DkV7pWMmqE6U8WhL) (private to the designer) |
 | 2026-12-30 | Storyboard session guide (team only) | [Doc](https://claude.ai/artifact/9GKkhZnTGDk3Bax5u8nxZW) (private to the designer) |
 | 2026-12-30 | Assumption map, subject teacher | [Whiteboard](https://claude.ai/artifact/1TFH187Z9897L5H6Jop4uU) (private to the designer) |
-| 2026-12-29 | Interview guide, subject teachers (updated 2026-12-30) | [Doc](https://claude.ai/artifact/NquxYjssoZJcRvJLeFqpuV) (private to the designer) |
+| 2026-12-29 | Interview guide, subject teachers (updated 2027-01-01) | [Doc](https://claude.ai/artifact/NquxYjssoZJcRvJLeFqpuV) (private to the designer) |
 | 2026-12-29 | Interview note sheet (empty) | [Sheet](https://claude.ai/artifact/55FwBo9zPfJDkoy25De4eV) (private to the designer) |
 | 2026-12-29 | Concept ideation doc | [Doc](https://claude.ai/artifact/2D4f7vntVDdTH7HJXJ8C7s) (private to the designer) |
 | 2026-12-29 | Concept ideation whiteboard | [Whiteboard](https://claude.ai/artifact/Xurmvu4ou5f1JwTKxA3e3j) (private to the designer) |
@@ -56,6 +57,7 @@ Status: not started · in progress · done · skipped (give the reason)
 
 | Date | Skill | Run by | PR |
 |---|---|---|---|
+| 2027-01-01 | problem-framing | The designer, with AI | |
 | 2026-12-30 | stakeholder-pitch | The designer, with AI | |
 | 2026-12-30 | concept-storyboard | The designer, with AI | |
 | 2026-12-30 | journey-map | The designer, with AI | |
@@ -65,6 +67,6 @@ Status: not started · in progress · done · skipped (give the reason)
 ## Next up
 
 - Run `competitor-ux-research`, so the concept's newness can be checked.
-- Settle OQ-06 to OQ-09, then interview teachers (check OQ-02, OQ-10 and OQ-11 first), run `research-synthesis` and redo the journey map.
-- Before presenting the pitch, read the two studies behind slide 3 (OQ-18) and settle who sees recordings (OQ-06).
-- After each teacher's interview questions, show them the evening briefing storyboard (DL-01) and score it against DL-04.
+- Settle OQ-06 to OQ-09, then interview teachers (check OQ-20 and OQ-21 first), run `research-synthesis` and redo the journey map.
+- Rework the pitch before presenting it: it argues for the evening briefing, which is on hold (DL-06).
+- Don't show teachers the evening briefing storyboard while it's on hold.
