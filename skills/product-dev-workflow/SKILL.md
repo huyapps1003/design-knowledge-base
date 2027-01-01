@@ -1,6 +1,6 @@
 ---
 name: product-dev-workflow
-description: Orchestrate a client product design engagement: track phase in the client's private repo, check handoffs, route to the right design skill, and save each phase to the repo as a PR.
+description: Orchestrate a client product design engagement - track phase in the client's private repo, check handoffs, route to the right design skill, and save each phase to the repo as a PR.
 ---
 
 # Product Development Workflow (Orchestrator)
@@ -22,12 +22,14 @@ Use this skill when the user starts a new engagement, resumes one, asks "what's 
 | 1 Discover | `competitor-research` (landscape) | built | client URL, glossary | `research/YYYY-MM-DD-market-landscape.md` (RES-F findings + teardown shortlist) |
 | 1 Discover | `competitor-ux-research` | built | landscape shortlist or competitor URLs, client URL, glossary | `research/YYYY-MM-DD-competitor-research.md` (RES-F findings, feature matrix, vocabulary) |
 | 1 Discover | `competitor-research` (design brief, optional) | built | landscape report, teardown findings, glossary | brief notes in `research/`; personas and flows adopted as DL entries |
+| 1 Discover | `media-scan` | built | OQs, Assumed DLs, persona, problem | scan sheet link, OQ entries, topics for `interview-prep`; the sheet goes to `research-synthesis` |
 | 1 Discover | `interview-prep` | built | OQs, Assumed DLs, product brief, personas, research index | interview guide and note sheet links, coverage map, OQ entries; filled notes go to `research-synthesis` |
 | 1 Discover | `research-synthesis` | built | interview notes, transcripts, surveys, test observations | `research/YYYY-MM-DD-<topic>-synthesis.md` (RES-F findings), answered OQs |
 | 1 Discover | `journey-map` | built | synthesis findings, observations or note sheet, personas, OQs | `02-users/<persona>-journey.md`, DL and OQ entries |
 | 2 Define | `problem-framing` | built | research, client brief, stakeholder notes | `01-context/product-brief.md`, `02-users/`, DL and OQ entries |
 | 2 Define | `concept-ideation` | built | product brief, personas, research findings, feature matrix, DLs | concept direction in `01-context/product-brief.md`, DL and OQ entries |
 | 2 Define | `concept-storyboard` | built | concept direction, concept card, persona and journey, DLs, OQs | storyboard and session guide links, OQ entries; filled notes go to `research-synthesis` |
+| 2 Define | `concept-review` | built | concept direction, agreed pass mark, findings, limits, DLs, OQs | review page link, draft DL (continue, change, pause or stop), OQ entries |
 | 2 Define (or any phase) | `stakeholder-pitch` | built | the DL to agree, concept direction, findings, storyboard, stakeholder notes | pitch and prep notes links, OQ entries; after the meeting, DL status changes |
 | 2 Define | `conceptual-data-model` | built | brief, screens, notes, client URL, research, glossary, object registry | `03-domain/objects/`, `01-context/glossary.md`, DL and OQ entries |
 | 2 Define | `user-flows` | built | PRD requirements, personas, objects | `04-flows/FL-nn-<slug>.md`, DL and OQ entries |
@@ -40,11 +42,15 @@ After a usability test, run `research-synthesis` on the observation sheet; its f
 
 Run `design-system-audit` only when the client has an existing design system or component library, ideally before or alongside `ia-navigation`. Run before IA, it checks fit against objects and flows; `design-handoff-spec` checks screen coverage later.
 
+Run `media-scan` when people can't be interviewed yet, or to sharpen interview questions. Its findings never confirm a DL.
+
 Run `journey-map` after `research-synthesis` when the experience has several steps or tools. With no user research yet, it makes an assumption map that feeds `interview-prep`; redo it as an evidence map after the interviews.
 
 Run `concept-ideation` after `problem-framing` when the solution is still open. Skip it when the client has already fixed the solution, and give that as the reason.
 
 Run `concept-storyboard` after `concept-ideation` to get reactions to the idea before designing it. Show it to users only after the discovery interviews, or it steers their answers.
+
+Run `concept-review` once `research-synthesis` has findings about a concept, before the data model and flows. Without evidence from users it can only choose what to test next.
 
 Run `stakeholder-pitch` whenever an Assumed DL needs agreement from someone with authority. The pitch itself never confirms a DL; the decision made in the meeting can.
 

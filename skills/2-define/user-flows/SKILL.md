@@ -1,6 +1,6 @@
 ---
 name: user-flows
-description: Map the key user flows for each persona from the PRD requirements and the conceptual data model: trigger, steps, decisions, alternate and error paths, and the objects each step touches. Outputs flow diagrams on a whiteboard and a flow spec doc. Use for "map the user flows", "task flows", or after the data model.
+description: Map the key user flows for each persona from the PRD requirements and the conceptual data model - trigger, steps, decisions, alternate and error paths, and the objects each step touches. Outputs flow diagrams on a whiteboard and a flow spec doc. Use for "map the user flows", "task flows", or after the data model.
 ---
 
 # User Flows
