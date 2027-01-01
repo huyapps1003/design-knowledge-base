@@ -2,6 +2,11 @@
 
 Changes to skills and to how the workspace works. Newest first. One line per change, with the PR link.
 
+## 2027-01-01 — Media scan
+
+- **Added:** `media-scan` (Discover): collects what people already say in public about a problem, leaves out marketing, and keeps people anonymous. Exact quotes and links stay out of the repo, because they can be searched. Parts are adapted from the Samsung Design Thinking Playbook v2.0. Draft until used on a project.
+- **Changed:** `research-synthesis` reads the scan sheet and caps its confidence. `interview-prep` uses its topics.
+
 ## 2027-01-01 — Problem framing, after its first trial
 
 - **Changed:** `problem-framing` traces its main claim to the source, shows the evidence and the knock-on effects beside each version of the problem, and can stop at a frame without requirements.

@@ -36,6 +36,8 @@ Work **one source at a time** and append to `notes/observations.md`, so you neve
 
 **Note sheet from `interview-prep` or `concept-storyboard`?** Its Observations tab already has these columns: use the rows as they are, IDs included. Rows typed "Note-taker's read" are interpretation, so use them for context but never as the only evidence for a finding. Rows tagged `belief-about-users` are a stakeholder's hypothesis, not user evidence.
 
+**Sheet from `media-scan`?** Same columns. People are `M1`, `M2`…: count them separately from interview participants, and keep findings that rest on them alone at low confidence, or medium if several unconnected people in different kinds of source agree. Paraphrase their quotes in the doc, whiteboard and research file.
+
 **Token rule:** with more than 6 long transcripts, spawn one subagent per batch of 3 (`model: "sonnet"`), each writing its own observations file in the format above. Then merge.
 
 ## 3. Cluster into themes

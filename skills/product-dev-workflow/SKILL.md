@@ -22,6 +22,7 @@ Use this skill when the user starts a new engagement, resumes one, asks "what's 
 | 1 Discover | `competitor-research` (landscape) | built | client URL, glossary | `research/YYYY-MM-DD-market-landscape.md` (RES-F findings + teardown shortlist) |
 | 1 Discover | `competitor-ux-research` | built | landscape shortlist or competitor URLs, client URL, glossary | `research/YYYY-MM-DD-competitor-research.md` (RES-F findings, feature matrix, vocabulary) |
 | 1 Discover | `competitor-research` (design brief, optional) | built | landscape report, teardown findings, glossary | brief notes in `research/`; personas and flows adopted as DL entries |
+| 1 Discover | `media-scan` | built | OQs, Assumed DLs, persona, problem | scan sheet link, OQ entries, topics for `interview-prep`; the sheet goes to `research-synthesis` |
 | 1 Discover | `interview-prep` | built | OQs, Assumed DLs, product brief, personas, research index | interview guide and note sheet links, coverage map, OQ entries; filled notes go to `research-synthesis` |
 | 1 Discover | `research-synthesis` | built | interview notes, transcripts, surveys, test observations | `research/YYYY-MM-DD-<topic>-synthesis.md` (RES-F findings), answered OQs |
 | 1 Discover | `journey-map` | built | synthesis findings, observations or note sheet, personas, OQs | `02-users/<persona>-journey.md`, DL and OQ entries |
@@ -40,6 +41,8 @@ Use this skill when the user starts a new engagement, resumes one, asks "what's 
 After a usability test, run `research-synthesis` on the observation sheet; its findings confirm or overturn Assumed DLs.
 
 Run `design-system-audit` only when the client has an existing design system or component library, ideally before or alongside `ia-navigation`. Run before IA, it checks fit against objects and flows; `design-handoff-spec` checks screen coverage later.
+
+Run `media-scan` when people can't be interviewed yet, or to sharpen interview questions. Its findings never confirm a DL.
 
 Run `journey-map` after `research-synthesis` when the experience has several steps or tools. With no user research yet, it makes an assumption map that feeds `interview-prep`; redo it as an evidence map after the interviews.
 

@@ -13,6 +13,7 @@ These files are **instructions to follow, not knowledge notes**. They contain no
 | — | [product-dev-workflow](./product-dev-workflow/SKILL.md) | built |
 | 1 Discover | [competitor-research](./1-discover/competitor-research/SKILL.md): market landscape + shortlist, optional design brief | built |
 | 1 Discover | [competitor-ux-research](./1-discover/competitor-ux-research/SKILL.md): UX teardown of the shortlist | built |
+| 1 Discover | [media-scan](./1-discover/media-scan/SKILL.md): what people already say in public about a problem | built |
 | 1 Discover | [interview-prep](./1-discover/interview-prep/SKILL.md): interview guide, screener and note sheet for users or stakeholders | built |
 | 1 Discover | [research-synthesis](./1-discover/research-synthesis/SKILL.md): interviews and test notes → RES-F findings | built |
 | 1 Discover | [journey-map](./1-discover/journey-map/SKILL.md): how a persona does it today, and the moments worth designing for | built |
@@ -56,6 +57,7 @@ See [client-repo.md](./product-dev-workflow/references/client-repo.md).
 
 - **competitor-research** produces RES-F market findings and a shortlist. `competitor-ux-research` reads the shortlist.
 - **competitor-ux-research** produces RES-F findings, a feature matrix and a vocabulary list. The data model and the optional design brief read them.
+- **media-scan** produces a sheet of anonymised observations that `research-synthesis` reads, and topics for `interview-prep`.
 - **interview-prep** produces an interview guide and a note sheet. `research-synthesis` reads the filled note sheet; `problem-framing` also reads stakeholder notes.
 - **research-synthesis** produces RES-F findings that `problem-framing` reads, and after a test it confirms or overturns Assumed DLs. When people reacted to a concept, `concept-review` reads the result.
 - **journey-map** produces a journey file per persona. `problem-framing` and `concept-ideation` read its focus moments; when it's an assumption map, `interview-prep` reads its riskiest guesses.
