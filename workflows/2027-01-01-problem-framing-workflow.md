@@ -6,7 +6,7 @@ tool: claude
 task: other
 industry: [education]
 tags: [product-strategy]
-rating:            # not rated by the designer
+rating: 4
 tokens: not measured
 subagents: 0
 status: draft
