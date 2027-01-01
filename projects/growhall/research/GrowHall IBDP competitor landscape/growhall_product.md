@@ -88,7 +88,7 @@ SSO, rostering, task assignment, grade passback. Also works standalone at identi
 ## Buyer model and origin
 
 ### Takeaway
-B2B school-license. Buyer: DP Coordinator. End users: teachers + students. Founded as EdQwest (2021) by Sankalp Vaid (former IB student/teacher), acquired by Toddle.
+B2B school-license. Buyer: DP Coordinator. End users: teachers + students. Founded as EdQwest (2021) by a former IB student and teacher, acquired by Toddle.
 
 | Detail | Source |
 |---|---|
