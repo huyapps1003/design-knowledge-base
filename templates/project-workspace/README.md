@@ -8,7 +8,7 @@ The starting structure for one client engagement. Each project gets its **own pr
 2. Copy everything in this folder into it, except this README.
 3. Fill in the Overview in `ENGAGEMENT.md`.
 4. Delete folders you won't use yet. Skills create the folders they write to.
-5. Open your AI tool in the project repo, with this toolkit available, and ask it to run `product-dev-workflow`.
+5. Open your AI tool in the project repo, with this toolkit added to the same session (in the Claude Code terminal, `--add-dir <path to toolkit>`). Check that `problem-framing` shows up as a skill, then ask it to run `product-dev-workflow`.
 
 ## What's inside
 

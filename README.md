@@ -22,11 +22,11 @@ Toolkit (this repo, public)            Project workspace (one private repo per c
 | `templates/project-workspace/` | The starting structure for a client's private repo |
 | `projects/` | Demo and practice projects (public sources only), each a full project workspace |
 | `examples/` | Short anonymized excerpts from real client work |
-| `team/` | Roles, ownership and team rituals |
+| `team/` | Roles, ownership, team rituals and training |
 
 ## Start here
 
-- **New to the workspace?** Read a demo in [`projects/`](./projects/README.md) end to end.
+- **New to the workspace?** Read a demo in [`projects/`](./projects/README.md) end to end, then do the [training](./team/training.md).
 - **Starting a project?** Follow [`templates/project-workspace/README.md`](./templates/project-workspace/README.md), then ask your AI tool to run `product-dev-workflow`.
 - **Adding or changing something?** Read [`CONTRIBUTING.md`](./CONTRIBUTING.md). Every change goes through a pull request.
 - **Using it with AI?** [`AGENTS.md`](./AGENTS.md) tells Claude, Cursor, Copilot and others how to read this repo.

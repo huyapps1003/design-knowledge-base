@@ -2,6 +2,12 @@
 
 Changes to skills and to how the workspace works. Newest first. One line per change, with the PR link.
 
+## 2027-01-01 — Training, and skills that load by themselves
+
+- **Added:** `team/training.md`, an exercise on GrowHall and Toddle for new team members and for testing AI agents, with `team/training-answers.md` for reviewers. Draft until someone has done it.
+- **Added:** links in `.claude/skills/`, so Claude Code loads all 18 skills when this repo is open.
+- **Changed:** agents use this repo's skills over older installed copies. New skills need a link too.
+
 ## 2027-01-01 — Anonymise demo research
 
 - **Fixed:** removed founders' names from the GrowHall and Toddle research, to follow the anonymise-first rule.
