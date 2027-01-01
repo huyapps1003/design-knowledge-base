@@ -4,7 +4,7 @@ Changes to skills and to how the workspace works. Newest first. One line per cha
 
 ## 2027-01-01 — Anonymise demo research
 
-- **Fixed:** removed founders' names from the GrowHall and Toddle research notes, to follow the anonymise-first rule.
+- **Fixed:** removed founders' names from the GrowHall and Toddle research, to follow the anonymise-first rule.
 
 ## 2027-01-01 — Media scan
 

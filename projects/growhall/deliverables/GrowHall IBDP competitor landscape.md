@@ -1,6 +1,6 @@
 # GrowHall bets on school workflow lock-in over student reach
 
-GrowHall is a school-licensed IBDP content platform — **24 subjects, 1,300+ videos, 22,500+ questions, 130+ mocks** by 30+ IB examiners from 15 countries ([GrowHall](https://www.growhall.com/)). Market: ~6,100–6,200 IB World Schools in 160+ countries, ~117,000 full DP candidates per cohort ([IBO 2025](https://ibo.org/news/news-about-the-ib/the-ib-releases-its-2025-annual-impact-report/)). Founded as EdQwest (2021) by Sankalp Vaid, acquired by Toddle — Sequoia Capital India–backed, 1,500+ IBDP schools ([PeakXV](https://www.peakxv.com/companies/toddle)). Core thesis: only IBDP content platform embedded in a school workflow tool at scale.
+GrowHall is a school-licensed IBDP content platform — **24 subjects, 1,300+ videos, 22,500+ questions, 130+ mocks** by 30+ IB examiners from 15 countries ([GrowHall](https://www.growhall.com/)). Market: ~6,100–6,200 IB World Schools in 160+ countries, ~117,000 full DP candidates per cohort ([IBO 2025](https://ibo.org/news/news-about-the-ib/the-ib-releases-its-2025-annual-impact-report/)). Founded as EdQwest (2021), acquired by Toddle — Sequoia Capital India–backed, 1,500+ IBDP schools ([PeakXV](https://www.peakxv.com/companies/toddle)). Core thesis: only IBDP content platform embedded in a school workflow tool at scale.
 
 ## Content stack and pricing
 
