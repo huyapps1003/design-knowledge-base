@@ -23,9 +23,10 @@ Everyone, people and AI agents alike, changes this repo through pull requests. N
 
 1. Put it in `skills/<phase>/<skill-name>/SKILL.md` (`1-discover`, `2-define`, `3-design`, `4-validate`), or `skills/standalone/` if it runs outside the phase workflow.
 2. Add a row to [`skills/README.md`](./skills/README.md) and, for phase skills, to the orchestrator's table.
-3. Add an owner line to CODEOWNERS.
-4. Test it on one real run and log that run in `workflows/`.
-5. Add an entry to [`CHANGELOG.md`](./CHANGELOG.md).
+3. Link it so Claude Code loads it: `ln -s ../../skills/<phase>/<skill-name> .claude/skills/<skill-name>`.
+4. Add an owner line to CODEOWNERS.
+5. Test it on one real run and log that run in `workflows/`.
+6. Add an entry to [`CHANGELOG.md`](./CHANGELOG.md).
 
 ## Writing token-efficient skills
 

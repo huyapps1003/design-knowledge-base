@@ -15,13 +15,13 @@ Before you save, commit or open a PR with any content, anonymise it. This comes 
 
 ## What's where
 
-- `skills/` — agent skills. These are **instructions to follow, not notes**. They use `SKILL.md` front matter (`name`, `description`). Start with `skills/README.md`. `product-dev-workflow` is the orchestrator.
+- `skills/` — agent skills. These are **instructions to follow, not notes**. They use `SKILL.md` front matter (`name`, `description`). Start with `skills/README.md`. `product-dev-workflow` is the orchestrator. Claude Code loads them through links in `.claude/skills/`. If an installed copy has the same name with a prefix (`x:product-dev-workflow`), **use the one in this repo**; the installed copy may be out of date
 - `patterns/` — reusable UI and product patterns per industry, with when to use them
 - `workflows/` — logs of real AI runs: inputs, prompt, rating and lessons
 - `templates/project-workspace/` — the structure every client repo starts from. Its conventions are in `templates/project-workspace/product-truth/CONVENTIONS.md`
 - `projects/` — demo and practice projects built from public sources. Each is a full project workspace with its own `AGENTS.md`. They are not clients; use them as worked examples
 - `examples/` — short anonymized excerpts from real client work
-- `team/` — roles, owners and rituals
+- `team/` — roles, owners, rituals and training. Don't open `team/training-answers.md` while doing the training exercise
 - `TAGS.md` — the shared tag vocabulary
 
 Files named `_template.md` and everything under `templates/` are blank templates, not real content.

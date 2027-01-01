@@ -2,6 +2,16 @@
 
 Changes to skills and to how the workspace works. Newest first. One line per change, with the PR link.
 
+## 2027-01-01 — Training, and skills that load by themselves
+
+- **Added:** `team/training.md`, an exercise on GrowHall and Toddle for new team members and for testing AI agents, with `team/training-answers.md` for reviewers. Draft until someone has done it.
+- **Added:** links in `.claude/skills/`, so Claude Code loads all 18 skills when this repo is open.
+- **Changed:** agents use this repo's skills over older installed copies. New skills need a link too.
+
+## 2027-01-01 — Anonymise demo research
+
+- **Fixed:** removed founders' names from the GrowHall and Toddle research, to follow the anonymise-first rule.
+
 ## 2027-01-01 — Media scan
 
 - **Added:** `media-scan` (Discover): collects what people already say in public about a problem, leaves out marketing, and keeps people anonymous. Exact quotes and links stay out of the repo, because they can be searched. Parts are adapted from the Samsung Design Thinking Playbook v2.0. Draft until used on a project.

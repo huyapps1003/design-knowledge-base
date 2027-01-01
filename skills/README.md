@@ -4,6 +4,8 @@ Agent skills for running a client product design engagement. Each skill is a fol
 
 These files are **instructions to follow, not knowledge notes**. They contain no client data.
 
+**Loading:** each skill is linked from `.claude/skills/`, so Claude Code finds it when this repo is open. Other tools can open the `SKILL.md` directly. On Windows, clone with `git config --global core.symlinks true` and Developer Mode on, or the links arrive as plain text files.
+
 ## Workflow
 
 `product-dev-workflow` is the orchestrator. It tracks the phase, checks that each skill has its inputs, runs the skills, and at the end of each phase saves results to the client's private repo as a pull request.

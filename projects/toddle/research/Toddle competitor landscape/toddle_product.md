@@ -156,7 +156,7 @@ Toddle was founded in 2019 in Bengaluru, India. It raised a $17M Series A in Jan
 | Dimension | Detail | Source |
 |---|---|---|
 | Founded | 2019, Bengaluru, Karnataka, India | [Crunchbase](https://www.crunchbase.com/organization/toddle-8e3e) |
-| Founders | Crunchbase lists five co-founders: Deepanshu Arora, Gautam Arora, Misbah Jafary, Nikhil Poonawala, Parita Parekh | [Crunchbase](https://www.crunchbase.com/organization/toddle-8e3e) |
+| Founders | Crunchbase lists five co-founders (names left out) | [Crunchbase](https://www.crunchbase.com/organization/toddle-8e3e) |
 | Series A | $17M, January 2023, led by Sequoia Capital India (now Peak XV Partners) | [YourStory](https://yourstory.com/2023/01/education-saas-startup-toddle-series-a-sequoia-capital-india) |
 | Series A Investors | Sequoia Capital India / Peak XV Partners (lead), Tenacity Ventures, Trifecta Capital, existing investors Matrix Partners (Z47), BEENEXT, Better Capital | [Inc42](https://inc42.com/buzz/edtech-startup-toddle-secures-17-mn-funding-from-sequoia-capital-others/); [Z47](https://z47.com/news/matrix-backed-toddle-raises-17-million-to-empower-educators-around-the-world) |
 | Total Funding | Conflicting figures: CB Insights says $17.2M over 6 rounds; Tracxn says $29.6M over 8 rounds; Entrackr says $20M over 3 rounds | [CB Insights](https://www.cbinsights.com/company/toddle-1); [Tracxn](https://tracxn.com/d/companies/toddle/__3B33fAVQzPSpDqLVkMcONIlrJBQCSiOIjCF44VUYf88) |
